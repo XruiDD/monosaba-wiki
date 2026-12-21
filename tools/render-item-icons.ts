@@ -543,6 +543,7 @@ async function render(request: RenderRequest): Promise<RenderResult> {
   const compatibilityTextureCache = new Map<string, Promise<PreparedAssets>>();
   const compatibilityEmbeddedTextureCache = new Map<string, Promise<PreparedAssets>>();
   const records: IconResult[] = [];
+  const placeholder = await readAssetFile(texturePath(UNFINISHED_TEXTURE), assets);
 
   for (const record of request.records) {
     const itemModel = normalizedIdentifier(record.itemModel || record.baseItem);
@@ -650,7 +651,16 @@ async function render(request: RenderRequest): Promise<RenderResult> {
       await mkdir(dirname(absoluteTarget), { recursive: true });
       await writeFile(absoluteTarget, output);
     }
-    const diagnostic = unresolvedResource
+    // Some active textures are exact copies of the pack's unfinished marker.
+    // A successful model lookup alone cannot distinguish those from finished art.
+    const [namespace, modelName] = itemModel.split(":", 2);
+    const texture = !unresolvedResource && !compatibilityFallback && namespace !== "minecraft"
+      ? await readAssetFile(texturePath(namespace + ":item/" + modelName), assets)
+      : undefined;
+    const unfinished = !!(placeholder && texture && Buffer.from(texture).equals(Buffer.from(placeholder)));
+    const diagnostic = unfinished
+      ? record.kind + ":" + record.name + " (" + itemModel + ")：专用贴图与资源包占位图相同"
+      : unresolvedResource
       ? `${record.kind}:${record.name} (${itemModel})：Minecraft ${MINECRAFT.version} 资源栈中缺少可用物品定义或贴图，且没有可无歧义匹配的兼容资源，已使用资源包“材质没画”占位图`
       : undefined;
     records.push({
@@ -675,7 +685,7 @@ async function render(request: RenderRequest): Promise<RenderResult> {
       missingDefinition,
       sourceDefinitionMissing,
       unresolvedResource,
-      displayPlaceholder: unresolvedResource,
+      displayPlaceholder: unresolvedResource || unfinished,
       ...(compatibilityFallback ? { compatibilityFallback } : {}),
       ...(diagnostic ? { diagnostic } : {}),
     });

@@ -56,7 +56,6 @@
 
 /* 长卷宗保留完整 DOM，但让浏览器跳过视口外卡片的布局与绘制。 */
 .item-card,
-.magic-card,
 .talent-card,
 .recipe-card,
 .system-card,
@@ -254,6 +253,8 @@
   }
   .modal h2 { font-size: 27px !important; }
   .modal > .flex:first-of-type { gap: 12px; }
+  .modal > .flex:first-of-type .page-kicker { padding-right: 38px; overflow-wrap: anywhere; }
+  body:has(.modal-backdrop) .audio-toggle { display: none; }
   .modal .icon-frame.lg { width: 76px; height: 76px; }
   .modal .icon-frame.lg img { width: 58px; height: 58px; }
 
@@ -270,7 +271,14 @@
   .palette-esc { display: none; }
   .palette-item { padding: 11px 12px; }
 
-  .foot-status { justify-content: center; }
+  .foot-status {
+    align-items: center;
+    min-height: calc(44px + env(safe-area-inset-bottom));
+    padding-right: 90px;
+    padding-bottom: calc(7px + env(safe-area-inset-bottom));
+    letter-spacing: 1px;
+  }
+  .audio-toggle { bottom: calc(6px + env(safe-area-inset-bottom)); }
   .foot-shortcuts { display: none; }
 
   .task-head { gap: 10px; padding: 12px; }

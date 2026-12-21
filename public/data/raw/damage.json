@@ -6,6 +6,7 @@
       "id": "bleed_damage",
       "sources": [
         "data/damage/function/damages/bleed_damage/bleed_clear.mcfunction",
+        "data/damage/function/damages/bleed_damage/bleed_degree_check.mcfunction",
         "data/damage/function/damages/bleed_damage/bleed_main.mcfunction",
         "data/damage/function/damages/bleed_damage/bleed_mild.mcfunction",
         "data/damage/function/damages/bleed_damage/bleed_moderate.mcfunction",
@@ -20,20 +21,21 @@
         "异常状态:",
         "『出血』",
         "已停止！",
+        "出血异常状态已停止",
+        "『浅表出血 I』",
+        "浅表性出血，极慢损失生命值，容易自愈",
+        "『浅表出血 II』",
+        "浅表性出血，缓慢损失生命值，较为容易自愈",
+        "『静脉出血』",
+        "中小静脉破损所致出血，较快损失生命值，难以自愈",
+        "『大出血』",
+        "大血管破裂所致的出血，缓慢损失生命值，几乎不可能自愈",
         "『休克 I 级』",
         "你感到轻微头晕，四肢活动不利",
         "『休克 II 级』",
         "你感到头晕，四肢麻木",
         "『休克 III 级』",
         "你感到意识昏沉，四肢麻木，视线模糊",
-        "『浅表出血 I』",
-        "浅表性出血，缓慢损失生命值，容易自愈",
-        "『浅表出血 II』",
-        "浅表性出血，缓慢损失生命值，较容易自愈",
-        "『静脉出血』",
-        "中小静脉破损所致出血，较快损失生命值，难以自愈",
-        "『大出血』",
-        "大血管破裂所致的出血，缓慢损失生命值，几乎不可能自愈",
         "『休克』",
         "已结束！"
       ],
@@ -45,14 +47,13 @@
         "bleed_degree",
         "bleed_stat",
         "hemorrhagic_degree",
-        "playerdmg_stat",
-        "ready"
+        "ready",
+        "simulate_mode"
       ],
       "commandKinds": [
-        "damage",
         "effect",
         "execute",
-        "function",
+        "playsound",
         "scoreboard",
         "tag",
         "tellraw"
@@ -132,6 +133,43 @@
       "commandKinds": [
         "advancement",
         "damage",
+        "execute",
+        "function",
+        "schedule",
+        "scoreboard",
+        "tag",
+        "tellraw"
+      ]
+    },
+    {
+      "id": "crush_damage",
+      "sources": [
+        "data/damage/function/damages/crush_damage/crush_clear.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_degree.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_mild.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_start.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_test.mcfunction",
+        "data/damage/function/damages/crush_damage/crushdmg_save.mcfunction"
+      ],
+      "messages": [
+        "异常状态:",
+        "『挤压 I 级』",
+        "该异常状态将造成短暂的轻微机动受限与眩晕",
+        "『挤压 II 级』",
+        "该异常状态将造成短暂的机动受限与眩晕、失明",
+        "『挤压 III 级』",
+        "该异常状态将造成角色暂时失能，严重受限"
+      ],
+      "scoreboardObjectives": [
+        "crush_damage",
+        "crush_stat",
+        "ready"
+      ],
+      "commandKinds": [
+        "advancement",
+        "effect",
         "execute",
         "function",
         "schedule",
@@ -290,6 +328,7 @@
         "大幅度降低"
       ],
       "scoreboardObjectives": [
+        "ablaze_timer",
         "freeze_damage",
         "freeze_degree",
         "freeze_stat",

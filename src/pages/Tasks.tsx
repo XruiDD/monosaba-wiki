@@ -61,7 +61,7 @@ export default function TasksPage({ tasksRaw, focus }: { tasksRaw: TaskRecord[];
         <div className="page-kicker">卷 · 肆 · DAILY TRIALS</div>
         <h1 className="page-title">任务与线索</h1>
         <p className="page-dek">
-          共 {tasksRaw.length} 份任务档案。完成会降压、累积越狱进度；未完成——会累积别的什么。
+          共 {tasksRaw.length} 份任务档案。任务会影响越狱进度、武器点数和结算得分，具体奖励因任务而异。
           点开任何一项，查看背景、目标、奖励与惩罚。
         </p>
         <div className="warden-quote">「守时的孩子有糖吃；迟到的孩子——也有。」— 典狱长</div>
@@ -113,6 +113,12 @@ export default function TasksPage({ tasksRaw, focus }: { tasksRaw: TaskRecord[];
                   <div className="tb-block">
                     <div className="tb-k accent">奖励</div>
                     <div className="tb-v">{t.reward || "无"}</div>
+                    {t.category.startsWith("private/survey/") && (
+                      <p className="tb-v">预备魔女完成调查加 12 分，并推进越狱。其他身份加 3 分，越狱进度反向变化。</p>
+                    )}
+                    {t.category.startsWith("private/explore/") && (
+                      <p className="tb-v">预备魔女完成探索加 6 分，其他身份加 3 分。</p>
+                    )}
                   </div>
                   <div className="tb-block">
                     <div className="tb-k danger">惩罚</div>

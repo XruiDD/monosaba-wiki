@@ -212,7 +212,7 @@ function HomeMenu({ wikiData, navigate, preloadPage }: {
     { id: "items",    t: "道具大全",   sub: "ITEMS · ARCHIVE",    n: `${count("items")} 件`,    glyph: "◈", idx: "I"    },
     { id: "recipes",  t: "合成配方",   sub: "CRAFTING",           n: `${count("recipes")} 份`,  glyph: "◇", idx: "II"   },
     { id: "magics",   t: "魔法总表",   sub: "GRIMOIRE",           n: `${count("magics")} 分支`,  glyph: "✦", idx: "III"  },
-    { id: "talents",  t: "天赋档案",   sub: "TALENTS",            n: `${count("talents")} 项`,   glyph: "✧", idx: "IV"   },
+    { id: "talents",  t: "天赋档案",   sub: "TALENTS",            n: "暂未启用",   glyph: "✧", idx: "IV"   },
     { id: "chars",    t: "饰品图鉴",   sub: "ACCESSORIES",        n: "16 件 + 联动",                 glyph: "❂", idx: "V"    },
     { id: "tasks",    t: "任务与线索", sub: "DAILY TRIALS",       n: `${count("tasks")} 份`,     glyph: "⚖", idx: "VI"   },
     { id: "systems",  t: "伤害机制",   sub: "DAMAGE SYSTEM",      n: `${count("damage")} 类`,    glyph: "⌁", idx: "VII"  },
@@ -232,7 +232,7 @@ function HomeMenu({ wikiData, navigate, preloadPage }: {
           <span className="ttl-char" style={{animationDelay: "160ms"}}>演</span>
           <span className="ttl-char" style={{animationDelay: "240ms"}}>定</span>
         </h1>
-        <p className="home-sub mono">MANOSABA · WIKI{"\u3000——\u3000"}玩家整理 · 卷宗档案库</p>
+        <p className="home-sub mono">MANOSABA · WIKI{"\u3000——\u3000"}Beta 2.5.0 pre 3.0</p>
       </header>
 
       <div className="home-menu-grid hv2">

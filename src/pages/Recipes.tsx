@@ -113,10 +113,9 @@ function IngredientSlot({ ingredient, itemMap, itemModelMap }: IngredientSlotPro
     ?? (ingredient.item && !ingredient.item.startsWith("minecraft:") ? itemModelMap.get(ingredient.item) : undefined);
   const vanilla = ingredient.item ? MINECRAFT_ITEMS[ingredient.item] : undefined;
   const name = custom?.name ?? vanilla?.name ?? ingredient.item?.split(":").pop()?.replaceAll("_", " ") ?? "未知材料";
-  const image = custom?.image.path ?? vanilla?.image ?? "assets/items/placeholder.png";
   const content = (
     <>
-      <MinecraftItemIcon className="craft-item pixel" src={image} alt=""/>
+      <MinecraftItemIcon className="craft-item pixel" image={custom?.image} src={vanilla?.image} label={name} alt=""/>
       <span>{name}</span>
     </>
   );
@@ -127,11 +126,10 @@ function IngredientSlot({ ingredient, itemMap, itemModelMap }: IngredientSlotPro
 
 export function ResultSlot({ recipe, item }: { recipe: RecipeRecord; item?: ItemRecord }) {
   const base = recipe.result?.baseItem ? MINECRAFT_ITEMS[recipe.result.baseItem] : undefined;
-  const image = item?.image.path ?? base?.image ?? "assets/items/placeholder.png";
   const name = recipe.result?.name || item?.name || base?.name || "合成结果";
   const content = (
     <>
-      <MinecraftItemIcon className="craft-result-image pixel" src={image} alt={name}/>
+      <MinecraftItemIcon className="craft-result-image pixel" image={item?.image} src={base?.image} alt={name}/>
       {(recipe.result?.count ?? 1) > 1 && <span className="craft-count">{recipe.result?.count}</span>}
     </>
   );

@@ -127,7 +127,17 @@ def lore_line_classification(value: str) -> tuple[str, str | None] | None:
     if marker in TAG_TO_CATEGORY:
         return TAG_TO_CATEGORY[marker], TAG_TO_SUBCATEGORY[marker]
     compact = marker.replace(" ", "")
-    if compact in {"杂项", "其他", "其它"}:
+    if compact == "食物？":
+        return "food", "食物"
+    if compact in {"施术载体", "魔法书页"}:
+        return "arcane", compact
+    if compact in {"服饰道具", "被动装备"}:
+        return "equipment", compact
+    if compact in {"收纳道具", "磨刀工具"}:
+        return "tool", compact
+    if compact == "主动可近战远程":
+        return "weapon", compact
+    if compact in {"杂项", "其他", "其它", "垃圾", "垃圾？"}:
         return "other", value.strip()
     if re.fullmatch(r"(?:独特|主动|被动|天赋)*钥匙", compact):
         return "tool", value.strip()
@@ -210,6 +220,8 @@ def item_category_tag(category: str, subcategory: str | None) -> str | None:
         return "弹药"
     if "魔法" in compact or "超自然" in compact:
         return "魔法"
+    if "可近战远程" in compact:
+        return "远程"
     if "近战" in compact:
         return "近战"
     if "远程" in compact:
@@ -251,7 +263,7 @@ def lore_combat_stats(
 ) -> tuple[int | float | None, int | float | None, int | float | None, set[int]]:
     for index, line in enumerate(lore):
         melee_match = re.fullmatch(
-            r"\s*([0-9]+(?:\.[0-9]+)?)\s*🗡\s*\|\s*([0-9]+(?:\.[0-9]+)?)\s*s?\s*⌚\s*\|\s*([0-9]+(?:\.[0-9]+)?)\s*📏\s*",
+            r"\s*(-?[0-9]+(?:\.[0-9]+)?)\s*🗡\s*\|\s*([0-9]+(?:\.[0-9]+)?)\s*s?\s*⌚\s*\|\s*([0-9]+(?:\.[0-9]+)?)\s*📏\s*",
             line,
             re.IGNORECASE,
         )
@@ -423,7 +435,11 @@ def item_identity(record: dict) -> tuple[str, str]:
 
 def choose_item_record(records: list[dict]) -> dict:
     rank = {"give": 0, "recipe": 1, "regive": 2}
-    return sorted(records, key=lambda record: (rank.get(record["source"]["kind"], 9), record["source"]["file"]))[0]
+    return min(records, key=lambda record: (
+        rank.get(record["source"]["kind"], 9),
+        "$(" in record["raw"].get("command", ""),
+        record["source"]["file"],
+    ))
 
 
 def item_id_base(record: dict) -> str:
@@ -441,6 +457,31 @@ def build_item_id(record: dict, collisions: Counter, used: set[str]) -> str:
         candidate = f"{candidate}__{sha256_text(identity)[:8]}"
     used.add(candidate)
     return candidate
+
+
+def item_enchantments(components: dict) -> list[dict]:
+    values = []
+    for part in split_top_level(raw_component(components, "enchantments")):
+        key, _, value = part.rpartition(":")
+        level = primitive(value)
+        if not key or not isinstance(level, int):
+            raise ValueError(f"Unexpected enchantment component: {part}")
+        values.append({"id": normalize_identifier(key.strip()), "level": level})
+    return values
+
+
+def build_enchantments(records: list[dict]) -> list[dict]:
+    result = []
+    for entry in records:
+        display = entry["guide"]["display"]
+        result.append({
+            "id": entry["id"],
+            "name": json_rich_text(display["title"]).lstrip("📖💀 "),
+            "description": json_rich_text(display["description"]).strip(),
+            "maxLevel": entry["definition"]["max_level"],
+            "sources": entry["sources"],
+        })
+    return result
 
 
 def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> dict:
@@ -470,8 +511,20 @@ def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> di
         | combat_stat_lines
         | single_use_lines
     )
-    description_indices = [index for index in range(len(lore)) if index not in hidden_description_lines]
+    description_indices = [
+        index for index, line in enumerate(lore)
+        if index not in hidden_description_lines and line.strip("⊱ ") != "请输入文本"
+    ]
     description = [lore[index] for index in description_indices]
+    if any("$(cd)" in line for line in description):
+        caller = next(
+            record for record in records if record.get("cooldownByPlayerCount")
+        )
+        seconds = list(caller["cooldownByPlayerCount"].values())
+        description = [
+            f"冷却 {min(seconds)}–{max(seconds)} 秒，随开局人数增加而缩短。" if "$(cd)" in line else line
+            for line in description
+        ]
     description_rich = [
         {"line": description_index, "segments": rich_lore[lore_index]["segments"]}
         for description_index, lore_index in enumerate(description_indices)
@@ -528,6 +581,7 @@ def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> di
         "subcategory": subcategory,
         "categoryTag": item_category_tag(category, subcategory),
         "singleUse": single_use,
+        "enchantments": item_enchantments(components),
         "tags": list(dict.fromkeys(tags)),
         "lore": lore,
         "description": description,
@@ -550,6 +604,7 @@ def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> di
         },
         "stats": {
             "cooldownSeconds": player_cooldown_seconds,
+            "activeCooldownSeconds": lore_cooldown_seconds if combat_cooldown_seconds is not None else None,
             "damage": player_damage,
             "attackRange": lore_attack_range,
             "consumeSeconds": consumable.get("consumeSeconds") if consumable else None,
@@ -594,8 +649,12 @@ def apply_item_override(item: dict, overrides: dict) -> dict:
 
 def build_items(raw_records: list[dict], overrides: dict) -> tuple[list[dict], dict[str, str], set[str]]:
     groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    concrete = {item_identity(record) for record in raw_records if "$(" not in item_identity(record)[0]}
     for record in raw_records:
         model, name = item_identity(record)
+        # A damaged stack can be restored by a macro, e.g. tarot_$(damage).
+        if "$(damage)" in model and (model.replace("$(damage)", "0"), name) in concrete:
+            model = model.replace("$(damage)", "0")
         if not name:
             continue
         groups[(model, name)].append(record)
@@ -657,6 +716,8 @@ def link_recipe_ingredient(ingredient: dict, items: list[dict], item_id_override
     identifier = ingredient.get("item") or ""
     model = ingredient.get("itemModel") or ""
     linked = items_by_id.get(item_id_override) if item_id_override else None
+    if item_id_override and not linked:
+        raise ValueError(f"Recipe ingredient references an unknown item: {item_id_override}")
     if not linked and identifier and not identifier.startswith("minecraft:"):
         linked = items_by_id.get(identifier.split(":", 1)[-1]) or items_by_model.get(identifier)
     if not linked and model:
@@ -757,7 +818,16 @@ def magic_lore_stats(lore: list[str]) -> dict:
         duration = duration_match.group(1).strip()
     if unlock_match:
         unlock = unlock_match.group(1).strip()
-    return {"mpCost": mp, "cooldownSeconds": cooldown, "duration": duration, "unlockCondition": unlock}
+    header = next((line for line in lore if "⌚" in line and "🔮" in line), "")
+    distance = re.search(r"([0-9.]+)\s*📏", header)
+    chant = re.search(r"([0-9.]+)s\s*📖", header)
+    mp_range = re.search(r"([0-9.]+)~([0-9.]+)\s*🔮", header)
+    return {
+        "mpCost": mp, "cooldownSeconds": cooldown, "duration": duration, "unlockCondition": unlock,
+        "range": float(distance[1]) if distance else None,
+        "chantSeconds": float(chant[1]) if chant else None,
+        "maxMpCost": float(mp_range[2]) if mp_range else None,
+    }
 
 
 def magic_unlock_condition(raw: dict, branch_id: int, generation: str, lore_condition: str | None) -> str | None:
@@ -782,7 +852,10 @@ def build_magics(raw: dict, overrides: dict) -> list[dict]:
         grouped[record["branchId"]].append(record)
     properties = raw.get("properties", {}).get("branches", {})
     magics = []
+    pool = raw.get("randomPool")
     for branch_id in sorted(grouped):
+        if str(branch_id) in overrides.get("hiddenIds", []):
+            continue
         all_records = grouped[branch_id]
         generation = "modern" if any(record["generation"] == "modern" for record in all_records) else "legacy"
         selected = [record for record in all_records if record["generation"] == generation]
@@ -797,7 +870,7 @@ def build_magics(raw: dict, overrides: dict) -> list[dict]:
         unlock_item_source = None
         for variant_key in sorted(by_variant, key=lambda key: MAGIC_VARIANT_ORDER.get(key, 99)):
             candidates = by_variant[variant_key]
-            candidate = max(candidates, key=lambda record: len(record["item"]["presentation"].get("lore", [])))
+            candidate = candidates[0] if pool else max(candidates, key=lambda record: len(record["item"]["presentation"].get("lore", [])))
             item = candidate["item"]
             presentation = item["presentation"]
             lore = presentation.get("lore", [])
@@ -808,14 +881,25 @@ def build_magics(raw: dict, overrides: dict) -> list[dict]:
                 continue
             property_index = MAGIC_VARIANT_ORDER.get(variant_key)
             if property_index and prop_fields:
-                stats["mpCost"] = prop_fields.get(f"dmp{property_index}", stats["mpCost"])
-                stats["cooldownSeconds"] = prop_fields.get(f"cd{property_index}", stats["cooldownSeconds"])
+                # A negative tenths digit delegates the timer and cost to the skill itself.
+                seconds = prop_fields.get(f"cd{property_index}")
+                tenths = prop_fields.get(f"cd{property_index}d", 0)
+                if tenths >= 0:
+                    stats["mpCost"] = prop_fields.get(f"dmp{property_index}", stats["mpCost"])
+                    if seconds is not None:
+                        stats["cooldownSeconds"] = seconds + tenths / 10 if tenths else seconds
+            timer = raw.get("timers", {}).get(f"{branch_id}{variant_key}")
+            if timer and generation == "modern":
+                stats["cooldownSeconds"] = timer["cooldownSeconds"]
             variants.append(
                 {
                     "id": variant_key,
                     "kind": MAGIC_VARIANT_LABEL.get(variant_key, variant_key.upper()),
                     "name": presentation.get("name") or MAGIC_VARIANT_LABEL.get(variant_key, variant_key),
-                    "lore": lore,
+                    "lore": [
+                        re.sub(r"§[0-9a-fklmnor]", "", line, flags=re.I).replace("玩家cr造成", "玩家造成")
+                        for line in lore
+                    ],
                     "stats": stats,
                     "minecraft": {
                         "baseItem": item["definition"]["baseItem"],
@@ -823,6 +907,7 @@ def build_magics(raw: dict, overrides: dict) -> list[dict]:
                         "components": item["definition"]["components"],
                     },
                     "source": item["source"]["file"],
+                    "timerSource": timer["source"] if timer else None,
                     "image": {"path": f"assets/magics/{slugify(presentation.get('itemModel', 'missingno'))}.png", "resolved": False, "source": None},
                 }
             )
@@ -842,16 +927,19 @@ def build_magics(raw: dict, overrides: dict) -> list[dict]:
             release_variant = next((variant for variant in variants if variant["id"] == "c"), None)
             if release_variant is not None:
                 release_variant["stats"]["unlockCondition"] = (
-                    f"压力值大于 {modern_unlock_value} 后，丢出联携术即可解锁"
+                    f"魔女化进度达到 {modern_unlock_value} 后，使用解放术解锁道具"
                 )
                 release_variant["unlockSources"] = list(dict.fromkeys(filter(None, [
                     raw.get("properties", {}).get("source"),
-                    next((variant["source"] for variant in variants if variant["id"] == "b"), None),
+                    *raw.get("unlockSources", []),
                 ])))
         profile = {
             "characterName": prop_fields.get("name"),
             "roleName": prop_fields.get("role_name"),
             "unlockValue": prop_fields.get("unlock_value"),
+            "difficulty": prop_fields.get("difficulty"),
+            "specialty": re.sub(r"§[0-9a-f]", "", prop_fields.get("specialty", ""), flags=re.I),
+            "inRandomPool": pool["min"] <= branch_id <= pool["max"] if pool else None,
         }
         branch = {
             "id": branch_id,
@@ -881,6 +969,7 @@ def build_tasks(raw_records: list[dict], overrides: dict) -> list[dict]:
             "id": task_id,
             "category": record["category"],
             **fields,
+            "name": fields["name"].strip("\u200c\u200b "),
             "source": record["source"],
             "rawPayload": record["rawPayload"],
         }
@@ -1008,6 +1097,7 @@ def build_domain(raw: dict, overrides: dict) -> tuple[dict, set[str]]:
     domain = {
         "items": items,
         "recipes": recipes,
+        "enchantments": build_enchantments(raw["enchantments"]["records"]),
         "magics": build_magics(raw["magics"], overrides.get("magics", {})),
         "tasks": build_tasks(raw["tasks"]["records"], overrides.get("tasks", {})),
         "talents": build_talents(raw["talents"]["records"], overrides.get("talents", {})),

@@ -1,12 +1,116 @@
 {
   "schemaVersion": 3,
   "source": "resource",
-  "recordCount": 468,
+  "recordCount": 660,
   "records": [
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/anan.png",
+      "target": "assets/characters/anan.png",
+      "sha256": "b86d3da091ade357835b104906baad09a8bc089a4a35766eaf2b3d22d68200db"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/arisa.png",
+      "target": "assets/characters/arisa.png",
+      "sha256": "ae1c12a3093577fd4230299266caeb0d5e51fd5ff117e61bbd1b1790cf24eead"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/ema.png",
+      "target": "assets/characters/ema.png",
+      "sha256": "d3aa121137c4f1fda72c7502971d6857e7cfeb9b523e6adb7cd384f6ab8d86db"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/hanna.png",
+      "target": "assets/characters/hanna.png",
+      "sha256": "56f1ee844322f9471bbee3cd7b84522c96c1c4fd8f22084ee854e67814a4ad05"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/hiro.png",
+      "target": "assets/characters/hiro.png",
+      "sha256": "aa6979b3ec66ffb62721188264b761e7c5d94a54c001b6b7fe30b67362240611"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/koko.png",
+      "target": "assets/characters/koko.png",
+      "sha256": "072da84c4c28281b7dd4bc4f4a8d0755dc5a747e96ff0a96e41795cb20900752"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/kurobe.png",
+      "target": "assets/characters/kurobe.png",
+      "sha256": "c10394a6b172f51f5d4a5105ec9c6c6ce8dfe27d3dd42027314836698439ae97"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/maago.png",
+      "target": "assets/characters/maago.png",
+      "sha256": "3385be21d74c1b90e157d79c1562c054489747f0d79bc46c8714c184c8323e66"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/meruru.png",
+      "target": "assets/characters/meruru.png",
+      "sha256": "a545c01dcf98b112f01df19937d6d92b6795310fd48f35bb5526c51ebd6f4de5"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/miria.png",
+      "target": "assets/characters/miria.png",
+      "sha256": "f4c312e90e0551362cc544797f1673237236ac5e4d3efb9dd6f4f2e838c609b6"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/nanoka.png",
+      "target": "assets/characters/nanoka.png",
+      "sha256": "cd54a2582052d7080182e9c6f65423fb845328bc0386fda3e513f7eb5d6e3800"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/noa.png",
+      "target": "assets/characters/noa.png",
+      "sha256": "babe4d4a181d953d7fe683a03ebfcf9dadfce4f661a4e2ba55d7dc23bec95009"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/reia.png",
+      "target": "assets/characters/reia.png",
+      "sha256": "ed5ab36e843e0ead415f0c63b36221128b9a85835295dcfc48d386755afc5d4e"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/sherii.png",
+      "target": "assets/characters/sherii.png",
+      "sha256": "f4db8bcbc84017a63b9877fd5e6957637aa583d5acbbab3fe024d996ef4f6de9"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/warden.png",
+      "target": "assets/characters/warden.png",
+      "sha256": "18b8d3e94033d3b3cedaa4c83e6d538ce42481f42a484b6cd5c79547a9330ec5"
+    },
+    {
+      "kind": "character",
+      "source": "assets/plugin/textures/item/yuki.png",
+      "target": "assets/characters/yuki.png",
+      "sha256": "535474164afd9e79ff0ff0195b473b7291764d9d2d11aee2df989cadc97bd065"
+    },
     {
       "kind": "item-icon",
       "source": "resource:item-model",
-      "target": "assets/items/357magnum.png",
+      "target": "assets/items/357magnum__38magnum.png",
+      "sha256": "262e6683bb79b6e12613761e801b72c06104e50cdf3939a6e5a564e6f761085c",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/357magnum__orange1.png",
       "sha256": "262e6683bb79b6e12613761e801b72c06104e50cdf3939a6e5a564e6f761085c",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
@@ -24,6 +128,14 @@
       "source": "resource:item-model",
       "target": "assets/items/anchor.png",
       "sha256": "ad6c0ef0c94da642bf3f8ddd595b1c08f4039f56b0527979227722b310107d27",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/apple.png",
+      "sha256": "baa2fd75c3a74d6fd34196dd2eaf592a5f0394a52031e6a212bf50970fcf8130",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -62,8 +174,32 @@
     {
       "kind": "item-icon",
       "source": "resource:item-model",
+      "target": "assets/items/baseball_bat.png",
+      "sha256": "57f698cfcb81c51cf1152cb24aebc4a984156699c1b91e595015ef0c323e8e47",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
       "target": "assets/items/beethoven.png",
       "sha256": "d77ea7e41412bdedd7d135589507305a412630d48db4296921503187f0a1422e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/black_dye.png",
+      "sha256": "9ed4d7b2798a341370b2686c4de502ceab0a8d76e0d1c984ec2349b7da50178e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/black_stained_glass_pane.png",
+      "sha256": "c270739dbc6de7d5017b8ed030c55cfb720d3df02824f69bc2ae351935237936",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -103,7 +239,39 @@
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/blue_ice.png",
-      "sha256": "9c5e8a324b2c49ca516d5b721e28f0dea185124c051ddccaeb67daeefee6a44d",
+      "sha256": "f7459dbaa05a928a8956d54d1255309c82e20151fe0c3b4704c49008ce8d1d61",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/bone_meal.png",
+      "sha256": "6a26f6daefe956873c40491b02bc0ce09ee75f10d8a37d919f1d49fa0d8f4106",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/book__book.png",
+      "sha256": "09c7e60e490565c107b5f3da391385ddf0f95a022412a1aaeb100ca0477d1a33",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/book__diary.png",
+      "sha256": "09c7e60e490565c107b5f3da391385ddf0f95a022412a1aaeb100ca0477d1a33",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/book__give.png",
+      "sha256": "09c7e60e490565c107b5f3da391385ddf0f95a022412a1aaeb100ca0477d1a33",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -112,6 +280,22 @@
       "source": "resource:item-model",
       "target": "assets/items/branch.png",
       "sha256": "bcdb3dfa86cbf468bdb5a81de7c16d8703f66f5b5f3026290b269fb1d1738587",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/bread.png",
+      "sha256": "cfd4ce9b3290c0a47def24e3a6850ced7fdd311483245c7e8db1c9c660b57258",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/breeze_rod.png",
+      "sha256": "0078b8beec2c4fa389dcf0e3bf8018f35b44e938b8aab18f308c71342da87b2e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -127,7 +311,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/broken_umbrella__cursed_umbrella.png",
-      "sha256": "4d27f32c36fa65f53590b0c1fa34717e7a724e02afdac70afc9b41b4df2aac9a",
+      "sha256": "bff020fbcb5a3c34f469c37ead4a1cdffabb15dba9b778491c23d17f3a39f032",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -135,7 +319,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/broken_umbrella__purple1.png",
-      "sha256": "b31c9b839714875241234004d84e366bd5fee5befe2f6b3737e869dc5c403c62",
+      "sha256": "37475b8b27884db8a038c9085f6e5de231f522eabde53a227d13823264da2d6e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -150,6 +334,14 @@
     {
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/brown_bundle.png",
+      "sha256": "aee265ca55a2fb8ca5d645a87a689bf820b439d2d6d04c9065da6863eb104b33",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/brown_candle.png",
       "sha256": "ecdf83909d8e11e9954921308ca11f55754be9c6d883acd62081ef9d10b18a3f",
       "renderer": "block-model-renderer@2.17.0",
@@ -158,8 +350,24 @@
     {
       "kind": "item-icon",
       "source": "resource:item-model",
+      "target": "assets/items/burn_ointment.png",
+      "sha256": "890d13a9490bca1af11a68f6c7c1f01db9c83200a47e146c7ed8eb0f7bf026e2",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
       "target": "assets/items/burn_stick.png",
-      "sha256": "791f1af0a0c6922734152b18e4a8b07ecb51c08368633e64523c7eb4c2a83a53",
+      "sha256": "0c65155870ec0bb5a11818d6dd46c958eefcf7440b42570d68c06a19717b5795",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/cake.png",
+      "sha256": "c56dfca84c2ad975d3c6d61caf12696c0ded154f22762e543073ce08aa50635c",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -175,7 +383,15 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/candlestand.png",
-      "sha256": "6e30e82e6231f93e81594b3415571418af1f616cd90ef75bb22101e0e477b874",
+      "sha256": "24f0a02088f191ecdfb2c85dbcaf5a501aa1bb4a5e51bcfb4c756f7d10347086",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/ceremonial_deactived.png",
+      "sha256": "ebe92904b83de958a915b7c82bffd330aa9fd7a218d0cb81be11278bdb457de5",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -183,7 +399,15 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/ceremonial_sword.png",
-      "sha256": "bbfb77213febb01522dd99af9f4fe68501d1604621266a3b62de951ab87e51e3",
+      "sha256": "ebe92904b83de958a915b7c82bffd330aa9fd7a218d0cb81be11278bdb457de5",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/chainmail_chestplate.png",
+      "sha256": "27a5c62073dd67279ca65eb6d1f27d9d647687f4b5cd681e3fe8f6f1ca170bd0",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -221,9 +445,41 @@
     },
     {
       "kind": "item-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/items/conch.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "sha256": "fd44b2f26810414c542ee72faccdaf4c6b74390cd1523b2a0c249f4233944ab7",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/cooked_beef.png",
+      "sha256": "a4c675b197baad26937839ef5dc6a5ebd1ae48242a667e536a8f7d6b1127606e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/cookie.png",
+      "sha256": "dbdefe51df8d4e8b16947951991db01cb61a8da81746f0d90c6979d95bfc6040",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/copper_dagger.png",
+      "sha256": "8bd4e8deaf4566cdf534c4dea0f767a317b14850b3686e0280660145bbbdf1ff",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/creeper_spawn_egg.png",
+      "sha256": "970e1e16f6805d2e02b8eec874c487b05d5a917cdb8c9e44ad0f50cc8bf8a147",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -279,7 +535,15 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/dandelion_water.png",
-      "sha256": "0769c336cf1c3d1bc2a685a09a477c26b6e4b3fac2c27bbfa5d4ea2d20f81945",
+      "sha256": "8716d3a1b9dbbafc2ff15cf40da35e49290b3d45da7b4264f2bab082633ac47f",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/dark_art.png",
+      "sha256": "e86a64a4ca9fc8d2183b937fc3beb44284b9270f2da066d163dc4197d94998ce",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -287,7 +551,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/deathbook.png",
-      "sha256": "fe998bf8c13a3863a5bdd00362e6b97bcffb02849c1de08f3dc4f67838a58af7",
+      "sha256": "fd78d1a17d8db1f764df6cc58b1746c8eda5aeefafa8cdc2558cd1f6cffb8565",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -311,7 +575,7 @@
       "kind": "item-icon",
       "source": "resource:placeholder:manosaba:item/missingno",
       "target": "assets/items/destructive_ai.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "sha256": "2ac5848916a60691cbde771ea2c2cb26b6098ab984871a01d7e06c47398fe6d7",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -325,6 +589,14 @@
     },
     {
       "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/diamond.png",
+      "sha256": "d246b49db502369af6bc7fe81616d288eb483c93d3cae521530760a832cb55ac",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/doll.png",
       "sha256": "42bd7a6cedb55a55b4b19e10534706b20743c26bfdec096a02f0114bb1cd62d6",
@@ -333,17 +605,33 @@
     },
     {
       "kind": "item-icon",
-      "source": "resource:item-model",
-      "target": "assets/items/drug_13.png",
-      "sha256": "56a823ceea6af1478dac99295133cd361d421831496f4af8f368c4a865bd94e7",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/dragon_breath__expired_glue.png",
+      "sha256": "2065bdb5ea6f6b03f8fdba217407218bd7a64051505fb7b33cb6f679599f8019",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "item-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/items/drug_13.png",
+      "sha256": "ce6fb3139d4fdc2137a1f3dcf680cb6c16bfb969dfda3ea1779823c9bc4c9a60",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/duplicator.png",
+      "sha256": "2e204d9141068775313d6f7a39421ec9c636f847ed6cdcc0299de2bb0f858538",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
       "target": "assets/items/dynamic_auxiliary_device.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "sha256": "a14c3848dd564bfc23342981dce27bfef2a7802350132b7c3d9d1b363ac3139c",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -365,7 +653,7 @@
     },
     {
       "kind": "item-icon",
-      "source": "resource:compatibility-texture:manosaba:item/echo",
+      "source": "resource:item-model",
       "target": "assets/items/echo.png",
       "sha256": "a5e826cfc5cd44f7ccbef545382003fc11c21609fe81bb9a34fcc967670681f8",
       "renderer": "block-model-renderer@2.17.0",
@@ -381,6 +669,14 @@
     },
     {
       "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/egg.png",
+      "sha256": "b72cceebdcb108809024e3fc2ca6698ded039448492b1c1047cbb0d4b4633be6",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/electric_baton__electric_baton_off.png",
       "sha256": "6d115155affb3211794d3c9e610f16ebb9e4d33f7c18bb862b2680cf7e94a780",
@@ -391,7 +687,15 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/electric_baton__electric_baton_on.png",
-      "sha256": "6d115155affb3211794d3c9e610f16ebb9e4d33f7c18bb862b2680cf7e94a780",
+      "sha256": "23c00b944599925251d7d6a28a40d935c910292dd87f6721296a2cef37977329",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/electric_guitar.png",
+      "sha256": "919aff06062328172e61f43ea0a0f3db755aa63b27bdd2c8235889aea6ee1064",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -414,8 +718,16 @@
     {
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/enchanted_golden_apple.png",
+      "sha256": "50c378fad19564bed4e61d39e892ba475c3d39631e72818957c5ebed17a20460",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/end_crystal.png",
-      "sha256": "97bb812dcd749a55582f0201863424d799cfdfb507b16f1a34b7df9469c7e3d8",
+      "sha256": "caeef53ce5a3d795b305ba351adc53b1f9b79e23e305a492755bb315c9c1914f",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -424,6 +736,22 @@
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/ender_eye.png",
       "sha256": "117663aa2e180aafda2428ce7101137006edcca92ff0b506e3429bc659ee3bfc",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/ender_pearl.png",
+      "sha256": "146889fed808ae2a40afb073f013347e785d6f7e37443d8b6a3cb0bd0ca25b21",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/eternal_night.png",
+      "sha256": "5fe23ae0db2d315a1d529a2c4384e075a3ab1e4bf7e396d7502aa82929e7c892",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -455,7 +783,31 @@
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/feather.png",
-      "sha256": "36ea0aba810e060b912949c466a279232f8946482492d9e3e3147a69a9fbe99e",
+      "sha256": "a093129ae4e4d8ef944d76947081e1a2407e1bc9098b6f045abcf91505e2355b",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/filled_map__photo.png",
+      "sha256": "0a999304cd072a0bef0e08ee2873d21085f5d8cae58d9dd10ca0446243546bdc",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/filled_map__strange_paper.png",
+      "sha256": "0a999304cd072a0bef0e08ee2873d21085f5d8cae58d9dd10ca0446243546bdc",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/fire_spear.png",
+      "sha256": "851ce2efd45888ffb30b96b32342b071ad3c7afea397e5796fff12af79244551",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -472,6 +824,14 @@
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/flint.png",
       "sha256": "8b1c36cb1aca5767b5d418eace15278020233703cbec4c8ba8cf9f5a25735b4b",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/flow_pottery_sherd.png",
+      "sha256": "bf5b8cfe029882290fd0560a91e580bce575b98486229cad8f62bd9cc3036d61",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -510,8 +870,32 @@
     {
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/glass_bottle.png",
+      "sha256": "d2279e273227934eec3c0ba87746ee0a69ee90bf5c0ec0e1bed44a3974968f23",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/glow_berries.png",
+      "sha256": "62f9e31f20508b4750b6126e59e283e27f613f167dfb00853dabf83be3fe4d9c",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/glowstone.png",
-      "sha256": "e1ee9de5598cbdf7eade6b6b7d80ae2da2a94a3275c6841f197c6343839b5f1a",
+      "sha256": "5517e026c2c461404d297e1d99613c20daf186a1f7e68effc1ddd48eaeb32653",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/golden_apple.png",
+      "sha256": "39923bad1ea424e9361b6f3cdf9e6ef82df66022ca0e90debe2489c9f186b660",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -528,6 +912,14 @@
       "source": "resource:item-model",
       "target": "assets/items/grilled_pear.png",
       "sha256": "f45894a46ba5eef90b1869ceccadc4146bd840ec03eecf6724a0335563ff6adc",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/grindstone.png",
+      "sha256": "13eb97a05ce219ef8e24c989cd8c02efac09cebd3f1425d87ecb7422b155e71a",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -551,7 +943,7 @@
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/heavy_core__electric_grenade.png",
-      "sha256": "caa774b4e149134257e6356565ff18179ecef36d39fa05e5073635d1dcd63a2e",
+      "sha256": "b090b6d9491b3e3de80726ce00e4e0d77bc022418fdc9630c3602601e126afe4",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -559,7 +951,7 @@
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/heavy_core__electric_grenade_warm.png",
-      "sha256": "caa774b4e149134257e6356565ff18179ecef36d39fa05e5073635d1dcd63a2e",
+      "sha256": "b090b6d9491b3e3de80726ce00e4e0d77bc022418fdc9630c3602601e126afe4",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -567,7 +959,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/highlighter.png",
-      "sha256": "251d137944c432f8484fe3ba0845d5183fe5b0967366a616fd01ba1d67f94bdf",
+      "sha256": "fb98abd5813bbd3bff1799dcbb21d5249c471ea7033f9ae13970fd09e157702e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -576,6 +968,14 @@
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/honey_bottle.png",
       "sha256": "1f80cda744781ce3a682ea924f4a92625e17f1ab1f9eed629a2758f320e51f54",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:placeholder:manosaba:item/missingno",
+      "target": "assets/items/hyacinth.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -597,9 +997,25 @@
     },
     {
       "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/iron_nugget.png",
+      "sha256": "82f6883159c3c62d80533a46b375f24f22b3b2c6867537e72f9e2b934c25eb76",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/katana.png",
-      "sha256": "109da496dfbf949b0087ebfa15fbb0062fe7091d568c9aec9aa851bd09c25021",
+      "sha256": "6185ae093f9cd2664e85ed96ae8052884093aabf1c33db1e20c606d552292723",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/kikai_no_tsubasa.png",
+      "sha256": "9a14acb7bf8a2b9efc609fc94dad0c13fb485eac0d1b10191dbadd845fe64646",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -607,7 +1023,31 @@
       "kind": "item-icon",
       "source": "resource:compatibility-item-model:manosaba:killer_trakcer",
       "target": "assets/items/killer_tracker.png",
-      "sha256": "1f55bb46dfcd7b94e4ec2394232196d5cb1b82ea24bb52a34e443bd52287c2f6",
+      "sha256": "7914ea3c129f872d662a3306ea353c5a730fe33d8d52094344fbced983a71987",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/kitchen_knife.png",
+      "sha256": "21a68a09a03520879774f95a2c8de9693d608ca9c25fda26910f094247755316",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/knuckles.png",
+      "sha256": "022f25836d90e313d5f6ad8e55f65582c59b4593dbe60308652d2a6d995fc518",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/lancet.png",
+      "sha256": "90e4a8c6e3cc14eedbff773585b42593d788054bea441d0157c1a513159b7809",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -630,7 +1070,111 @@
     {
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
-      "target": "assets/items/light_gray_dye.png",
+      "target": "assets/items/leather_boots__common_boots.png",
+      "sha256": "611fd9443d9c515eb0c39f92d9586b59d253e87a8d4c93246020f7dfe94c35b9",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_boots__worn_boots.png",
+      "sha256": "611fd9443d9c515eb0c39f92d9586b59d253e87a8d4c93246020f7dfe94c35b9",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_chestplate__common_chestplate.png",
+      "sha256": "c46ae8aa5c63aad5e600a1e084241759eb091ed328a29ad3b95f93264ecea4a1",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_chestplate__emma.png",
+      "sha256": "48f3bfd98cfcc2fe83e4e1c7fcb98f3a7f6abecd39a14394cfead203c689f3b8",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_chestplate__hanna.png",
+      "sha256": "48f3bfd98cfcc2fe83e4e1c7fcb98f3a7f6abecd39a14394cfead203c689f3b8",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_chestplate__hiro.png",
+      "sha256": "48f3bfd98cfcc2fe83e4e1c7fcb98f3a7f6abecd39a14394cfead203c689f3b8",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_chestplate__sherry.png",
+      "sha256": "48f3bfd98cfcc2fe83e4e1c7fcb98f3a7f6abecd39a14394cfead203c689f3b8",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_chestplate__worn_chestplate.png",
+      "sha256": "c46ae8aa5c63aad5e600a1e084241759eb091ed328a29ad3b95f93264ecea4a1",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_helmet__common_helmet.png",
+      "sha256": "599c37e3fba636113f51474a0febbf1b63ff681287e3df7c0f21bd98f29ed037",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_helmet__worn_helmet.png",
+      "sha256": "599c37e3fba636113f51474a0febbf1b63ff681287e3df7c0f21bd98f29ed037",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_leggings__common_leggings.png",
+      "sha256": "d4da1df9942647b2b9a9db6445a2e4ea83fbf306bedd49f8b9e03393fc285c01",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/leather_leggings__worn_leggings.png",
+      "sha256": "d4da1df9942647b2b9a9db6445a2e4ea83fbf306bedd49f8b9e03393fc285c01",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/light_gray_dye__crude_potassium_cyanide.png",
+      "sha256": "feedd96c9f717089a227062cbce83aea28c2239c99445edc3cff41599fdacc3c",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/light_gray_dye__toothpaste.png",
       "sha256": "feedd96c9f717089a227062cbce83aea28c2239c99445edc3cff41599fdacc3c",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
@@ -646,7 +1190,55 @@
     {
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
-      "target": "assets/items/lingering_potion.png",
+      "target": "assets/items/lingering_potion__potion1.png",
+      "sha256": "c8247815969905faa03ee824d8d6167866bfda952eb90739adc1aabfcfaf560e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/lingering_potion__potion1__4a9d5dd9.png",
+      "sha256": "c8247815969905faa03ee824d8d6167866bfda952eb90739adc1aabfcfaf560e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/lingering_potion__potion2.png",
+      "sha256": "c8247815969905faa03ee824d8d6167866bfda952eb90739adc1aabfcfaf560e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/lingering_potion__potion3.png",
+      "sha256": "c8247815969905faa03ee824d8d6167866bfda952eb90739adc1aabfcfaf560e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/lingering_potion__potion4.png",
+      "sha256": "c8247815969905faa03ee824d8d6167866bfda952eb90739adc1aabfcfaf560e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/lingering_potion__potion5.png",
+      "sha256": "c8247815969905faa03ee824d8d6167866bfda952eb90739adc1aabfcfaf560e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/lingering_potion__potion6.png",
       "sha256": "c8247815969905faa03ee824d8d6167866bfda952eb90739adc1aabfcfaf560e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
@@ -661,9 +1253,17 @@
     },
     {
       "kind": "item-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/items/magent_bomb.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/map__cloth.png",
+      "sha256": "5af964d5bed66b4c9186f48a03175fc9cd8d45d831c4b1f2512efacda443ece5",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/map__sandpaper.png",
+      "sha256": "5af964d5bed66b4c9186f48a03175fc9cd8d45d831c4b1f2512efacda443ece5",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -679,7 +1279,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/match.png",
-      "sha256": "14f9f1d10143f80fbbf789cc0a6e2b2209599038457f0c32593d72da67e11b64",
+      "sha256": "722e8951aab9f472d78e3920e44643767c6269d0ae229a0b5602ea49e13c0d7c",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -711,7 +1311,39 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/mirror.png",
-      "sha256": "c2fa5ae5f7a3c8855931526fc6d39fe886d3bdc4cf1122c805fe58c3a024abf2",
+      "sha256": "6b658ec11fdb20d574d5e3ea9460c48406fe7b0ddc14b7206739b9f6c7cbe695",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/nether_brick.png",
+      "sha256": "a062cfbbda1bf03fc401a9974c4434dd7c418f8f541c4f18f9947835351cc3bf",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/nether_star.png",
+      "sha256": "e0b03037e93ff5f364d3286b9fd7311f888cde7e2d74816ff6b5b31c4a9cf369",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/nether_wart__give_brittlegill.png",
+      "sha256": "96e2ec1eb3bb797b9d76ef57de7b74356cebf0ddaf3f253c6f391fbc959d34a3",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/nether_wart__medicine_wart.png",
+      "sha256": "96e2ec1eb3bb797b9d76ef57de7b74356cebf0ddaf3f253c6f391fbc959d34a3",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -743,7 +1375,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/nnk_rifle.png",
-      "sha256": "d0d93bcfcca0df3d0884b03b90f40f5fac0da602dfa28c1c56526579bb56fed7",
+      "sha256": "553ab3eb0f361ec9d83aec4ef60ebcd8a1bc16dee09ffd447f0fa92a109b4ad5",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -759,7 +1391,39 @@
       "kind": "item-icon",
       "source": "resource:compatibility-item-model:manosaba:paintwheel",
       "target": "assets/items/palette.png",
-      "sha256": "4f49cc6049ae5b1498b56150bf3396125b3fc2e7d9bc38952272909bc218243c",
+      "sha256": "ffe67e8edf37655b746d0f9c56f2f86701d99aec95564a3959c1fed1d1bea8f5",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/paper__burnt_paper.png",
+      "sha256": "01801f3d2c448ff80b7744d66805de90c8864e1f3b670fc2edb03af822d86d98",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/paper__give.png",
+      "sha256": "01801f3d2c448ff80b7744d66805de90c8864e1f3b670fc2edb03af822d86d98",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/paper__give__b5a6adbc.png",
+      "sha256": "01801f3d2c448ff80b7744d66805de90c8864e1f3b670fc2edb03af822d86d98",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/paper__tore_paper.png",
+      "sha256": "01801f3d2c448ff80b7744d66805de90c8864e1f3b670fc2edb03af822d86d98",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -767,7 +1431,7 @@
       "kind": "item-icon",
       "source": "resource:compatibility-item-model:manosaba:shield",
       "target": "assets/items/parry.png",
-      "sha256": "e534358087e27b37f61302a262f92e08acaec706d9f3d6c2d7aec05249ca39fc",
+      "sha256": "ca7dac51184a0406ed4cafc4948db2259a373938a0ed053810f9f49304f0e583",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -798,16 +1462,64 @@
     {
       "kind": "item-icon",
       "source": "resource:item-model",
-      "target": "assets/items/pike.png",
-      "sha256": "d7d5b3bf998ed69bb9168578bb238a171771e00003e4ddfbd1b65505fdcec998",
+      "target": "assets/items/pike__lance.png",
+      "sha256": "09d90fa531454f961431cd07bc400d8cc8e5571c741b8023ac2424145ad7c961",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/pike__pike.png",
+      "sha256": "c2b945cf0c68094b47a9b81b0a2e20aed15a28ad33ced71da2c88bbc6bc36e6e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "item-icon",
       "source": "minecraft-1.21.10:profile",
-      "target": "assets/items/player_head.png",
-      "sha256": "6c5c868f15b585b7f2159ef02ae3ec70986b50d44e5ad3446d012b1399bb151d",
+      "target": "assets/items/player_head__angle_grinder.png",
+      "sha256": "c6bea3b4ae858a72952400cbe6f996cfb3d5ceb752e5a6187dd102231ac54894",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:profile",
+      "target": "assets/items/player_head__broken_gauge.png",
+      "sha256": "c6bea3b4ae858a72952400cbe6f996cfb3d5ceb752e5a6187dd102231ac54894",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:profile",
+      "target": "assets/items/player_head__creative_ai.png",
+      "sha256": "c6bea3b4ae858a72952400cbe6f996cfb3d5ceb752e5a6187dd102231ac54894",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:profile",
+      "target": "assets/items/player_head__uncharged_angle_grinder.png",
+      "sha256": "c6bea3b4ae858a72952400cbe6f996cfb3d5ceb752e5a6187dd102231ac54894",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/polished_granite_slab.png",
+      "sha256": "17da7832f6cadf4b65b56ca5af6ebc7736fddd656c85be27e4dc810b1486b322",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/potato.png",
+      "sha256": "7c1e295311eb5f1cbdc35f1745b0afa3c6eb50fe794862fac9860151edc74a36",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -829,9 +1541,25 @@
     },
     {
       "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/prismarine_crystals.png",
+      "sha256": "91483a7774358ad515959033d836e1327370b843e1e6ec517a72903baf1a0a15",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/prison_warden.png",
-      "sha256": "a61a68d87393691d8a4655a4bf695386170da4bfed79e7773731b6fb4cc3e78c",
+      "sha256": "eb334e274e8111132556163b11351f882be0729e2b0218045f0dcf1ecd0f7700",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/projector.png",
+      "sha256": "a1086fdf8185dcacd2af665cb9ce6ebb5378d3f5760826b7b627d96dd24641e5",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -845,9 +1573,25 @@
     },
     {
       "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/quartz.png",
+      "sha256": "fd14ea03a9cb52a0dd5b83b5a07da36a05914c32920368c4d5280bc9cdf5c649",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/rapier.png",
       "sha256": "8c2d8b3cb4b055f421b7c8f9c090a3c6310e1d64ceb899ce9abd6293f347846d",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/recovery_compass.png",
+      "sha256": "c80f09b866a6fab66440f5db4877ff85241f5e10666600a17ed2f4de382da8da",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -877,6 +1621,14 @@
     },
     {
       "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/resin_clump.png",
+      "sha256": "36c69a45b4df59b51a6bc0786c70a63d4f00e55384a81b48ad59fb961ced6f9c",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
       "source": "resource:placeholder:manosaba:item/missingno",
       "target": "assets/items/resonance_laser.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
@@ -887,7 +1639,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/revolver.png",
-      "sha256": "330b15fe709f8cfe760f0d2e701ea43e40d064b0bbd63cba4c9b2ca8c0b04d4f",
+      "sha256": "6f09ce8495492ba0cad0df7a453a911b14ae017dd9c5c3c6c351b6b3473d3fdb",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -904,6 +1656,14 @@
       "source": "resource:item-model",
       "target": "assets/items/scabbard.png",
       "sha256": "4a3b0f5e70fe6bdff4a5b1debff9e46973f29cc6775c6438ffc6f9cbfa165156",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/scaffolding.png",
+      "sha256": "5b425c179c52d8ee4dbc9c21ac8c1c824c25f6a61fc40445527b6b7e4e76c4cd",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -950,6 +1710,30 @@
     {
       "kind": "item-icon",
       "source": "resource:item-model",
+      "target": "assets/items/shadow_daggers.png",
+      "sha256": "819b0ad971555782c4148b13def94aaeedfe5b80621cd7bc04a3416324a7fac9",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/short_grass.png",
+      "sha256": "638ec880c6fa07fe8e41eb49bc6efcba9217da9f1fa0bc3e57da425564f38f93",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/shovel.png",
+      "sha256": "09cbc9ebc142d213ebfd90b1a4719de00779182ce6658e5a5ebf05481e30bd8d",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
       "target": "assets/items/simple_explosive.png",
       "sha256": "cbbfeb55a692e2adf1612ccfdfbe519f79127bbe8df258d3d6d85f77bbd1ded3",
       "renderer": "block-model-renderer@2.17.0",
@@ -959,7 +1743,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/simple_molotov.png",
-      "sha256": "3bb8053f3bdaa38fbcc234430b7524c2cdaae7f23c10d146838e951dacbdd49d",
+      "sha256": "38ea5514060306433b7ea20ff4621a6a32a657b9b4f6c0f7278cc68e2ae1ad96",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1015,7 +1799,7 @@
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/splash_potion__bottled_fire.png",
-      "sha256": "588c38b60ba06b352c059018a64df7a5e8b6484cb428d28ce2ddd5cf0606ebb3",
+      "sha256": "34edb58e268209668896632fcbd289bd1abb671f2d22dcf9bb40cc966357a543",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1023,7 +1807,15 @@
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/splash_potion__bottled_ice.png",
-      "sha256": "545a2249fb1669d1daed4e7e866fc6d2f64d5c584b1f918c14b25fc4ded8f9ce",
+      "sha256": "f0fc50006f9c60dd3b7ddf3d1823b69d728da9a12c4202e71ad91499d1b6d840",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/splash_potion__gasoline.png",
+      "sha256": "fbae0739fddbd800c29173fd8cd6f54d27bce5c364575ec0e60fdd89202dd4f4",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1032,6 +1824,14 @@
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/splash_potion__ink.png",
       "sha256": "266a7c28844aa3081ef03b276e9f1cc4055373b3c41c0b9d27ce2a3355efc2b9",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/splash_potion__interferer_majo.png",
+      "sha256": "f822530e4a3e12be4c45e6676a3835ac5205de005e1b6b7dd112f830679c82c2",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1046,15 +1846,23 @@
     {
       "kind": "item-icon",
       "source": "resource:item-model",
+      "target": "assets/items/starless_night.png",
+      "sha256": "ad08cbc8f178a0bf18937eabb10fa022d83d07de9d4c0431381d067f4e3a7518",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
       "target": "assets/items/steel.png",
-      "sha256": "99cc9fb390c16d068d3963c6d4b5da183c834b36aa9cca0777e23f45c18b4820",
+      "sha256": "f603e1f358ed26bc8578318b1ae3ab436dda0eb43b2795cf07aa249883f7a57e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
-      "target": "assets/items/stick.png",
+      "target": "assets/items/stick__extended_handle.png",
       "sha256": "07a170e06ffdccf837d443d977cadefc389375a50aad9910c7bfcb92c52c2d09",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
@@ -1062,8 +1870,32 @@
     {
       "kind": "item-icon",
       "source": "minecraft-1.21.10:item-model",
-      "target": "assets/items/stone.png",
-      "sha256": "b2735338ae7d6ea78cc25c05cc7dbb02d72d9e5803b34cf10e6a0486e97f6ccf",
+      "target": "assets/items/stick__green6.png",
+      "sha256": "07a170e06ffdccf837d443d977cadefc389375a50aad9910c7bfcb92c52c2d09",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/stick__mop.png",
+      "sha256": "07a170e06ffdccf837d443d977cadefc389375a50aad9910c7bfcb92c52c2d09",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/stone__failed_sculpture.png",
+      "sha256": "ff69921109bc6600f474ee405bf9ef19e3c7a319b6cb1e2e9ff8b44ca78a3347",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/stone__stone.png",
+      "sha256": "ff69921109bc6600f474ee405bf9ef19e3c7a319b6cb1e2e9ff8b44ca78a3347",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1080,6 +1912,30 @@
       "source": "resource:placeholder:manosaba:item/missingno",
       "target": "assets/items/sucker.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/sugar__give_sugar.png",
+      "sha256": "353db8a209b490cec5d1f7590b8752ffd9c8904c20771dd37cb3a08f5b85a4f8",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/sugar__halloween_candy.png",
+      "sha256": "353db8a209b490cec5d1f7590b8752ffd9c8904c20771dd37cb3a08f5b85a4f8",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
+      "target": "assets/items/syringe.png",
+      "sha256": "d115c5f77149a0cd624a8aadf4273d4c7b973c8227a5c2b792e729989dae9d8d",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1158,8 +2014,24 @@
     {
       "kind": "item-icon",
       "source": "resource:item-model",
+      "target": "assets/items/testify.png",
+      "sha256": "95ea493038359a59004b2b46daab35e373b42d4fcd33ab15fd5497bec119273c",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "resource:item-model",
       "target": "assets/items/three.png",
       "sha256": "420cb7de1b479b3635ef5fa0d2e9e19c6eb5842e1eb3a3e5cfefc52013a77a36",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/torch.png",
+      "sha256": "6ca254ad4127c94b8739b8a177a93c98964630b6a665b4d23148947ebd6d23cc",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1237,6 +2109,14 @@
     },
     {
       "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/turtle_scute.png",
+      "sha256": "0341e62f1a86762c810dab93bc966070a9cf5704ff3884381a97a4fac1fb3833",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
       "source": "resource:compatibility-texture:manosaba:item/rope",
       "target": "assets/items/twine.png",
       "sha256": "e304b8d5534bdde242cdaeff277fd3b11ef987ee8aa330f1bd1d4643da7e65e2",
@@ -1247,7 +2127,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/twitch.png",
-      "sha256": "b0e056c8c54436df0eae19ae67ce1c44d11361fdf459a4fb6e07c137ed5a67a5",
+      "sha256": "821fcaeeef47d9cbf1661142bbbdeeeee1f8ca0b7674e3e867e4fcbf2f45df7a",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1255,7 +2135,7 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/umbrella.png",
-      "sha256": "b31c9b839714875241234004d84e366bd5fee5befe2f6b3737e869dc5c403c62",
+      "sha256": "37475b8b27884db8a038c9085f6e5de231f522eabde53a227d13823264da2d6e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1277,9 +2157,33 @@
     },
     {
       "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/white_bundle.png",
+      "sha256": "9ad85a0611ba5e8a7c3869b7cf80ae71c2fdfff2b9f31265e7c94da6fbb0467b",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/white_dye.png",
+      "sha256": "038f991980fe74283321e027cc89dc8fb8facfb3b0735c4e9165fa3ea2f2edd7",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/wind_charge.png",
+      "sha256": "884881cb288f22e85e9b4689cfa85f66c3ec0a3c805a4abc52deac5fb0a9b502",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/wooden_prison_warden.png",
-      "sha256": "f3caf86f14e14518d6759889771e5cac069a8b696adc17ee3c201cf14772214c",
+      "sha256": "b5fa92d75ceb16e6904f96b232dde754b667caad974f32903a4491f135fc5887",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1296,6 +2200,30 @@
       "source": "minecraft-1.21.10:item-model",
       "target": "assets/items/writable_book.png",
       "sha256": "53ca98a099f2c8b9ea4d2be533187cc429f026e1368bd652e8f037d95b1534a1",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/written_book__comic.png",
+      "sha256": "d36af2328687c718fc25e520fa0f40d6bd256596803ee64a6611402be23f613f",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/written_book__pharmacy_encyclopedia.png",
+      "sha256": "d36af2328687c718fc25e520fa0f40d6bd256596803ee64a6611402be23f613f",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "item-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/items/written_book__written_book.png",
+      "sha256": "d36af2328687c718fc25e520fa0f40d6bd256596803ee64a6611402be23f613f",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1319,13 +2247,21 @@
       "kind": "item-icon",
       "source": "resource:item-model",
       "target": "assets/items/yourworth.png",
-      "sha256": "360955b0a4294443991c7eef9200f09f7bee5d4bb5b6dadc89a8e1d1a0b160ff",
+      "sha256": "d54cc3efa1460cd8ed9d3716e41bcb0722767cd4eaf3e1a676eb79a0206f1362",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/magics/magenta_dye.png",
+      "sha256": "88f31ae9079b36461d80e4bf830575f8a408b017936ccd00ff0fd15892abb953",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_10a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1333,7 +2269,7 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_10b.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1341,7 +2277,15 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_10c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_11a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1349,7 +2293,7 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_11b.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1357,7 +2301,15 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_11c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_12a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1365,7 +2317,7 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_12b.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1373,7 +2325,15 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_12c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_13a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1381,7 +2341,7 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_13b.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1389,7 +2349,15 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_13c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_14a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1397,7 +2365,7 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_14b.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1405,7 +2373,15 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_14c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_15a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1413,7 +2389,31 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_15a.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_15a.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_15a.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_15b.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1421,71 +2421,15 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_16a.png",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_15c.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_16b.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_17a.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_17b.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_18a.png",
-      "target": "assets/magics/magic_18a.png",
-      "sha256": "b5afa345f5a644cdaa29642cb159c50f71bb3f9faaeaa099589d266efb35e9c3",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_18b.png",
-      "target": "assets/magics/magic_18b.png",
-      "sha256": "8bf928b3488e370b740774b380c2e68eef4c63ea1326c81d6867b1a7915efe37",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_19a.png",
-      "target": "assets/magics/magic_19a.png",
-      "sha256": "22ea673b6044bbeeec7a7f95dca6d8bd18198421ac44df311ab1003cb97fe8fb",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_19b.png",
-      "target": "assets/magics/magic_19b.png",
-      "sha256": "12b4ac18f6b4b527446d1bf6f12f44aaf541c609a60159095d3d3fdf84bcc779",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-item-model:magics:magic_1a",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_1a.png",
       "sha256": "53c14177aa537badaa903737bc6b914e106eef2e640eab694e82dfad81f62727",
       "renderer": "block-model-renderer@2.17.0",
@@ -1493,7 +2437,7 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:compatibility-item-model:magics:magic_1b",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_1b.png",
       "sha256": "9fbedc17a0da424f4a0d54369c29fd6ea4b5f03cdf8247ebaa89cffe23b79290",
       "renderer": "block-model-renderer@2.17.0",
@@ -1501,89 +2445,9 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:compatibility-item-model:magics:magic_1c",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_1c.png",
       "sha256": "28c51c75395abbcb55ef372efd3783b2494f8a7d6ac7ded2513452ef80f02566",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_20a.png",
-      "target": "assets/magics/magic_20a.png",
-      "sha256": "9a931f86f11f305da1ad21258f1aaf91f0313f27b66a3e9ba9e6942e10ef8ac2",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_20b.png",
-      "target": "assets/magics/magic_20b.png",
-      "sha256": "acf8a77d3597c6f203dab36b66e4c01d2682d3be4f4261c3097fe10b31616f32",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_21a.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_21b.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_22a.png",
-      "target": "assets/magics/magic_22a.png",
-      "sha256": "a66311483abaaafadf18187fb5e26ccc7d461bc68400048ed159db196c35fd18",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_22b.png",
-      "target": "assets/magics/magic_22b.png",
-      "sha256": "ae353c2d935d2ba2b6178d2d24b3ac20f14f20dec8b01fbe56c6f0026ad40971",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_23a.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_23b.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_24a.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
-      "target": "assets/magics/magic_24b.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
@@ -1605,87 +2469,135 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_3a.png",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_2c.png",
+      "sha256": "d40aaf3de5f11e6d485a64ee3fc1e44019584dce4e24f5147d4560a0c116acb8",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_3a.png",
-      "sha256": "d8ba4e7f6370eba2ea3801d86d3abe57b3f3f51a2cae3a02d498b78a4f8c2025",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_3b.png",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_3b.png",
-      "sha256": "10a72093df24353d729f7ad94d9aa19a1660547ad9a3a2cf8bc0e9b3a265700a",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_4a.png",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_3c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_4a.png",
-      "sha256": "362a5112ffe8305ce2209dadde3bf4843fb8a8da7e74399ef28c795ab01e2bf7",
+      "sha256": "364e12c64fa7895d9cbc43d7a783ee53d3e5a3b49de21c23cfa26acb2454c40c",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_4b.png",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_4b.png",
-      "sha256": "1de57974c5a6e43a0c962818be2d4b8d7bd5a36ddfd7c1e22a9752fece9b89e9",
+      "sha256": "0a9394b35dcc7888678057afda37191e38578c4b2a79013aeb73696fcab89875",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_4c.png",
+      "sha256": "e3399063d4b73d5ef293a303646641eb767bda4acd7febe99802c09557d7e77e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_5a.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "sha256": "eea23545cbeef062957c824cd0541ba16002ca5cb3954ddce9bc9a27eb645493",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_5b.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "sha256": "28667db0e5b7149486d1237e3c2b81e9c4a873f80eb34c3ff5bc060c6b47e5cc",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_5c.png",
+      "sha256": "731fb3c205f1e30a90913bab47d7ffb963edbb57744e11ff4fc7ed57c653a812",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_6a.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "sha256": "f24e6dc224d49699339a2a7705783360ed2d4ade38cca746690a089656a74dff",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_6b.png",
+      "sha256": "5c85645fb1fd5623063ce92353f67ef31141f59ce1fd4476d2bdf93bd33b8ce0",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_6c.png",
+      "sha256": "206423250e74b7c1ffafbb4c253f0543e09559877aa588d2642a07e20241cc04",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_7a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_7a.png",
-      "target": "assets/magics/magic_7a.png",
-      "sha256": "5526a4a1105cb4b44482bea2ad84b47b8f4ca39fba9fcf21299b0b1be9689e4c",
-      "renderer": "block-model-renderer@2.17.0",
-      "minecraftVersion": "1.21.10"
-    },
-    {
-      "kind": "magic-icon",
-      "source": "resource:compatibility-archived-texture:assets/magics/magics_old_textures/magic_7b.png",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_7b.png",
-      "sha256": "b4e700ce92ad49b48fdc726010ebe45e80135a7b711cf63c3437756871cc46b0",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_7c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_8a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1693,7 +2605,7 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_8b.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1701,7 +2613,15 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_8c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
+    },
+    {
+      "kind": "magic-icon",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_9a.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
@@ -1709,95 +2629,251 @@
     },
     {
       "kind": "magic-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:item-model",
       "target": "assets/magics/magic_9b.png",
       "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/bell.ogg",
-      "target": "assets/sounds/bell.ogg",
-      "sha256": "2896984bfd10fbf737fbd89a0ae31b2ac45a4da6d80e52cd0d5b30106fbc6bee"
+      "kind": "magic-icon",
+      "source": "resource:item-model",
+      "target": "assets/magics/magic_9c.png",
+      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/bloom_piano.ogg",
-      "target": "assets/sounds/bloom_piano.ogg",
-      "sha256": "c9a92e97f45d8590fe36e0c9888dbe9f9da29b678fac07d0ad3a5701a32fb9e9"
+      "kind": "magic-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/magics/orange_dye.png",
+      "sha256": "a002bfc4396d29c6afa9bcd4c810917bb5acb6e280483778803a07b02c842858",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/bodyhit.ogg",
-      "target": "assets/sounds/bodyhit.ogg",
-      "sha256": "faf715c325c564d7b14848393b07434b7a01e9c2bc8add72829f75b5815a9791"
+      "kind": "magic-icon",
+      "source": "minecraft-1.21.10:item-model",
+      "target": "assets/magics/yellow_dye.png",
+      "sha256": "66122901f82e507fe18a1a3e99dac87a7cab1da1d6a32a0d626a2bcd95ae4215",
+      "renderer": "block-model-renderer@2.17.0",
+      "minecraftVersion": "1.21.10"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/corpse.ogg",
-      "target": "assets/sounds/corpse.ogg",
-      "sha256": "dfe261de55c444852b68099c2f1ded285c04ec9ad9763ff476dd26b1e80b116e"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/m13_arrow.png",
+      "target": "assets/source/magics/item/m13_arrow.png",
+      "sha256": "9c718f7eb82da39a7264da136721e6edc513a412e7f5c8be0d1ec66f72ddbe78"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/execution.ogg",
-      "target": "assets/sounds/execution.ogg",
-      "sha256": "5a4b48aba1fd82543db4f81aaa2d700c3d270014e491a9153f6e0b60246ed8df"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/m13_bow0.png",
+      "target": "assets/source/magics/item/m13_bow0.png",
+      "sha256": "46671f430598a55c18331768577f013267a77cc2836d74589071a559729cfe50"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/gloomy_piano.ogg",
-      "target": "assets/sounds/gloomy_piano.ogg",
-      "sha256": "7653d531e080abe89272023109b5cd9f64bcbf856711115053296c16e52ce41f"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/m13_bow1.png",
+      "target": "assets/source/magics/item/m13_bow1.png",
+      "sha256": "129ed7d1108ea36b75f2d65f409368327b2e4956627f9edddfbe49cd485bf32d"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/judge_quest.ogg",
-      "target": "assets/sounds/judge_quest.ogg",
-      "sha256": "e62157421dc832ce8857d3a0057f5613e754743faffb77ac7ec805fa9888d8b5"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/m13_bow2.png",
+      "target": "assets/source/magics/item/m13_bow2.png",
+      "sha256": "d37c0a604abcbf97232cae3872a59caa2ee1ef31c530dad62ec8a3b35b9516ee"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/morning.ogg",
-      "target": "assets/sounds/morning.ogg",
-      "sha256": "57e969dd15e26118b2a70ac0f38b9645835472b44831e8baa29b43d226d27360"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/m13_bow3.png",
+      "target": "assets/source/magics/item/m13_bow3.png",
+      "sha256": "296eb5f5c2a4d513c41caf60e8293df528369962c396d04553a810b8c2de10e4"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/opening.ogg",
-      "target": "assets/sounds/opening.ogg",
-      "sha256": "f8ca84d26c06b351afd0353f6ea315f19f5572b42858c15e74772da521528541"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_.png",
+      "target": "assets/source/magics/item/magic_.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/owl.ogg",
-      "target": "assets/sounds/owl.ogg",
-      "sha256": "b9656644f17636107a6507dc205291edfb9b95fa8aff056da05df1d8abac1f6e"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_10a.png",
+      "target": "assets/source/magics/item/magic_10a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/piano.ogg",
-      "target": "assets/sounds/piano.ogg",
-      "sha256": "12838fe9b94d097875c6bb44a807d5a8025403e15f99b6aedd62a8172ce51b44"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_10b.png",
+      "target": "assets/source/magics/item/magic_10b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/survey.ogg",
-      "target": "assets/sounds/survey.ogg",
-      "sha256": "a545526e7cab7127204943421e4bb47267d7d829673ea6db768a28e4acee8722"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_10c.png",
+      "target": "assets/source/magics/item/magic_10c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/tribunal.ogg",
-      "target": "assets/sounds/tribunal.ogg",
-      "sha256": "58ea230f6039cd635ab3704574426b47f25462b4c23c0905879a6af30704ff7a"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_11a.png",
+      "target": "assets/source/magics/item/magic_11a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
     },
     {
-      "kind": "sound",
-      "source": "assets/manosaba/sounds/warden.ogg",
-      "target": "assets/sounds/warden.ogg",
-      "sha256": "3699badfbb8e70ea371032e1d65ef51679b037bca77b36f17478d39dec1b8bc7"
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_11b.png",
+      "target": "assets/source/magics/item/magic_11b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_11c.png",
+      "target": "assets/source/magics/item/magic_11c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_12a.png",
+      "target": "assets/source/magics/item/magic_12a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_12b.png",
+      "target": "assets/source/magics/item/magic_12b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_12c.png",
+      "target": "assets/source/magics/item/magic_12c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_13a.png",
+      "target": "assets/source/magics/item/magic_13a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_13b.png",
+      "target": "assets/source/magics/item/magic_13b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_13c.png",
+      "target": "assets/source/magics/item/magic_13c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_14a.png",
+      "target": "assets/source/magics/item/magic_14a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_14b.png",
+      "target": "assets/source/magics/item/magic_14b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_14c.png",
+      "target": "assets/source/magics/item/magic_14c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_15a.png",
+      "target": "assets/source/magics/item/magic_15a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_15b.png",
+      "target": "assets/source/magics/item/magic_15b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_15c.png",
+      "target": "assets/source/magics/item/magic_15c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_16a.png",
+      "target": "assets/source/magics/item/magic_16a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_16b.png",
+      "target": "assets/source/magics/item/magic_16b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_16c.png",
+      "target": "assets/source/magics/item/magic_16c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_17a.png",
+      "target": "assets/source/magics/item/magic_17a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_17b.png",
+      "target": "assets/source/magics/item/magic_17b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_17c.png",
+      "target": "assets/source/magics/item/magic_17c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_18a.png",
+      "target": "assets/source/magics/item/magic_18a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_18b.png",
+      "target": "assets/source/magics/item/magic_18b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_18c.png",
+      "target": "assets/source/magics/item/magic_18c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_19a.png",
+      "target": "assets/source/magics/item/magic_19a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_19b.png",
+      "target": "assets/source/magics/item/magic_19b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_19c.png",
+      "target": "assets/source/magics/item/magic_19c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
     },
     {
       "kind": "source-item-texture",
@@ -1819,6 +2895,24 @@
     },
     {
       "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_20a.png",
+      "target": "assets/source/magics/item/magic_20a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_20b.png",
+      "target": "assets/source/magics/item/magic_20b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_20c.png",
+      "target": "assets/source/magics/item/magic_20c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
       "source": "assets/magics/textures/item/magic_2a.png",
       "target": "assets/source/magics/item/magic_2a.png",
       "sha256": "d90bc224689813c4380c9507e56f60fe35f8ac517ab257275bd0c135ea4fbbc7"
@@ -1837,8 +2931,128 @@
     },
     {
       "kind": "source-item-texture",
-      "source": "assets/magics/textures/item/missingno.png",
-      "target": "assets/source/magics/item/missingno.png",
+      "source": "assets/magics/textures/item/magic_3a.png",
+      "target": "assets/source/magics/item/magic_3a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_3b.png",
+      "target": "assets/source/magics/item/magic_3b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_3c.png",
+      "target": "assets/source/magics/item/magic_3c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_4a.png",
+      "target": "assets/source/magics/item/magic_4a.png",
+      "sha256": "6b12030b7bd1d1ef4155ba2a4bcad56b0e484e5e9429ee6ac3b6ff9e68084333"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_4b.png",
+      "target": "assets/source/magics/item/magic_4b.png",
+      "sha256": "d8d3defc396ea9d54dc00cf2ab965014eb8e5d5ad019418380ed0ba34fb8b4d5"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_4c.png",
+      "target": "assets/source/magics/item/magic_4c.png",
+      "sha256": "fb1af363128e5f7c2e9a5c2cdda04d65b26d01ed5fd866230c7a554d820742ce"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_5a.png",
+      "target": "assets/source/magics/item/magic_5a.png",
+      "sha256": "ed3305647ad86264be98f266b52f5c25bf258e489ffeffb70734045ea61ba4dc"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_5b.png",
+      "target": "assets/source/magics/item/magic_5b.png",
+      "sha256": "aea1513c7ebc3d7c787d280545b3860c9be96ab124ec39c6207ebcb6ba9151cd"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_5c.png",
+      "target": "assets/source/magics/item/magic_5c.png",
+      "sha256": "baf05dafa034b1dc6117e18c11ebba7e6f6d9de27f569a51faea6d61e402e70c"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_6a.png",
+      "target": "assets/source/magics/item/magic_6a.png",
+      "sha256": "4ef2ce6cf4737795323fc15c8ea2d0d74d6b57726a71af2c48beb576b0f5bfb6"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_6b.png",
+      "target": "assets/source/magics/item/magic_6b.png",
+      "sha256": "3362d18e98f4083a9ddc24dd0c7b91f430821934c5914c466b445fb90d372911"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_6c.png",
+      "target": "assets/source/magics/item/magic_6c.png",
+      "sha256": "4c156fa8fcecc05c2bd3bafe1d53e4a4d76888b29f8193fc00251fa89115ec74"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_7a.png",
+      "target": "assets/source/magics/item/magic_7a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_7b.png",
+      "target": "assets/source/magics/item/magic_7b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_7c.png",
+      "target": "assets/source/magics/item/magic_7c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_8a.png",
+      "target": "assets/source/magics/item/magic_8a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_8b.png",
+      "target": "assets/source/magics/item/magic_8b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_8c.png",
+      "target": "assets/source/magics/item/magic_8c.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_9a.png",
+      "target": "assets/source/magics/item/magic_9a.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_9b.png",
+      "target": "assets/source/magics/item/magic_9b.png",
+      "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/magics/textures/item/magic_9c.png",
+      "target": "assets/source/magics/item/magic_9c.png",
       "sha256": "9306f73e2b3a0573f119c0220f305e21dc74c7b8ff4aca1f8e7fee78d3501f07"
     },
     {
@@ -1963,6 +3177,12 @@
     },
     {
       "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_baseball_bat.png",
+      "target": "assets/source/manosaba/item/broken_baseball_bat.png",
+      "sha256": "77f42a239d7fd5f7ca591f6af827c425081a5cce835fee5f7d1fa9c92c487e03"
+    },
+    {
+      "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/broken_branch.png",
       "target": "assets/source/manosaba/item/broken_branch.png",
       "sha256": "e9221bf83701a127cbb8b1f64e8b439040190d89218cc198cf4b65e805bb5570"
@@ -1987,6 +3207,12 @@
     },
     {
       "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_copper_dagger.png",
+      "target": "assets/source/manosaba/item/broken_copper_dagger.png",
+      "sha256": "837b3824c65bd4baa6faf02a3359916446e3a0f10609a2438b7a4417c3a94efd"
+    },
+    {
+      "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/broken_cue.png",
       "target": "assets/source/manosaba/item/broken_cue.png",
       "sha256": "184d64b42992eda29110d16bda2d2f07000ee424648ff9b5237e5c13389a7854"
@@ -1996,6 +3222,18 @@
       "source": "assets/manosaba/textures/item/broken_dagger.png",
       "target": "assets/source/manosaba/item/broken_dagger.png",
       "sha256": "cbd8d4b3cc7298ef2ba0c865912af5e0563a72323bad8a8e1b5d84c8b632d8a0"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_electric_guitar.png",
+      "target": "assets/source/manosaba/item/broken_electric_guitar.png",
+      "sha256": "c96f112b7f9845452093e97703f0e3d06012ecb27d545bef0c2e481ef0b6ad8a"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_fire_spear.png",
+      "target": "assets/source/manosaba/item/broken_fire_spear.png",
+      "sha256": "d22e02bba7d5aedcdb1eeac65303c8ffe10807e70bc70f3e6b91e5a210687b8c"
     },
     {
       "kind": "source-item-texture",
@@ -2023,6 +3261,36 @@
     },
     {
       "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_kitchen_knife.png",
+      "target": "assets/source/manosaba/item/broken_kitchen_knife.png",
+      "sha256": "364194d83356e58a3a792801d52d1736aeb425442224a5e81acbe0c94020f987"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_knuckles.png",
+      "target": "assets/source/manosaba/item/broken_knuckles.png",
+      "sha256": "d1feb18678cb811ecbd78e2e8b3c78eb63fb7a6c9b1db2b82ae15f4162f8c2f6"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_rust_sword.png",
+      "target": "assets/source/manosaba/item/broken_rust_sword.png",
+      "sha256": "f392b529a415edefe45bc43ad1dc143da5133df9012f7fd59f07c478163f54e4"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_shadow_daggers.png",
+      "target": "assets/source/manosaba/item/broken_shadow_daggers.png",
+      "sha256": "964ddf064c5db91c3fc8739b5a4f10d92207cb736ec794b073f1eb4dc44cf095"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/broken_shovel.png",
+      "target": "assets/source/manosaba/item/broken_shovel.png",
+      "sha256": "f428ad6cfbe55dda660221ac85a425de12363ba59c6708b4369c78908512d16f"
+    },
+    {
+      "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/broken_simple_short_spear.png",
       "target": "assets/source/manosaba/item/broken_simple_short_spear.png",
       "sha256": "3d623dbd2b0bad80c563ef36a1ef21416a39de35ef48a4cb02455f14d9266790"
@@ -2044,6 +3312,12 @@
       "source": "assets/manosaba/textures/item/broom.png",
       "target": "assets/source/manosaba/item/broom.png",
       "sha256": "46cf49000caa824e218ce8f396ca81e7a4f4a2fce9d23708fa0055b702fb3e48"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/burn_ointment.png",
+      "target": "assets/source/manosaba/item/burn_ointment.png",
+      "sha256": "ec5e5f2b629662360124f840333b129475874a6d368ea1b09c425480ebd48ba9"
     },
     {
       "kind": "source-item-texture",
@@ -2107,9 +3381,15 @@
     },
     {
       "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/conch.png",
+      "target": "assets/source/manosaba/item/conch.png",
+      "sha256": "1c459c6791bc8596259b5fe68b30b1a7bc8e901d4bbb8c714c690c0355627f8a"
+    },
+    {
+      "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/copper_dagger.png",
       "target": "assets/source/manosaba/item/copper_dagger.png",
-      "sha256": "087946d7e7c02a861e54a3821a5eeb6d14a04b486d284a5e238cdf81777f9799"
+      "sha256": "d421bc0d9a8fab250dc7a25598eb40c32520d5efa53f546c3a74e09ab5c9b491"
     },
     {
       "kind": "source-item-texture",
@@ -2161,6 +3441,12 @@
     },
     {
       "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/dark_art.png",
+      "target": "assets/source/manosaba/item/dark_art.png",
+      "sha256": "664b8744eb89db77306f17bd302a41ec5f612833a122bac6dd8c5655322d2e11"
+    },
+    {
+      "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/darkened_yourworth.png",
       "target": "assets/source/manosaba/item/darkened_yourworth.png",
       "sha256": "c1ab6de76a46d99c60ab24191841b9808800e3125e2a2465f1e2f12925dbcae4"
@@ -2200,6 +3486,18 @@
       "source": "assets/manosaba/textures/item/drug_13.png",
       "target": "assets/source/manosaba/item/drug_13.png",
       "sha256": "680388a01f238d47327a873e6f1016bec24acf3a5603bdbfc71a9afa61a7852d"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/duplicator.png",
+      "target": "assets/source/manosaba/item/duplicator.png",
+      "sha256": "38956aedcb2e5c6e681e815e9bf370e2b242c7ac44b1c1bd6cde7f99a55b05be"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/dynamic_auxiliary_device.png",
+      "target": "assets/source/manosaba/item/dynamic_auxiliary_device.png",
+      "sha256": "bf0b822c8ba983ed0f3dd4b8d78a0a4ff71a3b44a2c1f76a816a12249d410ab3"
     },
     {
       "kind": "source-item-texture",
@@ -2266,6 +3564,12 @@
       "source": "assets/manosaba/textures/item/fence.png",
       "target": "assets/source/manosaba/item/fence.png",
       "sha256": "b1a69250c76ccadea4585a6d58f6f40679594e01d1db7b20f425e9dbe3be2bc7"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/fire_spear.png",
+      "target": "assets/source/manosaba/item/fire_spear.png",
+      "sha256": "2391eb823cf3bfff426a1c5ed354958dbbd6e38e732c0ad7aa44e3c45025dc3b"
     },
     {
       "kind": "source-item-texture",
@@ -2395,6 +3699,12 @@
     },
     {
       "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/kikai_no_tsubasa.png",
+      "target": "assets/source/manosaba/item/kikai_no_tsubasa.png",
+      "sha256": "dc5e7f4157ccfd56c2e1f3fa0274251d3d444541d45748aa5e2caff3eef1347b"
+    },
+    {
+      "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/killer_trakcer.png",
       "target": "assets/source/manosaba/item/killer_trakcer.png",
       "sha256": "47bad5e1b6fc4af2f4b9015428a7e8d1283edb69d19d5c49cf8f11449f57b8fd"
@@ -2404,6 +3714,18 @@
       "source": "assets/manosaba/textures/item/kitchen_knife.png",
       "target": "assets/source/manosaba/item/kitchen_knife.png",
       "sha256": "ca352b1685e7631fb6dc267e6f8915cbc427799a9e0172d693921a5c59819c79"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/kunckles.png",
+      "target": "assets/source/manosaba/item/kunckles.png",
+      "sha256": "cf1b783fc5c242c2368496e236128ced37b1e38bf7baf74ff507aadd54f53082"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/lancet.png",
+      "target": "assets/source/manosaba/item/lancet.png",
+      "sha256": "fde3724e3133b08d3f0cc50e90b902c25b6ae9c1574601f737ddef02c02102cc"
     },
     {
       "kind": "source-item-texture",
@@ -2458,6 +3780,12 @@
       "source": "assets/manosaba/textures/item/lyza_hat.png",
       "target": "assets/source/manosaba/item/lyza_hat.png",
       "sha256": "a87ad1ff7f7354a5b10479c80ce2aede4fa526cedd1b3d1b96adb08251f3b100"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/magic_page.png",
+      "target": "assets/source/manosaba/item/magic_page.png",
+      "sha256": "d87180ffcbbf80171e5d3d3b40a3aa397d9164c1fd09e0567f8928bd06c77434"
     },
     {
       "kind": "source-item-texture",
@@ -2569,6 +3897,12 @@
     },
     {
       "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/palette.png",
+      "target": "assets/source/manosaba/item/palette.png",
+      "sha256": "85816d33d25d42c72aa8d9085cbe6a28263636f646811ac0f0824ecfba95b66f"
+    },
+    {
+      "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/parchment.png",
       "target": "assets/source/manosaba/item/parchment.png",
       "sha256": "7a6f2cf0aeef61cc28748c08d2462995eb2eea67abb4afc9ca887099c01f7fe5"
@@ -2620,6 +3954,12 @@
       "source": "assets/manosaba/textures/item/profile.png",
       "target": "assets/source/manosaba/item/profile.png",
       "sha256": "c4eb3851a90f07817076c171c6ede1d345eaaca2a52a94e959d4ef33b5b7be42"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/projector.png",
+      "target": "assets/source/manosaba/item/projector.png",
+      "sha256": "1adba99cea6cb0aa90157fab744a6de76f66fe34b68959fdc11a40e965aebaed"
     },
     {
       "kind": "source-item-texture",
@@ -2686,6 +4026,12 @@
       "source": "assets/manosaba/textures/item/rotten_apple.png",
       "target": "assets/source/manosaba/item/rotten_apple.png",
       "sha256": "b5257bb494d52f100affe262d9441583eac2f164f12f572ef514b995bda29d27"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/rust_sword.png",
+      "target": "assets/source/manosaba/item/rust_sword.png",
+      "sha256": "91f1b81c87d02409736632ad7173270df2986d1d3b80ccb2442bd15822fbe2c9"
     },
     {
       "kind": "source-item-texture",
@@ -2781,7 +4127,7 @@
       "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/shadow_daggers.png",
       "target": "assets/source/manosaba/item/shadow_daggers.png",
-      "sha256": "f836da8639fe5604281b76f9c046a3f571d5a543afc16c9ab92d26019f4e0c4d"
+      "sha256": "25e984e07d42ab02cca707ed837424512fb56a1ad38b5721d0e9bcde2191eeb7"
     },
     {
       "kind": "source-item-texture",
@@ -2793,7 +4139,7 @@
       "kind": "source-item-texture",
       "source": "assets/manosaba/textures/item/shovel.png",
       "target": "assets/source/manosaba/item/shovel.png",
-      "sha256": "051636fb35fa815569c9f39d85ccbe7be885e70c4784d87f01732e249fd339fd"
+      "sha256": "1b15acb51d03ab4ba8dbbac3ef865484c61c77d5c6155b2c98143998a60f6ec5"
     },
     {
       "kind": "source-item-texture",
@@ -2866,6 +4212,12 @@
       "source": "assets/manosaba/textures/item/staff.png",
       "target": "assets/source/manosaba/item/staff.png",
       "sha256": "e914ed4a9111bbef9c1192ceec945e4772af04b986426dc572d6fd36922bd6db"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/starless_night.png",
+      "target": "assets/source/manosaba/item/starless_night.png",
+      "sha256": "e9615e944cee8c58c9d6d68b14782517794b1e693a72d03c9aa395c7c6cd7127"
     },
     {
       "kind": "source-item-texture",
@@ -3010,6 +4362,18 @@
       "source": "assets/manosaba/textures/item/tiroawhat.png",
       "target": "assets/source/manosaba/item/tiroawhat.png",
       "sha256": "1b1d302a08b928a34592fcdbdfc0578aeeada19e6866862170e14406ee22779a"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/title_a.png",
+      "target": "assets/source/manosaba/item/title_a.png",
+      "sha256": "2008f2d24cef25aa13fdddfd495ec04e6160504d11efc0fdcde9ae9cd33893e3"
+    },
+    {
+      "kind": "source-item-texture",
+      "source": "assets/manosaba/textures/item/title_b.png",
+      "target": "assets/source/manosaba/item/title_b.png",
+      "sha256": "00c38f45e81b9c02f1f3556441a0ac1850697c03be70c1b14bd455f93e58ac0e"
     },
     {
       "kind": "source-item-texture",

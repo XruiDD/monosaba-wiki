@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 3,
+  "source": "domain",
+  "recordCount": 18,
+  "records": [
+    {
+      "id": "enchantment_lamiris:blood_feast",
+      "name": "血宴",
+      "description": "消耗1层血宴立即结算并清空目标流血，附加短暂失明和特殊血迹\n\n根据结算伤害刷新锐利附魔层数，结算伤害与血宴等级的平方成正比，结算伤害不超过对方生命值上限的70%",
+      "maxLevel": 5,
+      "sources": [
+        "data/enchantment_lamiris/enchantment/blood_feast.json",
+        "data/enchantment_lamiris/advancement/blood_feast_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:ablaze",
+      "name": "附火",
+      "description": "攻击额外造成25%×附魔等级×造成的伤害的火焰伤害；每30秒衰减一级，若没有手持带附火的物品则每秒会受到0.5点火焰伤害；\n如果持有者在水中或者受到了冻伤伤害，则层数会快速衰减",
+      "maxLevel": 8,
+      "sources": [
+        "data/enchantment_skadi/enchantment/ablaze.json",
+        "data/enchantment_skadi/advancement/ablaze_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:apocalypse",
+      "name": "天启",
+      "description": "每一级天启+0.5面板伤害；攻击会叠加一级天启并失去2×等级点魔力值并失去除抗性提升之外的所有药水效果",
+      "maxLevel": 20,
+      "sources": [
+        "data/enchantment_skadi/enchantment/apocalypse.json",
+        "data/enchantment_skadi/advancement/apocalypse_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:backstabbing",
+      "name": "背刺",
+      "description": "从背后攻击时会额外造成50%×附魔等级×造成的伤害的伤害",
+      "maxLevel": 8,
+      "sources": [
+        "data/enchantment_skadi/enchantment/backstabbing.json",
+        "data/enchantment_skadi/advancement/backstabbing_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:crystallise",
+      "name": "晶化",
+      "description": "手持的玩家和被晶化武器攻击到的玩家会启动晶化计时器，玩家的最大生命值、攻击速度、移速和跳跃高度将×(1-秒数÷1500)；攻击会对自己造成0.5点荆棘伤害",
+      "maxLevel": 1,
+      "sources": [
+        "data/enchantment_skadi/enchantment/crystallise.json",
+        "data/enchantment_skadi/advancement/crystallise_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:dual_wield",
+      "name": "双持",
+      "description": "攻击时，若副手也持有带有双持附魔的物品，则获得5秒急迫IV并交换主副手物品",
+      "maxLevel": 1,
+      "sources": [
+        "data/enchantment_skadi/enchantment/dual_wield.json",
+        "data/enchantment_skadi/advancement/dual_wield_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:fragile",
+      "name": "易碎",
+      "description": "每一级易碎+0.25面板伤害；攻击会叠加一级易碎；若易碎等级≥5级，攻击则会造成可叠加的流血",
+      "maxLevel": 20,
+      "sources": [
+        "data/enchantment_skadi/enchantment/fragile.json",
+        "data/enchantment_skadi/advancement/fragile_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:gift",
+      "name": "赠品",
+      "description": "副手空时手持时移除该附魔并在副手获得一个此物品的复制品",
+      "maxLevel": 1,
+      "sources": [
+        "data/enchantment_skadi/enchantment/gift.json",
+        "data/enchantment_skadi/advancement/gift_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:heavy",
+      "name": "沉重",
+      "description": "每一级沉重+0.5面板伤害且攻击会对目标施加钝伤，3秒内连续攻击时，每次攻击会降低10%攻击速度并获得可叠加的饥饿效果；\n带有沉重附魔的物品在背包中会使持有者每级-3%移速，-2%跳跃高度",
+      "maxLevel": 10,
+      "sources": [
+        "data/enchantment_skadi/enchantment/heavy.json",
+        "data/enchantment_skadi/advancement/heavy_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:knockdown",
+      "name": "爆震",
+      "description": "手持1秒后攻击会将自身弹起并对前方-45°~45°，半径为4的扇形范围内玩家造成6点伤害，造成眩晕1秒将其小幅击飞；\n若在不小于2格的高度坠落时攻击，则会覆盖上述攻击方式并造成等同于坠落高度*2的伤害（最高20）；如果成功造成下落攻击则并击飞附近6格内所有玩家并造成1.5秒眩晕并给予其6点伤害；\n如果一击就杀死了玩家，造成的此击飞伤害和眩晕时长翻倍",
+      "maxLevel": 1,
+      "sources": [
+        "data/enchantment_skadi/enchantment/knockdown.json",
+        "data/enchantment_skadi/advancement/knockdown_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:lengthen",
+      "name": "延长",
+      "description": "每级延长+0.1攻击距离，-5%攻击速度",
+      "maxLevel": 10,
+      "sources": [
+        "data/enchantment_skadi/enchantment/lengthen.json",
+        "data/enchantment_skadi/advancement/lengthen_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:lunge",
+      "name": "猛冲",
+      "description": "攻击会向前冲刺正比于等级的距离",
+      "maxLevel": 5,
+      "sources": [
+        "data/enchantment_skadi/enchantment/lunge.json",
+        "data/enchantment_skadi/advancement/lunge_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:mirror_curse",
+      "name": "镜咒",
+      "description": "手持时-10%×附魔层数最大生命值，持续获得级别等同于附魔层数的虚弱",
+      "maxLevel": 10,
+      "sources": [
+        "data/enchantment_skadi/enchantment/mirror_curse.json",
+        "data/enchantment_skadi/advancement/mirror_curse_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:nihil",
+      "name": "空无",
+      "description": "攻击会使目标失去等同于空无层数的最大生命值，冷却0.5s",
+      "maxLevel": 10,
+      "sources": [
+        "data/enchantment_skadi/enchantment/nihil.json",
+        "data/enchantment_skadi/advancement/nihil_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:shadow",
+      "name": "影袭",
+      "description": "每一级影袭+4%移速，+0.75面板伤害；攻击会消耗1级影袭，击杀玩家时增加2级影袭；当影袭等级>10时手持会获得10秒黑暗，影袭等级>12时攻击时自身会受到伤害；被影袭攻击到的玩家会获得8秒黑暗",
+      "maxLevel": 15,
+      "sources": [
+        "data/enchantment_skadi/enchantment/shadow.json",
+        "data/enchantment_skadi/advancement/shadow_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:sharp",
+      "name": "锐利",
+      "description": "每一级锐利+0.25面板伤害；攻击会造成可以叠加的流血并消耗1级锐利（不会低于1级）",
+      "maxLevel": 20,
+      "sources": [
+        "data/enchantment_skadi/enchantment/sharp.json",
+        "data/enchantment_skadi/advancement/sharp_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_skadi:vulnerable",
+      "name": "脆弱",
+      "description": "攻击时会额外消耗10%×附魔层数的耐久",
+      "maxLevel": 20,
+      "sources": [
+        "data/enchantment_skadi/enchantment/vulnerable.json",
+        "data/enchantment_skadi/advancement/vulnerable_description.json"
+      ]
+    },
+    {
+      "id": "enchantment_tiroaw:weapon/electrified",
+      "name": "盈电",
+      "description": "攻击额外造成50%×附魔等级的触电伤害\n如果持有者在水中则每秒受到等同于层数的触电伤害",
+      "maxLevel": 255,
+      "sources": [
+        "data/enchantment_tiroaw/enchantment/weapon/electrified.json",
+        "data/enchantment_tiroaw/advancement/electrified_discription.json"
+      ]
+    }
+  ]
+}

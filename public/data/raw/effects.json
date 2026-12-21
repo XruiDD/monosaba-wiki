@@ -115,16 +115,6 @@
     {
       "recordId": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction#L2",
       "source": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
-      "effect": "minecraft:slowness",
-      "target": "@s",
-      "duration": 6,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s slowness 6 0 true"
-    },
-    {
-      "recordId": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction#L3",
-      "source": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
       "effect": "minecraft:nausea",
       "target": "@s",
       "duration": 8,
@@ -133,17 +123,7 @@
       "rawCommand": "effect give @s nausea 8 0 true"
     },
     {
-      "recordId": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction#L4",
-      "source": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 1,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s blindness 1 0 true"
-    },
-    {
-      "recordId": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction#L5",
+      "recordId": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction#L3",
       "source": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
       "effect": "minecraft:darkness",
       "target": "@s",
@@ -181,16 +161,6 @@
       "amplifier": 0,
       "hideParticles": true,
       "rawCommand": "effect give @s darkness 5 0 true"
-    },
-    {
-      "recordId": "data/damage/function/damages/blunt_damage/blunt_moderate.mcfunction#L5",
-      "source": "data/damage/function/damages/blunt_damage/blunt_moderate.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 5,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s blindness 5 0 true"
     },
     {
       "recordId": "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction#L2",
@@ -231,6 +201,106 @@
       "amplifier": 4,
       "hideParticles": true,
       "rawCommand": "effect give @s blindness 13 4 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_mild.mcfunction#L2",
+      "source": "data/damage/function/damages/crush_damage/crush_mild.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 1,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 5 1 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_mild.mcfunction#L3",
+      "source": "data/damage/function/damages/crush_damage/crush_mild.mcfunction",
+      "effect": "minecraft:nausea",
+      "target": "@s",
+      "duration": 9,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @s nausea 9 255 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction#L2",
+      "source": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 6,
+      "amplifier": 3,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 6 3 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction#L3",
+      "source": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@s",
+      "duration": 8,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s blindness 8 0 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction#L4",
+      "source": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 8,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s darkness 8 0 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction#L5",
+      "source": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+      "effect": "minecraft:nausea",
+      "target": "@s",
+      "duration": 17,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @s nausea 17 255 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_severe.mcfunction#L2",
+      "source": "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 15,
+      "amplifier": 9,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 15 9 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_severe.mcfunction#L3",
+      "source": "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 25,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s darkness 25 0 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_severe.mcfunction#L4",
+      "source": "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@s",
+      "duration": 25,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s blindness 25 0 true"
+    },
+    {
+      "recordId": "data/damage/function/damages/crush_damage/crush_severe.mcfunction#L5",
+      "source": "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+      "effect": "minecraft:nausea",
+      "target": "@s",
+      "duration": 38,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @s nausea 38 255 true"
     },
     {
       "recordId": "data/damage/function/damages/drown_damage/drown_mild.mcfunction#L2",
@@ -647,10 +717,10 @@
       "source": "data/damage/function/damages/shock_damage/shock_moderate.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
-      "duration": 5,
+      "duration": 4,
       "amplifier": 255,
       "hideParticles": true,
-      "rawCommand": "effect give @s slowness 5 255 true"
+      "rawCommand": "effect give @s slowness 4 255 true"
     },
     {
       "recordId": "data/damage/function/damages/shock_damage/shock_moderate.mcfunction#L3",
@@ -707,10 +777,10 @@
       "source": "data/damage/function/damages/shock_damage/shock_severe.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
-      "duration": 15,
+      "duration": 12,
       "amplifier": 9,
       "hideParticles": true,
-      "rawCommand": "effect give @s slowness 15 9 true"
+      "rawCommand": "effect give @s slowness 12 9 true"
     },
     {
       "recordId": "data/damage/function/damages/shock_damage/shock_severe.mcfunction#L3",
@@ -863,544 +933,1034 @@
       "rawCommand": "effect give @s wither 10 1"
     },
     {
-      "recordId": "data/magics/function/dead_test/dead_effection/undead.mcfunction#L8",
-      "source": "data/magics/function/dead_test/dead_effection/undead.mcfunction",
+      "recordId": "data/lobby/function/tutorials/tutorial_1/cam2_warden_said.mcfunction#L6",
+      "source": "data/lobby/function/tutorials/tutorial_1/cam2_warden_said.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s tutorialT matches 27 run effect give @s darkness 4 0 true"
+    },
+    {
+      "recordId": "data/lobby/function/tutorials/tutorial_1/cam3_warden_said.mcfunction#L4",
+      "source": "data/lobby/function/tutorials/tutorial_1/cam3_warden_said.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s tutorialT matches 18 run effect give @s darkness 4 0 true"
+    },
+    {
+      "recordId": "data/lobby/function/tutorials/tutorial_1/cam4_warden_said.mcfunction#L4",
+      "source": "data/lobby/function/tutorials/tutorial_1/cam4_warden_said.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s tutorialT matches 9 run effect give @s darkness 4 0 true"
+    },
+    {
+      "recordId": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction#L4",
+      "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s tutorialT matches 4 run effect give @s darkness 4 0 true"
+    },
+    {
+      "recordId": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction#L15",
+      "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s tutorialT matches 1 run effect give @s darkness 5 0 true"
+    },
+    {
+      "recordId": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction#L16",
+      "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s tutorialT matches 1 run effect give @s blindness 5 0 true"
+    },
+    {
+      "recordId": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction#L6",
+      "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@s",
+      "duration": 7,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s blindness 7 0 true"
+    },
+    {
+      "recordId": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction#L7",
+      "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 7,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s darkness 7 0 true"
+    },
+    {
+      "recordId": "data/magic/function/api/use_magic/use_magic_trigger.mcfunction#L7",
+      "source": "data/magic/function/api/use_magic/use_magic_trigger.mcfunction",
+      "effect": "minecraft:haste",
+      "target": "@s",
+      "duration": 1,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s MagicSort matches 10001 run effect give @s haste 1 255 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/1/a/flower_summon.mcfunction#L13",
+      "source": "data/magic/function/effection/1/a/flower_summon.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..5] unless score @s MagicSort matches 1 run effect give @s slowness 3 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/1/b/magic_b_dmg.mcfunction#L6",
+      "source": "data/magic/function/effection/1/b/magic_b_dmg.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 3 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/1/b/magic_b_spawn.mcfunction#L5",
+      "source": "data/magic/function/effection/1/b/magic_b_spawn.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 3,
+      "hideParticles": null,
+      "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..9] unless score @s MagicSort matches 1 run effect give @s slowness 3 3"
+    },
+    {
+      "recordId": "data/magic/function/effection/1/c/magic_c_eff.mcfunction#L4",
+      "source": "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+      "effect": "minecraft:weakness",
+      "target": "@s",
+      "duration": 30,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s weakness 30 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/1/c/magic_c_eff.mcfunction#L5",
+      "source": "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 30,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 30 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/1/c/magic_c_eff.mcfunction#L6",
+      "source": "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+      "effect": "minecraft:mining_fatigue",
+      "target": "@s",
+      "duration": 30,
+      "amplifier": 3,
+      "hideParticles": null,
+      "rawCommand": "effect give @s mining_fatigue 30 3"
+    },
+    {
+      "recordId": "data/magic/function/effection/1/c/magic_c_eff.mcfunction#L7",
+      "source": "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@p[scores={ready=1,dead=0,MagicSort=1}]",
+      "duration": 15,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @p[scores={ready=1,dead=0,MagicSort=1}] speed 15 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/1/passive/freeze_off.mcfunction#L8",
+      "source": "data/magic/function/effection/1/passive/freeze_off.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 3 1 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction#L6",
+      "source": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction",
+      "effect": "minecraft:instant_health",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s general_sum matches 160.. run effect give @s instant_health 3 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction#L8",
+      "source": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction",
+      "effect": "minecraft:instant_health",
+      "target": "@s",
+      "duration": 2,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s general_sum matches 100.. run effect give @s instant_health 2 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction#L10",
+      "source": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction",
+      "effect": "minecraft:instant_health",
+      "target": "@s",
+      "duration": 1,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s instant_health 1 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10/c/bullet/effect/type/2/apply.mcfunction#L3",
+      "source": "data/magic/function/effection/10/c/bullet/effect/type/2/apply.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 10,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 5 10 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10/c/bullet/effect/type/2/apply.mcfunction#L4",
+      "source": "data/magic/function/effection/10/c/bullet/effect/type/2/apply.mcfunction",
+      "effect": "minecraft:weakness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 100,
+      "hideParticles": true,
+      "rawCommand": "effect give @s weakness 5 100 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10/passive/regeneration/effect.mcfunction#L9",
+      "source": "data/magic/function/effection/10/passive/regeneration/effect.mcfunction",
+      "effect": "minecraft:instant_health",
+      "target": "@p[scores={MagicSort=10}]",
+      "duration": 1,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @p[scores={MagicSort=10}] instant_health 1 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/10000/a/hit_eff.mcfunction#L4",
+      "source": "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 255,
+      "hideParticles": null,
+      "rawCommand": "effect give @s darkness 4 255"
+    },
+    {
+      "recordId": "data/magic/function/effection/10000/a/hit_eff.mcfunction#L5",
+      "source": "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 255,
+      "hideParticles": null,
+      "rawCommand": "effect give @s blindness 4 255"
+    },
+    {
+      "recordId": "data/magic/function/effection/10000/a/hit_eff.mcfunction#L7",
+      "source": "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@p[scores={ready=1,dead=0},tag=m10000_a_user]",
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": true,
+      "rawCommand": "effect give @p[scores={ready=1,dead=0},tag=m10000_a_user] speed 3 1 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10000/a/magic_a_main.mcfunction#L4",
+      "source": "data/magic/function/effection/10000/a/magic_a_main.mcfunction",
       "effect": "minecraft:resistance",
+      "target": "@s",
+      "duration": 2,
+      "amplifier": 3,
+      "hideParticles": true,
+      "rawCommand": "effect give @s resistance 2 3 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10000/b/flash_main.mcfunction#L21",
+      "source": "data/magic/function/effection/10000/b/flash_main.mcfunction",
+      "effect": "minecraft:slow_falling",
+      "target": "@s",
+      "duration": 1,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slow_falling 1 255 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/10001/b/flash_main.mcfunction#L26",
+      "source": "data/magic/function/effection/10001/b/flash_main.mcfunction",
+      "effect": "minecraft:slow_falling",
+      "target": "@s",
+      "duration": 1,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slow_falling 1 255 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/12/c/magic_c_main.mcfunction#L12",
+      "source": "data/magic/function/effection/12/c/magic_c_main.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 100,
+      "amplifier": 100,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 100 100 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/b/eff/1/enhanced_eff.mcfunction#L5",
+      "source": "data/magic/function/effection/13/b/eff/1/enhanced_eff.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 1,
+      "hideParticles": true,
+      "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..5] unless score @s MagicSort matches 13 run effect give @s slowness 5 1 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/b/eff/1/loop_eff.mcfunction#L12",
+      "source": "data/magic/function/effection/13/b/eff/1/loop_eff.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..3] unless score @s MagicSort matches 13 run effect give @s slowness 3 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction#L7",
+      "source": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 7,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s darkness 7 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction#L8",
+      "source": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@s",
+      "duration": 7,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s blindness 7 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction#L9",
+      "source": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 5 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction#L10",
+      "source": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+      "effect": "minecraft:weakness",
+      "target": "@s",
+      "duration": 7,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s weakness 7 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction#L11",
+      "source": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 2,
+      "hideParticles": null,
+      "rawCommand": "execute if entity @s[tag=m13_enhanced] as @a[scores={ready=1,dead=0},distance=..4] run effect give @s speed 3 2"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction#L12",
+      "source": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction",
+      "effect": "minecraft:absorption",
       "target": "@s",
       "duration": 5,
       "amplifier": 4,
-      "hideParticles": false,
-      "rawCommand": "execute as @a[tag=undead] run effect give @s resistance 5 4 false"
-    },
-    {
-      "recordId": "data/magics/function/effection/10_firework/magic10a.mcfunction#L7",
-      "source": "data/magics/function/effection/10_firework/magic10a.mcfunction",
-      "effect": "minecraft:glowing",
-      "target": "@s",
-      "duration": 30,
-      "amplifier": 0,
       "hideParticles": null,
-      "rawCommand": "effect give @s glowing 30 0"
+      "rawCommand": "execute if entity @s[tag=m13_enhanced] as @a[scores={ready=1,dead=0},distance=..4] run effect give @s absorption 5 4"
     },
     {
-      "recordId": "data/magics/function/effection/10_firework/magic10b_update.mcfunction#L17",
-      "source": "data/magics/function/effection/10_firework/magic10b_update.mcfunction",
-      "effect": "minecraft:glowing",
-      "target": "@e[type=!marker,type=!armor_stand,distance=..4]",
-      "duration": 10,
-      "amplifier": 0,
-      "hideParticles": null,
-      "rawCommand": "effect give @e[type=!marker,type=!armor_stand,distance=..4] glowing 10 0"
-    },
-    {
-      "recordId": "data/magics/function/effection/11_ash/magic11a_back.mcfunction#L4",
-      "source": "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@a[distance=..3,gamemode=adventure]",
-      "duration": 2,
-      "amplifier": 0,
-      "hideParticles": false,
-      "rawCommand": "effect give @a[distance=..3,gamemode=adventure] minecraft:blindness 2 0 false"
-    },
-    {
-      "recordId": "data/magics/function/effection/11_ash/magic11a_back.mcfunction#L5",
-      "source": "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-      "effect": "minecraft:weakness",
-      "target": "@a[distance=..3,gamemode=adventure]",
-      "duration": 2,
-      "amplifier": 0,
-      "hideParticles": false,
-      "rawCommand": "effect give @a[distance=..3,gamemode=adventure] minecraft:weakness 2 0 false"
-    },
-    {
-      "recordId": "data/magics/function/effection/11_ash/magic11a_back.mcfunction#L6",
-      "source": "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-      "effect": "minecraft:slowness",
-      "target": "@a[distance=..3,gamemode=adventure]",
-      "duration": 2,
-      "amplifier": 0,
-      "hideParticles": false,
-      "rawCommand": "effect give @a[distance=..3,gamemode=adventure] minecraft:slowness 2 0 false"
-    },
-    {
-      "recordId": "data/magics/function/effection/12_charge/magic12a_back_at.mcfunction#L1",
-      "source": "data/magics/function/effection/12_charge/magic12a_back_at.mcfunction",
-      "effect": "minecraft:slowness",
-      "target": "@s",
-      "duration": 10,
-      "amplifier": 0,
-      "hideParticles": false,
-      "rawCommand": "effect give @s minecraft:slowness 10 0 false"
-    },
-    {
-      "recordId": "data/magics/function/effection/13_power/magic13b.mcfunction#L5",
-      "source": "data/magics/function/effection/13_power/magic13b.mcfunction",
-      "effect": "minecraft:strength",
-      "target": "@s",
-      "duration": 30,
-      "amplifier": 1,
-      "hideParticles": false,
-      "rawCommand": "effect give @s strength 30 1 false"
-    },
-    {
-      "recordId": "data/magics/function/effection/14_gravity_control/magic14b.mcfunction#L17",
-      "source": "data/magics/function/effection/14_gravity_control/magic14b.mcfunction",
-      "effect": "minecraft:levitation",
-      "target": "@a[tag=magic14b_attack]",
-      "duration": "infinite",
-      "amplifier": 1,
-      "hideParticles": true,
-      "rawCommand": "effect give @a[tag=magic14b_attack] levitation infinite 1 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction#L15",
-      "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 10,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s curse_mark matches 1 run effect give @s blindness 10 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction#L16",
-      "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 20,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s curse_mark matches 2 run effect give @s blindness 20 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction#L17",
-      "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 30,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s curse_mark matches 3 run effect give @s blindness 30 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction#L18",
-      "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 40,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s curse_mark matches 4 run effect give @s blindness 40 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction#L19",
-      "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 50,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s curse_mark matches 5.. run effect give @s blindness 50 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/16_fly/magic16a_toggle.mcfunction#L4",
-      "source": "data/magics/function/effection/16_fly/magic16a_toggle.mcfunction",
-      "effect": "minecraft:levitation",
-      "target": "@s",
-      "duration": 2,
-      "amplifier": 1,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s fly_state matches 0 run effect give @s levitation 2 1 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/16_fly/magic16a_toggle.mcfunction#L11",
-      "source": "data/magics/function/effection/16_fly/magic16a_toggle.mcfunction",
-      "effect": "minecraft:slow_falling",
-      "target": "@s",
-      "duration": 2,
-      "amplifier": 1,
-      "hideParticles": null,
-      "rawCommand": "execute if score @s fly_state matches 2 run effect give @s minecraft:slow_falling 2 1"
-    },
-    {
-      "recordId": "data/magics/function/effection/16_fly/magic16b_cast_at.mcfunction#L8",
-      "source": "data/magics/function/effection/16_fly/magic16b_cast_at.mcfunction",
-      "effect": "minecraft:levitation",
-      "target": "@s",
-      "duration": 2,
-      "amplifier": 1,
-      "hideParticles": true,
-      "rawCommand": "effect give @s levitation 2 1 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/17_vampire/magic17a.mcfunction#L7",
-      "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-      "effect": "minecraft:weakness",
-      "target": "@p[distance=0.01..4]",
-      "duration": 3,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @p[distance=0.01..4] weakness 3 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/17_vampire/magic17a.mcfunction#L8",
-      "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-      "effect": "minecraft:slowness",
-      "target": "@p[distance=0.01..4]",
-      "duration": 3,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @p[distance=0.01..4] slowness 3 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/17_vampire/magic17a.mcfunction#L14",
-      "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-      "effect": "minecraft:night_vision",
-      "target": "@s",
-      "duration": "infinite",
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s vampire_rank matches 1 run effect give @s minecraft:night_vision infinite 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/17_vampire/magic17a.mcfunction#L20",
-      "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-      "effect": "minecraft:absorption",
-      "target": "@s",
-      "duration": 10,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s vampire_rank matches 6.. run effect give @s minecraft:absorption 10 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/17_vampire/magic17a.mcfunction#L22",
-      "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-      "effect": "minecraft:regeneration",
-      "target": "@s",
-      "duration": 3,
-      "amplifier": 2,
-      "hideParticles": null,
-      "rawCommand": "effect give @s minecraft:regeneration 3 2"
-    },
-    {
-      "recordId": "data/magics/function/effection/17_vampire/magic17a.mcfunction#L23",
-      "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-      "effect": "minecraft:saturation",
-      "target": "@s",
-      "duration": 3,
-      "amplifier": 5,
-      "hideParticles": true,
-      "rawCommand": "effect give @s minecraft:saturation 3 5 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/17_vampire/magic17b.mcfunction#L12",
-      "source": "data/magics/function/effection/17_vampire/magic17b.mcfunction",
+      "recordId": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction#L13",
+      "source": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction",
       "effect": "minecraft:speed",
       "target": "@s",
-      "duration": "infinite",
-      "amplifier": 2,
-      "hideParticles": true,
-      "rawCommand": "effect give @s minecraft:speed infinite 2 true"
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "execute unless entity @s[tag=m13_enhanced] as @a[scores={ready=1,dead=0},distance=..4] run effect give @s speed 3 1"
     },
     {
-      "recordId": "data/magics/function/effection/17_vampire/magic17b.mcfunction#L13",
-      "source": "data/magics/function/effection/17_vampire/magic17b.mcfunction",
-      "effect": "minecraft:absorption",
+      "recordId": "data/magic/function/effection/13/b/eff/4/main.mcfunction#L12",
+      "source": "data/magic/function/effection/13/b/eff/4/main.mcfunction",
+      "effect": "minecraft:weakness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..4] unless score @s MagicSort matches 13 run effect give @s weakness 5 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/13/c/magic_c_main.mcfunction#L7",
+      "source": "data/magic/function/effection/13/c/magic_c_main.mcfunction",
+      "effect": "minecraft:slow_falling",
       "target": "@s",
       "duration": 3,
-      "amplifier": 9,
+      "amplifier": 255,
       "hideParticles": true,
-      "rawCommand": "effect give @s minecraft:absorption 3 9 true"
+      "rawCommand": "effect give @s slow_falling 3 255 true"
     },
     {
-      "recordId": "data/magics/function/effection/20_ghost/magic20a_toggle.mcfunction#L2",
-      "source": "data/magics/function/effection/20_ghost/magic20a_toggle.mcfunction",
+      "recordId": "data/magic/function/effection/14/a/explode_dmg.mcfunction#L4",
+      "source": "data/magic/function/effection/14/a/explode_dmg.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..4.5] unless score @s MagicSort matches 14 run effect give @s slowness 3 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/b/self_eff.mcfunction#L2",
+      "source": "data/magic/function/effection/14/b/self_eff.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s speed 3 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/b/self_eff.mcfunction#L3",
+      "source": "data/magic/function/effection/14/b/self_eff.mcfunction",
+      "effect": "minecraft:absorption",
+      "target": "@s",
+      "duration": 10,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s absorption 10 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/magic_c_main.mcfunction#L13",
+      "source": "data/magic/function/effection/14/c/magic_c_main.mcfunction",
       "effect": "minecraft:invisibility",
       "target": "@s",
-      "duration": "infinite",
+      "duration": 5,
       "amplifier": 0,
       "hideParticles": true,
-      "rawCommand": "execute if score @s ghost_state matches 0 run effect give @s invisibility infinite 0 true"
+      "rawCommand": "effect give @s invisibility 5 0 true"
     },
     {
-      "recordId": "data/magics/function/effection/20_ghost/magic20a_toggle.mcfunction#L14",
-      "source": "data/magics/function/effection/20_ghost/magic20a_toggle.mcfunction",
-      "effect": "minecraft:slow_falling",
+      "recordId": "data/magic/function/effection/14/c/magic_c_main.mcfunction#L14",
+      "source": "data/magic/function/effection/14/c/magic_c_main.mcfunction",
+      "effect": "minecraft:night_vision",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s night_vision 5 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/magic_c_main.mcfunction#L15",
+      "source": "data/magic/function/effection/14/c/magic_c_main.mcfunction",
+      "effect": "minecraft:weakness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @s weakness 5 255 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction#L3",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 4 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction#L4",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+      "effect": "minecraft:weakness",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s weakness 4 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction#L5",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+      "effect": "minecraft:mining_fatigue",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 3,
+      "hideParticles": null,
+      "rawCommand": "effect give @s mining_fatigue 4 3"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction#L3",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+      "effect": "minecraft:slowness",
       "target": "@s",
       "duration": 4,
       "amplifier": 1,
       "hideParticles": null,
-      "rawCommand": "execute if score @s ghost_state matches 2 run effect give @s minecraft:slow_falling 4 1"
+      "rawCommand": "effect give @s slowness 4 1"
     },
     {
-      "recordId": "data/magics/function/effection/20_ghost/magic20b.mcfunction#L6",
-      "source": "data/magics/function/effection/20_ghost/magic20b.mcfunction",
-      "effect": "minecraft:wither",
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction#L4",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+      "effect": "minecraft:weakness",
       "target": "@s",
-      "duration": "infinite",
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s wither infinite 0 true"
+      "duration": 4,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s weakness 4 1"
     },
     {
-      "recordId": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction#L11",
-      "source": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
-      "effect": "minecraft:blindness",
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction#L5",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+      "effect": "minecraft:mining_fatigue",
       "target": "@s",
-      "duration": 10,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s blindness 10 0 true"
+      "duration": 4,
+      "amplifier": 3,
+      "hideParticles": null,
+      "rawCommand": "effect give @s mining_fatigue 4 3"
     },
     {
-      "recordId": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction#L12",
-      "source": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction#L3",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 8,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 8 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction#L4",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+      "effect": "minecraft:weakness",
+      "target": "@s",
+      "duration": 8,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s weakness 8 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction#L5",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+      "effect": "minecraft:mining_fatigue",
+      "target": "@s",
+      "duration": 8,
+      "amplifier": 5,
+      "hideParticles": null,
+      "rawCommand": "effect give @s mining_fatigue 8 5"
+    },
+    {
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction#L3",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
       "duration": 10,
-      "amplifier": 1,
-      "hideParticles": true,
-      "rawCommand": "effect give @s slowness 10 1 true"
+      "amplifier": 2,
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 10 2"
     },
     {
-      "recordId": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction#L13",
-      "source": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction#L4",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
       "effect": "minecraft:weakness",
       "target": "@s",
       "duration": 10,
-      "amplifier": 1,
-      "hideParticles": true,
-      "rawCommand": "effect give @s weakness 10 1 true"
+      "amplifier": 2,
+      "hideParticles": null,
+      "rawCommand": "effect give @s weakness 10 2"
     },
     {
-      "recordId": "data/magics/function/effection/22_red/magic22a_update.mcfunction#L8",
-      "source": "data/magics/function/effection/22_red/magic22a_update.mcfunction",
-      "effect": "minecraft:slowness",
-      "target": "@s",
-      "duration": 3,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute as @a[distance=..5] run effect give @s slowness 3 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction#L2",
-      "source": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 5,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s blindness 5 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction#L4",
-      "source": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction",
-      "effect": "minecraft:wither",
+      "recordId": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction#L5",
+      "source": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
+      "effect": "minecraft:mining_fatigue",
       "target": "@s",
       "duration": 10,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s witchProg matches 50.. run effect give @s wither 10 0 true"
+      "amplifier": 7,
+      "hideParticles": null,
+      "rawCommand": "effect give @s mining_fatigue 10 7"
     },
     {
-      "recordId": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction#L5",
-      "source": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 10,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s witchProg matches 50.. run effect give @s blindness 10 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/4_cat/magic4a.mcfunction#L10",
-      "source": "data/magics/function/effection/4_cat/magic4a.mcfunction",
-      "effect": "minecraft:night_vision",
-      "target": "@s",
-      "duration": "infinite",
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s night_vision infinite 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/4_cat/magic4a_damge_1.mcfunction#L2",
-      "source": "data/magics/function/effection/4_cat/magic4a_damge_1.mcfunction",
+      "recordId": "data/magic/function/effection/14/passive/other_eff.mcfunction#L3",
+      "source": "data/magic/function/effection/14/passive/other_eff.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
-      "duration": 3,
-      "amplifier": 2,
-      "hideParticles": false,
-      "rawCommand": "effect give @s slowness 3 2 false"
-    },
-    {
-      "recordId": "data/magics/function/effection/4_cat/magic4a_damge_2.mcfunction#L2",
-      "source": "data/magics/function/effection/4_cat/magic4a_damge_2.mcfunction",
-      "effect": "minecraft:slowness",
-      "target": "@s",
-      "duration": 3,
-      "amplifier": 2,
-      "hideParticles": false,
-      "rawCommand": "effect give @s slowness 3 2 false"
-    },
-    {
-      "recordId": "data/magics/function/effection/4_cat/magic4b.mcfunction#L19",
-      "source": "data/magics/function/effection/4_cat/magic4b.mcfunction",
-      "effect": "minecraft:invisibility",
-      "target": "@s",
-      "duration": 30,
+      "duration": 1,
       "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s invisibility 30 0 true"
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 1 0"
     },
     {
-      "recordId": "data/magics/function/effection/4_cat/magic4b.mcfunction#L20",
-      "source": "data/magics/function/effection/4_cat/magic4b.mcfunction",
-      "effect": "minecraft:resistance",
-      "target": "@s",
-      "duration": 30,
-      "amplifier": 100,
-      "hideParticles": true,
-      "rawCommand": "effect give @s resistance 30 100 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/4_cat/magic4b.mcfunction#L21",
-      "source": "data/magics/function/effection/4_cat/magic4b.mcfunction",
-      "effect": "minecraft:weakness",
-      "target": "@s",
-      "duration": 30,
-      "amplifier": 100,
-      "hideParticles": true,
-      "rawCommand": "effect give @s weakness 30 100 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction#L13",
-      "source": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
-      "effect": "minecraft:invisibility",
-      "target": "@s",
-      "duration": 3,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute at @s positioned ~22 ~26 ~10072 if block ~ ~ ~ air if entity @s[scores={magic2=1}] run effect give @s minecraft:invisibility 3 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction#L14",
-      "source": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
+      "recordId": "data/magic/function/effection/14/passive/pool_effect.mcfunction#L11",
+      "source": "data/magic/function/effection/14/passive/pool_effect.mcfunction",
       "effect": "minecraft:speed",
       "target": "@s",
       "duration": 3,
       "amplifier": 0,
       "hideParticles": true,
-      "rawCommand": "execute at @s positioned ~22 ~26 ~10072 if block ~ ~ ~ air if entity @s[scores={magic2=1}] run effect give @s minecraft:speed 3 0 true"
+      "rawCommand": "execute positioned ~-4 ~-1 ~-4 as @a[tag=m14_pool_select,dx=8,dy=1.7,dz=8] if score @s MagicSort matches 14 run effect give @s speed 3 0 true"
     },
     {
-      "recordId": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction#L15",
-      "source": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
+      "recordId": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction#L2",
+      "source": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 9,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 9 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction#L3",
+      "source": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+      "effect": "minecraft:weakness",
+      "target": "@s",
+      "duration": 9,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s weakness 9 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction#L4",
+      "source": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+      "effect": "minecraft:mining_fatigue",
+      "target": "@s",
+      "duration": 9,
+      "amplifier": 2,
+      "hideParticles": null,
+      "rawCommand": "effect give @s mining_fatigue 9 2"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction#L2",
+      "source": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@s",
+      "duration": 9,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s speed 9 0"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction#L3",
+      "source": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+      "effect": "minecraft:strength",
+      "target": "@s",
+      "duration": 9,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s strength 9 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction#L4",
+      "source": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+      "effect": "minecraft:haste",
+      "target": "@s",
+      "duration": 9,
+      "amplifier": 2,
+      "hideParticles": null,
+      "rawCommand": "effect give @s haste 9 2"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction#L11",
+      "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s speed 3 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction#L12",
+      "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+      "effect": "minecraft:regeneration",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 2,
+      "hideParticles": null,
+      "rawCommand": "effect give @s regeneration 4 2"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction#L13",
+      "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
       "effect": "minecraft:strength",
       "target": "@s",
       "duration": 3,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute at @s positioned ~22 ~26 ~10072 if block ~ ~ ~ air if entity @s[scores={magic2=1}] run effect give @s minecraft:strength 3 0 true"
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s strength 3 1"
     },
     {
-      "recordId": "data/magics/function/effection/6_listen/magic6a.mcfunction#L7",
-      "source": "data/magics/function/effection/6_listen/magic6a.mcfunction",
+      "recordId": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction#L14",
+      "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+      "effect": "minecraft:haste",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 4,
+      "hideParticles": null,
+      "rawCommand": "effect give @s haste 3 4"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction#L15",
+      "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+      "effect": "minecraft:resistance",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s resistance 3 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/passive/reaction/pn_eff.mcfunction#L10",
+      "source": "data/magic/function/effection/15/passive/reaction/pn_eff.mcfunction",
       "effect": "minecraft:darkness",
       "target": "@s",
-      "duration": 20,
+      "duration": 6,
       "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s minecraft:darkness 20 0 true"
+      "hideParticles": null,
+      "rawCommand": "effect give @s darkness 6 0"
     },
     {
-      "recordId": "data/magics/function/effection/6_listen/magic6a.mcfunction#L8",
-      "source": "data/magics/function/effection/6_listen/magic6a.mcfunction",
-      "effect": "minecraft:night_vision",
-      "target": "@s",
-      "duration": 20,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s minecraft:night_vision 20 0 true"
-    },
-    {
-      "recordId": "data/magics/function/effection/6_listen/magic6a.mcfunction#L9",
-      "source": "data/magics/function/effection/6_listen/magic6a.mcfunction",
+      "recordId": "data/magic/function/effection/15/passive/reaction/pn_eff.mcfunction#L11",
+      "source": "data/magic/function/effection/15/passive/reaction/pn_eff.mcfunction",
       "effect": "minecraft:blindness",
       "target": "@s",
-      "duration": 20,
+      "duration": 6,
       "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s minecraft:blindness 20 0 true"
+      "hideParticles": null,
+      "rawCommand": "effect give @s blindness 6 0"
     },
     {
-      "recordId": "data/magics/function/effection/6_listen/magic6b.mcfunction#L3",
-      "source": "data/magics/function/effection/6_listen/magic6b.mcfunction",
-      "effect": "minecraft:weakness",
-      "target": "@a[distance=0.01..8]",
-      "duration": 1,
-      "amplifier": 5,
-      "hideParticles": false,
-      "rawCommand": "effect give @a[distance=0.01..8] weakness 1 5 false"
+      "recordId": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction#L11",
+      "source": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 0,
+      "hideParticles": null,
+      "rawCommand": "effect give @s slowness 5 0"
     },
     {
-      "recordId": "data/magics/function/effection/6_listen/magic6b_at.mcfunction#L1",
-      "source": "data/magics/function/effection/6_listen/magic6b_at.mcfunction",
+      "recordId": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction#L12",
+      "source": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
       "effect": "minecraft:weakness",
       "target": "@s",
       "duration": 5,
-      "amplifier": 5,
-      "hideParticles": false,
-      "rawCommand": "effect give @s weakness 5 5 false"
+      "amplifier": 1,
+      "hideParticles": true,
+      "rawCommand": "effect give @s weakness 5 1 true"
     },
     {
-      "recordId": "data/magics/function/effection/8_invisibility/magic8a.mcfunction#L5",
-      "source": "data/magics/function/effection/8_invisibility/magic8a.mcfunction",
+      "recordId": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction#L13",
+      "source": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
+      "effect": "minecraft:mining_fatigue",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 4,
+      "hideParticles": null,
+      "rawCommand": "effect give @s mining_fatigue 5 4"
+    },
+    {
+      "recordId": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction#L14",
+      "source": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
+      "effect": "minecraft:wither",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 1,
+      "hideParticles": null,
+      "rawCommand": "effect give @s wither 3 1"
+    },
+    {
+      "recordId": "data/magic/function/effection/2/a/craft_mistake.mcfunction#L13",
+      "source": "data/magic/function/effection/2/a/craft_mistake.mcfunction",
+      "effect": "minecraft:glowing",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @s glowing 3 255 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/2/a/craft_mistake.mcfunction#L14",
+      "source": "data/magic/function/effection/2/a/craft_mistake.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 255,
+      "hideParticles": null,
+      "rawCommand": "effect give @s darkness 5 255"
+    },
+    {
+      "recordId": "data/magic/function/effection/2/a/craft_mistake.mcfunction#L15",
+      "source": "data/magic/function/effection/2/a/craft_mistake.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 255,
+      "hideParticles": null,
+      "rawCommand": "effect give @s blindness 5 255"
+    },
+    {
+      "recordId": "data/magic/function/effection/2/a/magic_a_enter.mcfunction#L8",
+      "source": "data/magic/function/effection/2/a/magic_a_enter.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 2,
+      "hideParticles": null,
+      "rawCommand": "effect give @s darkness 3 2"
+    },
+    {
+      "recordId": "data/magic/function/effection/2/a/magic_a_leave.mcfunction#L6",
+      "source": "data/magic/function/effection/2/a/magic_a_leave.mcfunction",
+      "effect": "minecraft:darkness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 2,
+      "hideParticles": null,
+      "rawCommand": "effect give @s darkness 3 2"
+    },
+    {
+      "recordId": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction#L11",
+      "source": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@a[tag=m2_back]",
+      "duration": 4,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @a[tag=m2_back] blindness 4 255 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction#L12",
+      "source": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@a[tag=m2_back]",
+      "duration": 3,
+      "amplifier": 3,
+      "hideParticles": null,
+      "rawCommand": "effect give @a[tag=m2_back] slowness 3 3"
+    },
+    {
+      "recordId": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction#L14",
+      "source": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+      "effect": "minecraft:instant_health",
+      "target": "@a[tag=m2_back]",
+      "duration": 1,
+      "amplifier": 10,
+      "hideParticles": true,
+      "rawCommand": "effect give @a[tag=m2_back] instant_health 1 10 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/3/a/magic_a_main.mcfunction#L4",
+      "source": "data/magic/function/effection/3/a/magic_a_main.mcfunction",
       "effect": "minecraft:speed",
       "target": "@s",
       "duration": 1,
-      "amplifier": 3,
+      "amplifier": 7,
       "hideParticles": true,
-      "rawCommand": "execute if entity @s[predicate=!magics:8_invisibility/magic8a_uninv] run effect give @s speed 1 3 true"
+      "rawCommand": "effect give @s speed 1 7 true"
     },
     {
-      "recordId": "data/magics/function/effection/8_invisibility/magic8a_uninv.mcfunction#L3",
-      "source": "data/magics/function/effection/8_invisibility/magic8a_uninv.mcfunction",
-      "effect": "minecraft:invisibility",
+      "recordId": "data/magic/function/effection/3/a/magic_a_main.mcfunction#L5",
+      "source": "data/magic/function/effection/3/a/magic_a_main.mcfunction",
+      "effect": "minecraft:nausea",
       "target": "@s",
-      "duration": "infinite",
+      "duration": 4,
       "amplifier": 0,
       "hideParticles": true,
-      "rawCommand": "effect give @s invisibility infinite 0 true"
+      "rawCommand": "effect give @s minecraft:nausea 4 0 true"
     },
     {
-      "recordId": "data/magics/function/effection/8_invisibility/magic8a_uninv.mcfunction#L4",
-      "source": "data/magics/function/effection/8_invisibility/magic8a_uninv.mcfunction",
+      "recordId": "data/magic/function/effection/3/a/magic_a_main.mcfunction#L6",
+      "source": "data/magic/function/effection/3/a/magic_a_main.mcfunction",
+      "effect": "minecraft:resistance",
+      "target": "@s",
+      "duration": 1,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s resistance 1 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/3/b/magic_b_chantover.mcfunction#L4",
+      "source": "data/magic/function/effection/3/b/magic_b_chantover.mcfunction",
+      "effect": "minecraft:nausea",
+      "target": "@s",
+      "duration": 4,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:nausea 4 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/3/b/magic_b_main.mcfunction#L9",
+      "source": "data/magic/function/effection/3/b/magic_b_main.mcfunction",
+      "effect": "minecraft:resistance",
+      "target": "@s",
+      "duration": 1,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s resistance 1 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/3/passive/magic3_dodge.mcfunction#L2",
+      "source": "data/magic/function/effection/3/passive/magic3_dodge.mcfunction",
+      "effect": "minecraft:instant_health",
+      "target": "@s",
+      "duration": 1,
+      "amplifier": 10,
+      "hideParticles": true,
+      "rawCommand": "effect give @s instant_health 1 10 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/3/passive/magic3_dodge.mcfunction#L8",
+      "source": "data/magic/function/effection/3/passive/magic3_dodge.mcfunction",
       "effect": "minecraft:speed",
       "target": "@s",
-      "duration": "infinite",
-      "amplifier": 6,
+      "duration": 5,
+      "amplifier": 1,
       "hideParticles": true,
-      "rawCommand": "effect give @s speed infinite 6 true"
+      "rawCommand": "effect give @s speed 5 1 true"
     },
     {
-      "recordId": "data/magics/function/effection/8_invisibility/magic8b.mcfunction#L13",
-      "source": "data/magics/function/effection/8_invisibility/magic8b.mcfunction",
-      "effect": "minecraft:invisibility",
+      "recordId": "data/magic/function/effection/5/c/in_domain/detect.mcfunction#L11",
+      "source": "data/magic/function/effection/5/c/in_domain/detect.mcfunction",
+      "effect": "minecraft:resistance",
       "target": "@s",
-      "duration": 10,
-      "amplifier": 0,
+      "duration": "infinite",
+      "amplifier": 1,
       "hideParticles": true,
-      "rawCommand": "effect give @s invisibility 10 0 true"
+      "rawCommand": "execute if entity @s[scores={MagicSort=5}] run return run effect give @s resistance infinite 1 true"
     },
     {
-      "recordId": "data/magics/function/effection/9_turn/magic9a_cast_at.mcfunction#L3",
-      "source": "data/magics/function/effection/9_turn/magic9a_cast_at.mcfunction",
+      "recordId": "data/magic/function/effection/5/c/in_domain/detect.mcfunction#L14",
+      "source": "data/magic/function/effection/5/c/in_domain/detect.mcfunction",
+      "effect": "minecraft:levitation",
+      "target": "@s",
+      "duration": "infinite",
+      "amplifier": 4,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:levitation infinite 4 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/7/c/player_eff_delay1.mcfunction#L5",
+      "source": "data/magic/function/effection/7/c/player_eff_delay1.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
+      "duration": 3,
+      "amplifier": 4,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 3 4 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/7/c/player_eff_delay2.mcfunction#L5",
+      "source": "data/magic/function/effection/7/c/player_eff_delay2.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 4,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 3 4 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/8/b/nightmare_entity_tick.mcfunction#L14",
+      "source": "data/magic/function/effection/8/b/nightmare_entity_tick.mcfunction",
+      "effect": "minecraft:resistance",
+      "target": "@a[scores={ready=1,dead=0,MagicSort=8}]",
+      "duration": 1,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @a[scores={ready=1,dead=0,MagicSort=8}] resistance 1 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/8/c/magic_c_chantover.mcfunction#L10",
+      "source": "data/magic/function/effection/8/c/magic_c_chantover.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@s",
+      "duration": 30,
+      "amplifier": 1,
+      "hideParticles": true,
+      "rawCommand": "effect give @s speed 30 1 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/8/c/magic_c_main.mcfunction#L9",
+      "source": "data/magic/function/effection/8/c/magic_c_main.mcfunction",
+      "effect": "minecraft:nausea",
+      "target": "@a[scores={ready=1,dead=0},distance=0..10]",
       "duration": 2,
       "amplifier": 0,
-      "hideParticles": null,
-      "rawCommand": "effect give @s minecraft:slowness 2 0"
+      "hideParticles": true,
+      "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=0..10] nausea 2 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/8/c/magic_c_main.mcfunction#L10",
+      "source": "data/magic/function/effection/8/c/magic_c_main.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@a[scores={ready=1,dead=0},distance=0..10]",
+      "duration": 2,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=0..10] blindness 2 0 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/8/c/wreckage_shadow_stun.mcfunction#L5",
+      "source": "data/magic/function/effection/8/c/wreckage_shadow_stun.mcfunction",
+      "effect": "minecraft:resistance",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 4,
+      "hideParticles": true,
+      "rawCommand": "effect give @s resistance 3 4 true"
+    },
+    {
+      "recordId": "data/magic/function/effection/9/b/magic_circle_pulse.mcfunction#L6",
+      "source": "data/magic/function/effection/9/b/magic_circle_pulse.mcfunction",
+      "effect": "minecraft:regeneration",
+      "target": "@a[scores={ready=1,dead=0},distance=0..4]",
+      "duration": 1,
+      "amplifier": 2,
+      "hideParticles": true,
+      "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=0..4] regeneration 1 2 true"
     },
     {
       "recordId": "data/props/function/asks/common/crystalball.mcfunction#L3",
@@ -1411,6 +1971,16 @@
       "amplifier": 0,
       "hideParticles": true,
       "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=..6,tag=!crystalball] minecraft:glowing 15 0 true"
+    },
+    {
+      "recordId": "data/props/function/asks/common/medicine/burn_ointment_ask.mcfunction#L3",
+      "source": "data/props/function/asks/common/medicine/burn_ointment_ask.mcfunction",
+      "effect": "minecraft:regeneration",
+      "target": "@s",
+      "duration": 1,
+      "amplifier": 2,
+      "hideParticles": true,
+      "rawCommand": "execute if score @s burn_damage matches 1.. run effect give @s minecraft:regeneration 1 2 true"
     },
     {
       "recordId": "data/props/function/asks/common/mirror.mcfunction#L6",
@@ -1503,6 +2073,26 @@
       "rawCommand": "execute run effect give @s minecraft:instant_health"
     },
     {
+      "recordId": "data/props/function/effection/common/bleed_katana/bleed_katana_modifier.mcfunction#L12",
+      "source": "data/props/function/effection/common/bleed_katana/bleed_katana_modifier.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@a[tag=bleed_chosen]",
+      "duration": 4,
+      "amplifier": 5,
+      "hideParticles": true,
+      "rawCommand": "effect give @a[tag=bleed_chosen] slowness 4 5 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/bleed_katana/bleed_katana_modifier_off.mcfunction#L12",
+      "source": "data/props/function/effection/common/bleed_katana/bleed_katana_modifier_off.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@a[tag=bleed_chosen]",
+      "duration": 4,
+      "amplifier": 5,
+      "hideParticles": true,
+      "rawCommand": "effect give @a[tag=bleed_chosen] slowness 4 5 true"
+    },
+    {
       "recordId": "data/props/function/effection/common/landmine/landmine_boom.mcfunction#L3",
       "source": "data/props/function/effection/common/landmine/landmine_boom.mcfunction",
       "effect": "minecraft:blindness",
@@ -1531,6 +2121,106 @@
       "amplifier": 4,
       "hideParticles": true,
       "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=..1.5] minecraft:weakness 20 4 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion1.mcfunction#L4",
+      "source": "data/props/function/effection/common/potion/potion1.mcfunction",
+      "effect": "minecraft:health_boost",
+      "target": "@s",
+      "duration": "infinite",
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:health_boost infinite 0 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion1.mcfunction#L5",
+      "source": "data/props/function/effection/common/potion/potion1.mcfunction",
+      "effect": "minecraft:resistance",
+      "target": "@s",
+      "duration": 5,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:resistance 5 0 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion1.mcfunction#L6",
+      "source": "data/props/function/effection/common/potion/potion1.mcfunction",
+      "effect": "minecraft:regeneration",
+      "target": "@s",
+      "duration": 3,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:regeneration 3 0 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion2.mcfunction#L3",
+      "source": "data/props/function/effection/common/potion/potion2.mcfunction",
+      "effect": "minecraft:poison",
+      "target": "@s",
+      "duration": 12,
+      "amplifier": 1,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:poison 12 1 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion2.mcfunction#L4",
+      "source": "data/props/function/effection/common/potion/potion2.mcfunction",
+      "effect": "minecraft:hunger",
+      "target": "@s",
+      "duration": 20,
+      "amplifier": 1,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:hunger 20 1 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion5.mcfunction#L3",
+      "source": "data/props/function/effection/common/potion/potion5.mcfunction",
+      "effect": "minecraft:invisibility",
+      "target": "@s",
+      "duration": 15,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:invisibility 15 0 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion5.mcfunction#L4",
+      "source": "data/props/function/effection/common/potion/potion5.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@s",
+      "duration": 10,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:speed 10 0 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion6.mcfunction#L4",
+      "source": "data/props/function/effection/common/potion/potion6.mcfunction",
+      "effect": "minecraft:blindness",
+      "target": "@s",
+      "duration": 15,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:blindness 15 0 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/potion/potion6.mcfunction#L5",
+      "source": "data/props/function/effection/common/potion/potion6.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 15,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:slowness 15 0 true"
+    },
+    {
+      "recordId": "data/props/function/effection/common/scroll/game_player_check.mcfunction#L1",
+      "source": "data/props/function/effection/common/scroll/game_player_check.mcfunction",
+      "effect": "minecraft:resistance",
+      "target": "@s",
+      "duration": 2,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s minecraft:resistance 2 0 true"
     },
     {
       "recordId": "data/props/function/effection/common/tarot/tarot_effection/tarot_effect.mcfunction#L1",
@@ -1685,6 +2375,16 @@
     {
       "recordId": "data/props_mtiao/function/effection/beauty/master.mcfunction#L6",
       "source": "data/props_mtiao/function/effection/beauty/master.mcfunction",
+      "effect": "minecraft:speed",
+      "target": "@s",
+      "duration": 10,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s speed 10 0 true"
+    },
+    {
+      "recordId": "data/props_mtiao/function/effection/beauty/master.mcfunction#L7",
+      "source": "data/props_mtiao/function/effection/beauty/master.mcfunction",
       "effect": "minecraft:strength",
       "target": "@s",
       "duration": 10,
@@ -1693,34 +2393,14 @@
       "rawCommand": "effect give @s strength 10 0 true"
     },
     {
-      "recordId": "data/props_mtiao/function/effection/beauty/master.mcfunction#L7",
-      "source": "data/props_mtiao/function/effection/beauty/master.mcfunction",
-      "effect": "minecraft:speed",
-      "target": "@s",
-      "duration": 10,
-      "amplifier": 1,
-      "hideParticles": true,
-      "rawCommand": "effect give @s speed 10 1 true"
-    },
-    {
       "recordId": "data/props_mtiao/function/effection/beauty/master.mcfunction#L8",
       "source": "data/props_mtiao/function/effection/beauty/master.mcfunction",
       "effect": "minecraft:absorption",
       "target": "@s",
       "duration": 10,
-      "amplifier": 2,
-      "hideParticles": true,
-      "rawCommand": "effect give @s absorption 10 2 true"
-    },
-    {
-      "recordId": "data/props_mtiao/function/effection/beauty/master.mcfunction#L9",
-      "source": "data/props_mtiao/function/effection/beauty/master.mcfunction",
-      "effect": "minecraft:resistance",
-      "target": "@s",
-      "duration": 10,
       "amplifier": 0,
       "hideParticles": true,
-      "rawCommand": "effect give @s resistance 10 0 true"
+      "rawCommand": "effect give @s absorption 10 0 true"
     },
     {
       "recordId": "data/props_mtiao/function/effection/beauty/picasso.mcfunction#L6",
@@ -1783,24 +2463,14 @@
       "rawCommand": "effect give @s slowness 3 0 true"
     },
     {
-      "recordId": "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction#L13",
+      "recordId": "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction#L14",
       "source": "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
-      "duration": 3,
+      "duration": 1,
       "amplifier": 4,
       "hideParticles": true,
-      "rawCommand": "execute positioned ~ ~ ~ as @a[tag=temp_freeze_target] at @s run effect give @s slowness 3 4 true"
-    },
-    {
-      "recordId": "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction#L14",
-      "source": "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction",
-      "effect": "minecraft:mining_fatigue",
-      "target": "@s",
-      "duration": 8,
-      "amplifier": 4,
-      "hideParticles": true,
-      "rawCommand": "execute positioned ~ ~ ~ as @a[tag=temp_freeze_target] at @s run effect give @s mining_fatigue 8 4 true"
+      "rawCommand": "execute positioned ~ ~ ~ as @a[tag=temp_freeze_target] at @s run effect give @s slowness 1 4 true"
     },
     {
       "recordId": "data/props_mtiao/function/effection/vampire/crystallization.mcfunction#L6",
@@ -1881,6 +2551,16 @@
       "amplifier": 255,
       "hideParticles": true,
       "rawCommand": "execute at @s run effect give @e[distance=..16,type=!item_display,type=!block_display,type=!text_display,type=!armor_stand] glowing 5 255 true"
+    },
+    {
+      "recordId": "data/props_myc/function/effection/common/machine_splint/splint_main.mcfunction#L11",
+      "source": "data/props_myc/function/effection/common/machine_splint/splint_main.mcfunction",
+      "effect": "minecraft:slowness",
+      "target": "@s",
+      "duration": 10,
+      "amplifier": 0,
+      "hideParticles": true,
+      "rawCommand": "effect give @s slowness 10 0 true"
     },
     {
       "recordId": "data/props_myc/function/effection/common/nightmare_pendant/morning_effect.mcfunction#L1",
@@ -2263,7 +2943,7 @@
       "rawCommand": "execute if score @s rapierBlockTimer matches 1 unless entity @s[tag=rapier_block_success] run effect give @s weakness 4 1 false"
     },
     {
-      "recordId": "data/props_skadi/function/effection/common/rapier/rapier_hold_charge.mcfunction#L58",
+      "recordId": "data/props_skadi/function/effection/common/rapier/rapier_hold_charge.mcfunction#L59",
       "source": "data/props_skadi/function/effection/common/rapier/rapier_hold_charge.mcfunction",
       "effect": "minecraft:resistance",
       "target": "@s",
@@ -2280,47 +2960,57 @@
       "duration": 1,
       "amplifier": 15,
       "hideParticles": true,
-      "rawCommand": "execute unless score @s rapierBackStepCD matches 1.. at @s unless block ~ ~-0.1 ~ air run effect give @s hunger 1 15 true"
+      "rawCommand": "execute unless score @s rapierBackStepCD matches 1.. at @s unless block ~ ~-0.1 ~ #api:pointer_bypasses run effect give @s hunger 1 15 true"
     },
     {
-      "recordId": "data/props_skadi/function/effection/common/rapier/rapier_used.mcfunction#L10",
+      "recordId": "data/props_skadi/function/effection/common/rapier/rapier_lunge_hit.mcfunction#L9",
+      "source": "data/props_skadi/function/effection/common/rapier/rapier_lunge_hit.mcfunction",
+      "effect": "minecraft:regeneration",
+      "target": "@s",
+      "duration": 2,
+      "amplifier": 2,
+      "hideParticles": false,
+      "rawCommand": "effect give @s regeneration 2 2 false"
+    },
+    {
+      "recordId": "data/props_skadi/function/effection/common/rapier/rapier_used.mcfunction#L20",
       "source": "data/props_skadi/function/effection/common/rapier/rapier_used.mcfunction",
       "effect": "minecraft:resistance",
       "target": "@s",
-      "duration": 1,
+      "duration": 2,
       "amplifier": 4,
       "hideParticles": false,
-      "rawCommand": "execute unless score @s rapierBackStepTimer matches 1.. run effect give @s resistance 1 4 false"
+      "rawCommand": "execute unless score @s rapierBackStepTimer matches 1.. run effect give @s resistance 2 4 false"
     },
     {
-      "recordId": "data/props_skadi/function/effection/common/rapier/rapier_used.mcfunction#L11",
+      "recordId": "data/props_skadi/function/effection/common/rapier/rapier_used.mcfunction#L21",
       "source": "data/props_skadi/function/effection/common/rapier/rapier_used.mcfunction",
       "effect": "minecraft:weakness",
       "target": "@s",
-      "duration": 1,
+      "duration": 2,
       "amplifier": 127,
       "hideParticles": false,
-      "rawCommand": "execute unless score @s rapierBackStepTimer matches 1.. run effect give @s weakness 1 127 false"
+      "rawCommand": "execute unless score @s rapierBackStepTimer matches 1.. run effect give @s weakness 2 127 false"
     },
     {
       "recordId": "data/props_skadi/function/effection/unique/incorporeity/incorporeity_tick.mcfunction#L3",
       "source": "data/props_skadi/function/effection/unique/incorporeity/incorporeity_tick.mcfunction",
       "effect": "minecraft:resistance",
       "target": "@s",
-      "duration": "infinite",
+      "duration": 1,
       "amplifier": 4,
       "hideParticles": true,
-      "rawCommand": "effect give @s resistance infinite 4 true"
+      "rawCommand": "effect give @s resistance 1 4 true"
     },
     {
       "recordId": "data/props_skadi/function/effection/unique/incorporeity/incorporeity_tick.mcfunction#L6",
       "source": "data/props_skadi/function/effection/unique/incorporeity/incorporeity_tick.mcfunction",
       "effect": "minecraft:invisibility",
       "target": "@s",
-      "duration": "infinite",
+      "duration": 1,
       "amplifier": 0,
       "hideParticles": true,
-      "rawCommand": "effect give @s invisibility infinite 0 true"
+      "rawCommand": "effect give @s invisibility 1 0 true"
     },
     {
       "recordId": "data/props_skadi/function/effection/unique/incorporeity/incorporeity_used.mcfunction#L11",
@@ -2333,24 +3023,24 @@
       "rawCommand": "effect give @s glowing 3 0 true"
     },
     {
-      "recordId": "data/props_skadi/function/effection/unique/nnk_rifle/nnk_rifle_headshot.mcfunction#L2",
+      "recordId": "data/props_skadi/function/effection/unique/nnk_rifle/nnk_rifle_headshot.mcfunction#L6",
       "source": "data/props_skadi/function/effection/unique/nnk_rifle/nnk_rifle_headshot.mcfunction",
       "effect": "minecraft:blindness",
       "target": "@s",
-      "duration": 5,
+      "duration": 2,
       "amplifier": 0,
       "hideParticles": true,
-      "rawCommand": "effect give @s blindness 5 0 true"
+      "rawCommand": "effect give @s blindness 2 0 true"
     },
     {
-      "recordId": "data/props_skadi/function/effection/unique/nnk_rifle/nnk_rifle_headshot.mcfunction#L3",
+      "recordId": "data/props_skadi/function/effection/unique/nnk_rifle/nnk_rifle_headshot.mcfunction#L7",
       "source": "data/props_skadi/function/effection/unique/nnk_rifle/nnk_rifle_headshot.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
-      "duration": 5,
+      "duration": 2,
       "amplifier": 3,
       "hideParticles": true,
-      "rawCommand": "effect give @s slowness 5 3 true"
+      "rawCommand": "effect give @s slowness 2 3 true"
     },
     {
       "recordId": "data/props_songbing/function/effection/eastern/eastern_give.mcfunction#L3",
@@ -2693,7 +3383,7 @@
       "rawCommand": "execute as @a if score @s TalentSort matches 18 if score @s resting matches 50.. run effect give @s saturation 1 1 true"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L2",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L4",
       "source": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction",
       "effect": "minecraft:regeneration",
       "target": "@s",
@@ -2703,7 +3393,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 1 run effect give @s minecraft:regeneration 5 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L3",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L5",
       "source": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction",
       "effect": "minecraft:speed",
       "target": "@s",
@@ -2713,7 +3403,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 2 run effect give @s minecraft:speed 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L4",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L6",
       "source": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction",
       "effect": "minecraft:resistance",
       "target": "@s",
@@ -2723,7 +3413,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 3 run effect give @s minecraft:resistance 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L5",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L7",
       "source": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction",
       "effect": "minecraft:haste",
       "target": "@s",
@@ -2733,7 +3423,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 4 run effect give @s minecraft:haste 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L6",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction#L8",
       "source": "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction",
       "effect": "minecraft:jump_boost",
       "target": "@s",
@@ -2743,7 +3433,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 5 run effect give @s minecraft:jump_boost 8 2"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L2",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L4",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:regeneration",
       "target": "@s",
@@ -2753,7 +3443,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 1 run effect give @s minecraft:regeneration 10 2"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L3",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L5",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:resistance",
       "target": "@s",
@@ -2763,7 +3453,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 2 run effect give @s minecraft:resistance 10 2"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L4",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L6",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:blindness",
       "target": "@s",
@@ -2773,7 +3463,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 3 run effect give @s minecraft:blindness 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L5",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L7",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:nausea",
       "target": "@s",
@@ -2783,7 +3473,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 4 run effect give @s minecraft:nausea 10 0"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L6",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L8",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:darkness",
       "target": "@s",
@@ -2793,7 +3483,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 5 run effect give @s minecraft:darkness 10 0"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L7",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L9",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:mining_fatigue",
       "target": "@s",
@@ -2803,7 +3493,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 6 run effect give @s minecraft:mining_fatigue 10 2"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L8",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L10",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:weakness",
       "target": "@s",
@@ -2813,7 +3503,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 7 run effect give @s minecraft:weakness 10 2"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L9",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L11",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
@@ -2823,7 +3513,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 8 run effect give @s minecraft:slowness 10 2"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L10",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L12",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:blindness",
       "target": "@s",
@@ -2833,7 +3523,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 9 run effect give @s minecraft:blindness 5 0"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L11",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction#L13",
       "source": "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
       "effect": "minecraft:nausea",
       "target": "@s",
@@ -2843,7 +3533,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 10 run effect give @s minecraft:nausea 10 0"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L2",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L4",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:regeneration",
       "target": "@s",
@@ -2853,7 +3543,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 1 run effect give @s minecraft:regeneration 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L3",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L5",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:speed",
       "target": "@s",
@@ -2863,7 +3553,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 2 run effect give @s minecraft:speed 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L4",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L6",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:resistance",
       "target": "@s",
@@ -2873,7 +3563,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 3 run effect give @s minecraft:resistance 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L5",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L7",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:haste",
       "target": "@s",
@@ -2883,7 +3573,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 4 run effect give @s minecraft:haste 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L6",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L8",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:jump_boost",
       "target": "@s",
@@ -2893,7 +3583,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 5 run effect give @s minecraft:jump_boost 8 2"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L7",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L9",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:blindness",
       "target": "@s",
@@ -2903,7 +3593,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 6 run effect give @s minecraft:blindness 5 0"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L8",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L10",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:nausea",
       "target": "@s",
@@ -2913,7 +3603,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 7 run effect give @s minecraft:nausea 8 0"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L9",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L11",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:darkness",
       "target": "@s",
@@ -2923,7 +3613,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 8 run effect give @s minecraft:darkness 8 0"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L10",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L12",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:mining_fatigue",
       "target": "@s",
@@ -2933,7 +3623,7 @@
       "rawCommand": "execute if score @s chorus_roll matches 9 run effect give @s minecraft:mining_fatigue 8 1"
     },
     {
-      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L11",
+      "recordId": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction#L13",
       "source": "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
       "effect": "minecraft:weakness",
       "target": "@s",
@@ -2949,8 +3639,8 @@
       "target": "@s",
       "duration": 5,
       "amplifier": 0,
-      "hideParticles": null,
-      "rawCommand": "execute if score #burden tmp matches 0..2 run effect give @s minecraft:slowness 5 0"
+      "hideParticles": false,
+      "rawCommand": "execute if score #burden tmp matches 1..2 run effect give @s minecraft:slowness 5 0 false"
     },
     {
       "recordId": "data/talent/function/effection/20_ability_chorus/chorus_consume.mcfunction#L12",
@@ -2959,8 +3649,8 @@
       "target": "@s",
       "duration": 5,
       "amplifier": 1,
-      "hideParticles": null,
-      "rawCommand": "execute if score #burden tmp matches 3..5 run effect give @s minecraft:slowness 5 1"
+      "hideParticles": false,
+      "rawCommand": "execute if score #burden tmp matches 3..5 run effect give @s minecraft:slowness 5 1 false"
     },
     {
       "recordId": "data/talent/function/effection/20_ability_chorus/chorus_consume.mcfunction#L13",
@@ -2969,8 +3659,8 @@
       "target": "@s",
       "duration": 10,
       "amplifier": 2,
-      "hideParticles": null,
-      "rawCommand": "execute if score #burden tmp matches 6.. run effect give @s minecraft:slowness 10 2"
+      "hideParticles": false,
+      "rawCommand": "execute if score #burden tmp matches 6.. run effect give @s minecraft:slowness 10 2 false"
     },
     {
       "recordId": "data/talent/function/effection/20_ability_chorus/self_penalty.mcfunction#L2",
@@ -3443,7 +4133,7 @@
       "rawCommand": "effect give @a[scores={ready=1,dead=0}] blindness 10 1 true"
     },
     {
-      "recordId": "data/tasks/function/back_prison/punish/punish.mcfunction#L7",
+      "recordId": "data/tasks/function/back_prison/punish/punish.mcfunction#L9",
       "source": "data/tasks/function/back_prison/punish/punish.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
@@ -3453,7 +4143,7 @@
       "rawCommand": "effect give @s slowness infinite 100 true"
     },
     {
-      "recordId": "data/tasks/function/back_prison/punish/punish.mcfunction#L8",
+      "recordId": "data/tasks/function/back_prison/punish/punish.mcfunction#L10",
       "source": "data/tasks/function/back_prison/punish/punish.mcfunction",
       "effect": "minecraft:weakness",
       "target": "@s",
@@ -3483,7 +4173,17 @@
       "rawCommand": "effect give @a slowness 4 2 true"
     },
     {
-      "recordId": "data/tasks/function/task_frame/fail_punish/punish_assign.mcfunction#L12",
+      "recordId": "data/tasks/function/frist_day_task/frist_task_finish.mcfunction#L9",
+      "source": "data/tasks/function/frist_day_task/frist_task_finish.mcfunction",
+      "effect": "minecraft:regeneration",
+      "target": "@a[scores={ready=1,dead=0}]",
+      "duration": 1,
+      "amplifier": 255,
+      "hideParticles": true,
+      "rawCommand": "effect give @a[scores={ready=1,dead=0}] regeneration 1 255 true"
+    },
+    {
+      "recordId": "data/tasks/function/task_frame/fail_punish/punish_assign.mcfunction#L14",
       "source": "data/tasks/function/task_frame/fail_punish/punish_assign.mcfunction",
       "effect": "minecraft:weakness",
       "target": "@s",
@@ -3493,7 +4193,7 @@
       "rawCommand": "execute if score @s general_random matches 81..90 run return run effect give @s weakness 180 1 true"
     },
     {
-      "recordId": "data/tasks/function/task_frame/fail_punish/punish_assign.mcfunction#L14",
+      "recordId": "data/tasks/function/task_frame/fail_punish/punish_assign.mcfunction#L16",
       "source": "data/tasks/function/task_frame/fail_punish/punish_assign.mcfunction",
       "effect": "minecraft:slowness",
       "target": "@s",
@@ -3501,86 +4201,6 @@
       "amplifier": 1,
       "hideParticles": true,
       "rawCommand": "execute if score @s general_random matches 91..100 run return run effect give @s slowness 180 1 true"
-    },
-    {
-      "recordId": "data/lobby/function/tutorials/tutorial_1/cam2_warden_said.mcfunction#L6",
-      "source": "data/lobby/function/tutorials/tutorial_1/cam2_warden_said.mcfunction",
-      "effect": "minecraft:darkness",
-      "target": "@s",
-      "duration": 4,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s tutorialT matches 27 run effect give @s darkness 4 0 true"
-    },
-    {
-      "recordId": "data/lobby/function/tutorials/tutorial_1/cam3_warden_said.mcfunction#L4",
-      "source": "data/lobby/function/tutorials/tutorial_1/cam3_warden_said.mcfunction",
-      "effect": "minecraft:darkness",
-      "target": "@s",
-      "duration": 4,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s tutorialT matches 18 run effect give @s darkness 4 0 true"
-    },
-    {
-      "recordId": "data/lobby/function/tutorials/tutorial_1/cam4_warden_said.mcfunction#L4",
-      "source": "data/lobby/function/tutorials/tutorial_1/cam4_warden_said.mcfunction",
-      "effect": "minecraft:darkness",
-      "target": "@s",
-      "duration": 4,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s tutorialT matches 9 run effect give @s darkness 4 0 true"
-    },
-    {
-      "recordId": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction#L4",
-      "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
-      "effect": "minecraft:darkness",
-      "target": "@s",
-      "duration": 4,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s tutorialT matches 4 run effect give @s darkness 4 0 true"
-    },
-    {
-      "recordId": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction#L15",
-      "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
-      "effect": "minecraft:darkness",
-      "target": "@s",
-      "duration": 5,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s tutorialT matches 1 run effect give @s darkness 5 0 true"
-    },
-    {
-      "recordId": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction#L16",
-      "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 5,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "execute if score @s tutorialT matches 1 run effect give @s blindness 5 0 true"
-    },
-    {
-      "recordId": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction#L6",
-      "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
-      "effect": "minecraft:blindness",
-      "target": "@s",
-      "duration": 7,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s blindness 7 0 true"
-    },
-    {
-      "recordId": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction#L7",
-      "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
-      "effect": "minecraft:darkness",
-      "target": "@s",
-      "duration": 7,
-      "amplifier": 0,
-      "hideParticles": true,
-      "rawCommand": "effect give @s darkness 7 0 true"
     }
   ]
 }

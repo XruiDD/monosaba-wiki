@@ -6,6 +6,7 @@ export type WikiDatasetName = Exclude<keyof WikiData, "catalog">;
 const EMPTY_DATA: WikiData = {
   catalog: null,
   items: [],
+  enchantments: [],
   recipes: [],
   magics: [],
   tasks: [],
@@ -21,7 +22,7 @@ const datasetCache = new Map<WikiDatasetName, unknown[]>();
 const datasetRequests = new Map<WikiDatasetName, Promise<unknown[]>>();
 
 async function fetchJson<T>(path: string): Promise<T> {
-  const response = await fetch(path);
+  const response = await fetch(path, { cache: "no-cache" });
   if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
   return response.json() as Promise<T>;
 }

@@ -160,6 +160,17 @@ def sync_domain_assets(
             }
         )
 
+    # The roster uses the original portraits, keyed by the plugin item model.
+    for source in sorted((resource / "assets/plugin/textures/item").glob("*.png")):
+        target = public / "assets/characters" / source.name
+        changed += int(copy_if_changed(source, target, check))
+        binary_assets.append({
+            "kind": "character",
+            "source": source.relative_to(resource).as_posix(),
+            "target": target.relative_to(public).as_posix(),
+            "sha256": sha256_file(source),
+        })
+
     requests: list[dict] = []
     request_by_key: dict[str, dict] = {}
     targets: dict[str, tuple[dict, list[str]]] = {}

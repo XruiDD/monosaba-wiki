@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "source": "domain",
-  "recordCount": 24,
+  "recordCount": 25,
   "records": [
     {
       "id": "minecraft:absorption",
@@ -9,19 +9,19 @@
       "commandApplications": [
         {
           "target": "@s",
-          "durationSeconds": 10,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-          "rawCommand": "execute if score @s vampire_rank matches 6.. run effect give @s minecraft:absorption 10 0 true"
+          "durationSeconds": 5,
+          "amplifier": 4,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction",
+          "rawCommand": "execute if entity @s[tag=m13_enhanced] as @a[scores={ready=1,dead=0},distance=..4] run effect give @s absorption 5 4"
         },
         {
           "target": "@s",
-          "durationSeconds": 3,
-          "amplifier": 9,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/17_vampire/magic17b.mcfunction",
-          "rawCommand": "effect give @s minecraft:absorption 3 9 true"
+          "durationSeconds": 10,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/b/self_eff.mcfunction",
+          "rawCommand": "effect give @s absorption 10 1"
         },
         {
           "target": "@s",
@@ -34,10 +34,10 @@
         {
           "target": "@s",
           "durationSeconds": 10,
-          "amplifier": 2,
+          "amplifier": 0,
           "hideParticles": true,
           "source": "data/props_mtiao/function/effection/beauty/master.mcfunction",
-          "rawCommand": "effect give @s absorption 10 2 true"
+          "rawCommand": "effect give @s absorption 10 0 true"
         },
         {
           "target": "@s",
@@ -90,8 +90,8 @@
       ],
       "itemApplications": [],
       "sources": [
-        "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-        "data/magics/function/effection/17_vampire/magic17b.mcfunction",
+        "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction",
+        "data/magic/function/effection/14/b/self_eff.mcfunction",
         "data/props_mtiao/function/effection/art/art.mcfunction",
         "data/props_mtiao/function/effection/beauty/master.mcfunction",
         "data/props_mtiao/function/effection/vampire/crystallization.mcfunction",
@@ -115,27 +115,27 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 1,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
-          "rawCommand": "effect give @s blindness 1 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 5,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/damage/function/damages/blunt_damage/blunt_moderate.mcfunction",
-          "rawCommand": "effect give @s blindness 5 0 true"
-        },
-        {
-          "target": "@s",
           "durationSeconds": 13,
           "amplifier": 4,
           "hideParticles": true,
           "source": "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction",
           "rawCommand": "effect give @s blindness 13 4 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 8,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+          "rawCommand": "effect give @s blindness 8 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 25,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+          "rawCommand": "effect give @s blindness 25 0 true"
         },
         {
           "target": "@s",
@@ -218,84 +218,68 @@
           "rawCommand": "effect give @s blindness 10 1 true"
         },
         {
-          "target": "@a[distance=..3,gamemode=adventure]",
-          "durationSeconds": 2,
-          "amplifier": 0,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-          "rawCommand": "effect give @a[distance=..3,gamemode=adventure] minecraft:blindness 2 0 false"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 10,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-          "rawCommand": "execute if score @s curse_mark matches 1 run effect give @s blindness 10 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 20,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-          "rawCommand": "execute if score @s curse_mark matches 2 run effect give @s blindness 20 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 30,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-          "rawCommand": "execute if score @s curse_mark matches 3 run effect give @s blindness 30 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 40,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-          "rawCommand": "execute if score @s curse_mark matches 4 run effect give @s blindness 40 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 50,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-          "rawCommand": "execute if score @s curse_mark matches 5.. run effect give @s blindness 50 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 10,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
-          "rawCommand": "effect give @s blindness 10 0 true"
-        },
-        {
           "target": "@s",
           "durationSeconds": 5,
           "amplifier": 0,
           "hideParticles": true,
-          "source": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction",
-          "rawCommand": "effect give @s blindness 5 0 true"
+          "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
+          "rawCommand": "execute if score @s tutorialT matches 1 run effect give @s blindness 5 0 true"
         },
         {
           "target": "@s",
-          "durationSeconds": 10,
+          "durationSeconds": 7,
           "amplifier": 0,
           "hideParticles": true,
-          "source": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction",
-          "rawCommand": "execute if score @s witchProg matches 50.. run effect give @s blindness 10 0 true"
+          "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
+          "rawCommand": "effect give @s blindness 7 0 true"
         },
         {
           "target": "@s",
-          "durationSeconds": 20,
+          "durationSeconds": 4,
+          "amplifier": 255,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+          "rawCommand": "effect give @s blindness 4 255"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 7,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+          "rawCommand": "effect give @s blindness 7 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 6,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/pn_eff.mcfunction",
+          "rawCommand": "effect give @s blindness 6 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 255,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/2/a/craft_mistake.mcfunction",
+          "rawCommand": "effect give @s blindness 5 255"
+        },
+        {
+          "target": "@a[tag=m2_back]",
+          "durationSeconds": 4,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+          "rawCommand": "effect give @a[tag=m2_back] blindness 4 255 true"
+        },
+        {
+          "target": "@a[scores={ready=1,dead=0},distance=0..10]",
+          "durationSeconds": 2,
           "amplifier": 0,
           "hideParticles": true,
-          "source": "data/magics/function/effection/6_listen/magic6a.mcfunction",
-          "rawCommand": "effect give @s minecraft:blindness 20 0 true"
+          "source": "data/magic/function/effection/8/c/magic_c_main.mcfunction",
+          "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=0..10] blindness 2 0 true"
         },
         {
           "target": "@a[scores={ready=1,dead=0},distance=..1.5]",
@@ -304,6 +288,14 @@
           "hideParticles": true,
           "source": "data/props/function/effection/common/landmine/landmine_boom.mcfunction",
           "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=..1.5] minecraft:blindness 10 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 15,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion6.mcfunction",
+          "rawCommand": "effect give @s minecraft:blindness 15 0 true"
         },
         {
           "target": "@s",
@@ -379,11 +371,11 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 5,
+          "durationSeconds": 2,
           "amplifier": 0,
           "hideParticles": true,
           "source": "data/props_skadi/function/effection/unique/nnk_rifle/nnk_rifle_headshot.mcfunction",
-          "rawCommand": "effect give @s blindness 5 0 true"
+          "rawCommand": "effect give @s blindness 2 0 true"
         },
         {
           "target": "@s",
@@ -480,30 +472,21 @@
           "hideParticles": true,
           "source": "data/tasks/function/frist_day_task/frist_task_finish.mcfunction",
           "rawCommand": "effect give @a blindness 4 2 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 5,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
-          "rawCommand": "execute if score @s tutorialT matches 1 run effect give @s blindness 5 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 7,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
-          "rawCommand": "effect give @s blindness 7 0 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "resin_clump",
+          "itemName": "嘎吱团",
+          "durationTicks": 85,
+          "amplifier": 1
+        }
+      ],
       "sources": [
         "data/damage/function/damages/bleed_damage/bleed_severe.mcfunction",
-        "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
-        "data/damage/function/damages/blunt_damage/blunt_moderate.mcfunction",
         "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
         "data/damage/function/damages/drown_damage/drown_moderate.mcfunction",
         "data/damage/function/damages/drown_damage/drown_severe.mcfunction",
         "data/damage/function/damages/explode_damage/explode_moderate.mcfunction",
@@ -516,18 +499,21 @@
         "data/damage/function/regens/debuffs/regen_severe.mcfunction",
         "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
         "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
-        "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-        "data/magics/function/effection/15_curse/magic15b_cast_at.mcfunction",
-        "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
-        "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction",
-        "data/magics/function/effection/6_listen/magic6a.mcfunction",
+        "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+        "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/pn_eff.mcfunction",
+        "data/magic/function/effection/2/a/craft_mistake.mcfunction",
+        "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+        "data/magic/function/effection/8/c/magic_c_main.mcfunction",
         "data/props/function/effection/common/landmine/landmine_boom.mcfunction",
+        "data/props/function/effection/common/potion/potion6.mcfunction",
         "data/props_anan/function/effection/stun_gun/stun_weather.mcfunction",
         "data/props_myc/function/effection/common/nightmare_pendant/morning_effect.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo_timeout.mcfunction",
         "data/props_myc/function/effection/common/syringe_shrink/shrink_timeout.mcfunction",
         "data/props_myc/function/effection/common/ticl4/ticl4_pool_effect.mcfunction",
+        "data/props_myc/function/give/1th/gold/gazhi.mcfunction",
         "data/props_rain/function/effection/parry/parry_bonus.mcfunction",
         "data/props_rain/function/effection/parry/parry_fail.mcfunction",
         "data/props_skadi/function/effection/common/infinite_book/infinite_book_special.mcfunction",
@@ -545,7 +531,7 @@
     },
     {
       "id": "minecraft:darkness",
-      "name": "darkness",
+      "name": "黑暗",
       "commandApplications": [
         {
           "target": "@s",
@@ -578,6 +564,22 @@
           "hideParticles": true,
           "source": "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction",
           "rawCommand": "effect give @s darkness 13 4 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 8,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+          "rawCommand": "effect give @s darkness 8 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 25,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+          "rawCommand": "effect give @s darkness 25 0 true"
         },
         {
           "target": "@s",
@@ -669,11 +671,99 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 20,
+          "durationSeconds": 4,
           "amplifier": 0,
           "hideParticles": true,
-          "source": "data/magics/function/effection/6_listen/magic6a.mcfunction",
-          "rawCommand": "effect give @s minecraft:darkness 20 0 true"
+          "source": "data/lobby/function/tutorials/tutorial_1/cam2_warden_said.mcfunction",
+          "rawCommand": "execute if score @s tutorialT matches 27 run effect give @s darkness 4 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/lobby/function/tutorials/tutorial_1/cam3_warden_said.mcfunction",
+          "rawCommand": "execute if score @s tutorialT matches 18 run effect give @s darkness 4 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/lobby/function/tutorials/tutorial_1/cam4_warden_said.mcfunction",
+          "rawCommand": "execute if score @s tutorialT matches 9 run effect give @s darkness 4 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
+          "rawCommand": "execute if score @s tutorialT matches 4 run effect give @s darkness 4 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
+          "rawCommand": "execute if score @s tutorialT matches 1 run effect give @s darkness 5 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 7,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
+          "rawCommand": "effect give @s darkness 7 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 255,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+          "rawCommand": "effect give @s darkness 4 255"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 7,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+          "rawCommand": "effect give @s darkness 7 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 6,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/pn_eff.mcfunction",
+          "rawCommand": "effect give @s darkness 6 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 255,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/2/a/craft_mistake.mcfunction",
+          "rawCommand": "effect give @s darkness 5 255"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 2,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/2/a/magic_a_enter.mcfunction",
+          "rawCommand": "effect give @s darkness 3 2"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 2,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/2/a/magic_a_leave.mcfunction",
+          "rawCommand": "effect give @s darkness 3 2"
         },
         {
           "target": "@s",
@@ -770,62 +860,23 @@
           "hideParticles": null,
           "source": "data/talent/function/effection/20_ability_chorus/self_penalty.mcfunction",
           "rawCommand": "execute if score #burden tmp matches 6.. if score @s chorus_roll matches 3 run effect give @s minecraft:darkness 8 0"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 4,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/lobby/function/tutorials/tutorial_1/cam2_warden_said.mcfunction",
-          "rawCommand": "execute if score @s tutorialT matches 27 run effect give @s darkness 4 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 4,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/lobby/function/tutorials/tutorial_1/cam3_warden_said.mcfunction",
-          "rawCommand": "execute if score @s tutorialT matches 18 run effect give @s darkness 4 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 4,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/lobby/function/tutorials/tutorial_1/cam4_warden_said.mcfunction",
-          "rawCommand": "execute if score @s tutorialT matches 9 run effect give @s darkness 4 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 4,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
-          "rawCommand": "execute if score @s tutorialT matches 4 run effect give @s darkness 4 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 5,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
-          "rawCommand": "execute if score @s tutorialT matches 1 run effect give @s darkness 5 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 7,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
-          "rawCommand": "effect give @s darkness 7 0 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "resin_clump",
+          "itemName": "嘎吱团",
+          "durationTicks": 60,
+          "amplifier": 0
+        }
+      ],
       "sources": [
         "data/damage/function/damages/bleed_damage/bleed_severe.mcfunction",
         "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
         "data/damage/function/damages/blunt_damage/blunt_moderate.mcfunction",
         "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
         "data/damage/function/damages/drown_damage/drown_moderate.mcfunction",
         "data/damage/function/damages/drown_damage/drown_severe.mcfunction",
         "data/damage/function/damages/explode_damage/explode_moderate.mcfunction",
@@ -842,7 +893,12 @@
         "data/lobby/function/tutorials/tutorial_1/cam4_warden_said.mcfunction",
         "data/lobby/function/tutorials/tutorial_1/cam5_warden_said.mcfunction",
         "data/lobby/function/tutorials/tutorial_1/tutorial1_start.mcfunction",
-        "data/magics/function/effection/6_listen/magic6a.mcfunction",
+        "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+        "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/pn_eff.mcfunction",
+        "data/magic/function/effection/2/a/craft_mistake.mcfunction",
+        "data/magic/function/effection/2/a/magic_a_enter.mcfunction",
+        "data/magic/function/effection/2/a/magic_a_leave.mcfunction",
         "data/props_anan/function/effection/stun_gun/stun_weather.mcfunction",
         "data/props_mtiao/function/effection/tablet/consume.mcfunction",
         "data/props_myc/function/effection/common/nightmare_pendant/morning_effect.mcfunction",
@@ -850,6 +906,7 @@
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo_timeout.mcfunction",
         "data/props_myc/function/effection/common/syringe_shrink/shrink_timeout.mcfunction",
         "data/props_myc/function/effection/common/ticl4/ticl4_pool_effect.mcfunction",
+        "data/props_myc/function/give/1th/gold/gazhi.mcfunction",
         "data/props_skadi/function/effection/common/painkiller/painkiller_used.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
@@ -862,6 +919,12 @@
       "commandApplications": [],
       "itemApplications": [
         {
+          "itemId": "nether_brick",
+          "itemName": "狱皮阿胶",
+          "durationTicks": 300,
+          "amplifier": 255
+        },
+        {
           "itemId": "potion__fire",
           "itemName": "抗火药水",
           "durationTicks": 3600,
@@ -869,28 +932,21 @@
         }
       ],
       "sources": [
-        "data/props_mtiao/recipe/fire.json"
+        "data/props_mtiao/recipe/fire.json",
+        "data/props_myc/function/give/1th/gold/strider_jiao.mcfunction"
       ]
     },
     {
       "id": "minecraft:glowing",
-      "name": "glowing",
+      "name": "发光",
       "commandApplications": [
         {
           "target": "@s",
-          "durationSeconds": 30,
-          "amplifier": 0,
-          "hideParticles": null,
-          "source": "data/magics/function/effection/10_firework/magic10a.mcfunction",
-          "rawCommand": "effect give @s glowing 30 0"
-        },
-        {
-          "target": "@e[type=!marker,type=!armor_stand,distance=..4]",
-          "durationSeconds": 10,
-          "amplifier": 0,
-          "hideParticles": null,
-          "source": "data/magics/function/effection/10_firework/magic10b_update.mcfunction",
-          "rawCommand": "effect give @e[type=!marker,type=!armor_stand,distance=..4] glowing 10 0"
+          "durationSeconds": 3,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/2/a/craft_mistake.mcfunction",
+          "rawCommand": "effect give @s glowing 3 255 true"
         },
         {
           "target": "@a[scores={ready=1,dead=0},distance=..6,tag=!crystalball]",
@@ -959,8 +1015,7 @@
       ],
       "itemApplications": [],
       "sources": [
-        "data/magics/function/effection/10_firework/magic10a.mcfunction",
-        "data/magics/function/effection/10_firework/magic10b_update.mcfunction",
+        "data/magic/function/effection/2/a/craft_mistake.mcfunction",
         "data/props/function/asks/common/crystalball.mcfunction",
         "data/props/function/effection/common/tarot/tarot_effection/tarot_effect.mcfunction",
         "data/props_myc/function/effection/common/eye_crystal/eye_crystal.mcfunction",
@@ -973,8 +1028,32 @@
     },
     {
       "id": "minecraft:haste",
-      "name": "haste",
+      "name": "急迫",
       "commandApplications": [
+        {
+          "target": "@s",
+          "durationSeconds": 1,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/magic/function/api/use_magic/use_magic_trigger.mcfunction",
+          "rawCommand": "execute if score @s MagicSort matches 10001 run effect give @s haste 1 255 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 9,
+          "amplifier": 2,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+          "rawCommand": "effect give @s haste 9 2"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 4,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+          "rawCommand": "effect give @s haste 3 4"
+        },
         {
           "target": "@s",
           "durationSeconds": 8,
@@ -992,15 +1071,44 @@
           "rawCommand": "execute if score @s chorus_roll matches 4 run effect give @s minecraft:haste 8 1"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "prismarine_crystals",
+          "itemName": "薄荷糖",
+          "durationTicks": 50,
+          "amplifier": 0
+        }
+      ],
       "sources": [
+        "data/food/function/give/green/give_candy_peppermint.mcfunction",
+        "data/magic/function/api/use_magic/use_magic_trigger.mcfunction",
+        "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction"
       ]
     },
     {
+      "id": "minecraft:health_boost",
+      "name": "生命提升",
+      "commandApplications": [
+        {
+          "target": "@s",
+          "durationSeconds": "infinite",
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion1.mcfunction",
+          "rawCommand": "effect give @s minecraft:health_boost infinite 0 true"
+        }
+      ],
+      "itemApplications": [],
+      "sources": [
+        "data/props/function/effection/common/potion/potion1.mcfunction"
+      ]
+    },
+    {
       "id": "minecraft:hunger",
-      "name": "hunger",
+      "name": "饥饿",
       "commandApplications": [
         {
           "target": "@s",
@@ -1012,11 +1120,19 @@
         },
         {
           "target": "@s",
+          "durationSeconds": 20,
+          "amplifier": 1,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion2.mcfunction",
+          "rawCommand": "effect give @s minecraft:hunger 20 1 true"
+        },
+        {
+          "target": "@s",
           "durationSeconds": 1,
           "amplifier": 15,
           "hideParticles": true,
           "source": "data/props_skadi/function/effection/common/rapier/rapier_hold_shift.mcfunction",
-          "rawCommand": "execute unless score @s rapierBackStepCD matches 1.. at @s unless block ~ ~-0.1 ~ air run effect give @s hunger 1 15 true"
+          "rawCommand": "execute unless score @s rapierBackStepCD matches 1.. at @s unless block ~ ~-0.1 ~ #api:pointer_bypasses run effect give @s hunger 1 15 true"
         },
         {
           "target": "@s",
@@ -1035,9 +1151,18 @@
           "rawCommand": "effect give @s[scores={dead=0,TalentSort=3}] hunger infinite 4 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "turtle_scute",
+          "itemName": "苔藓",
+          "durationTicks": 100,
+          "amplifier": 200
+        }
+      ],
       "sources": [
+        "data/food/function/give/white/give_lichen.mcfunction",
         "data/props/function/asks/common/rope.mcfunction",
+        "data/props/function/effection/common/potion/potion2.mcfunction",
         "data/props_skadi/function/effection/common/rapier/rapier_hold_shift.mcfunction",
         "data/talent/function/effection/18_ability_speed/check.mcfunction",
         "data/talent/function/effection/3_addition_chivalrous/arrow5.mcfunction"
@@ -1045,8 +1170,56 @@
     },
     {
       "id": "minecraft:instant_health",
-      "name": "instant health",
+      "name": "瞬间治疗",
       "commandApplications": [
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction",
+          "rawCommand": "execute if score @s general_sum matches 160.. run effect give @s instant_health 3 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 2,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction",
+          "rawCommand": "execute if score @s general_sum matches 100.. run effect give @s instant_health 2 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 1,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction",
+          "rawCommand": "effect give @s instant_health 1 0 true"
+        },
+        {
+          "target": "@p[scores={MagicSort=10}]",
+          "durationSeconds": 1,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/10/passive/regeneration/effect.mcfunction",
+          "rawCommand": "effect give @p[scores={MagicSort=10}] instant_health 1 0"
+        },
+        {
+          "target": "@a[tag=m2_back]",
+          "durationSeconds": 1,
+          "amplifier": 10,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+          "rawCommand": "effect give @a[tag=m2_back] instant_health 1 10 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 1,
+          "amplifier": 10,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/3/passive/magic3_dodge.mcfunction",
+          "rawCommand": "effect give @s instant_health 1 10 true"
+        },
         {
           "target": "@s",
           "durationSeconds": null,
@@ -1064,9 +1237,21 @@
           "rawCommand": "execute as @a unless entity @s[tag=talent14_triggered] if score @s TalentSort matches 14 if score @s Health matches ..5 run effect give @s minecraft:instant_health 1 0 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "hyacinth",
+          "itemName": "\"风信子\"",
+          "durationTicks": 2,
+          "amplifier": 100
+        }
+      ],
       "sources": [
+        "data/magic/function/effection/10/c/bullet/effect/heal.mcfunction",
+        "data/magic/function/effection/10/passive/regeneration/effect.mcfunction",
+        "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+        "data/magic/function/effection/3/passive/magic3_dodge.mcfunction",
         "data/props/function/asks/common/treatment_potion.mcfunction",
+        "data/props_tiroaw/function/give/common/purple/hyacinth.mcfunction",
         "data/talent/function/effection/14_ability_sturdy/check.mcfunction"
       ]
     },
@@ -1076,43 +1261,11 @@
       "commandApplications": [
         {
           "target": "@s",
-          "durationSeconds": "infinite",
+          "durationSeconds": 5,
           "amplifier": 0,
           "hideParticles": true,
-          "source": "data/magics/function/effection/20_ghost/magic20a_toggle.mcfunction",
-          "rawCommand": "execute if score @s ghost_state matches 0 run effect give @s invisibility infinite 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 30,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/4_cat/magic4b.mcfunction",
-          "rawCommand": "effect give @s invisibility 30 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 3,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
-          "rawCommand": "execute at @s positioned ~22 ~26 ~10072 if block ~ ~ ~ air if entity @s[scores={magic2=1}] run effect give @s minecraft:invisibility 3 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": "infinite",
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/8_invisibility/magic8a_uninv.mcfunction",
-          "rawCommand": "effect give @s invisibility infinite 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 10,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/8_invisibility/magic8b.mcfunction",
-          "rawCommand": "effect give @s invisibility 10 0 true"
+          "source": "data/magic/function/effection/14/c/magic_c_main.mcfunction",
+          "rawCommand": "effect give @s invisibility 5 0 true"
         },
         {
           "target": "@s",
@@ -1148,6 +1301,14 @@
         },
         {
           "target": "@s",
+          "durationSeconds": 15,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion5.mcfunction",
+          "rawCommand": "effect give @s minecraft:invisibility 15 0 true"
+        },
+        {
+          "target": "@s",
           "durationSeconds": 40,
           "amplifier": 0,
           "hideParticles": true,
@@ -1156,11 +1317,11 @@
         },
         {
           "target": "@s",
-          "durationSeconds": "infinite",
+          "durationSeconds": 1,
           "amplifier": 0,
           "hideParticles": true,
           "source": "data/props_skadi/function/effection/unique/incorporeity/incorporeity_tick.mcfunction",
-          "rawCommand": "effect give @s invisibility infinite 0 true"
+          "rawCommand": "effect give @s invisibility 1 0 true"
         },
         {
           "target": "@s",
@@ -1189,13 +1350,10 @@
       ],
       "itemApplications": [],
       "sources": [
-        "data/magics/function/effection/20_ghost/magic20a_toggle.mcfunction",
-        "data/magics/function/effection/4_cat/magic4b.mcfunction",
-        "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
-        "data/magics/function/effection/8_invisibility/magic8a_uninv.mcfunction",
-        "data/magics/function/effection/8_invisibility/magic8b.mcfunction",
+        "data/magic/function/effection/14/c/magic_c_main.mcfunction",
         "data/props/function/asks/common/mirror.mcfunction",
         "data/props/function/asks/common/sparklingwater.mcfunction",
+        "data/props/function/effection/common/potion/potion5.mcfunction",
         "data/props/function/effection/common/tarot/tarot_effection/tarot_effect.mcfunction",
         "data/props_skadi/function/effection/unique/incorporeity/incorporeity_tick.mcfunction",
         "data/props_tiroaw/function/effection/prison_warden/player_modify.mcfunction",
@@ -1250,31 +1408,15 @@
     },
     {
       "id": "minecraft:levitation",
-      "name": "levitation",
+      "name": "飘浮",
       "commandApplications": [
         {
-          "target": "@a[tag=magic14b_attack]",
+          "target": "@s",
           "durationSeconds": "infinite",
-          "amplifier": 1,
+          "amplifier": 4,
           "hideParticles": true,
-          "source": "data/magics/function/effection/14_gravity_control/magic14b.mcfunction",
-          "rawCommand": "effect give @a[tag=magic14b_attack] levitation infinite 1 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 2,
-          "amplifier": 1,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/16_fly/magic16a_toggle.mcfunction",
-          "rawCommand": "execute if score @s fly_state matches 0 run effect give @s levitation 2 1 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 2,
-          "amplifier": 1,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/16_fly/magic16b_cast_at.mcfunction",
-          "rawCommand": "effect give @s levitation 2 1 true"
+          "source": "data/magic/function/effection/5/c/in_domain/detect.mcfunction",
+          "rawCommand": "effect give @s minecraft:levitation infinite 4 true"
         },
         {
           "target": "@s",
@@ -1293,18 +1435,24 @@
           "rawCommand": "effect give @s minecraft:levitation 1 0 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "white_dye",
+          "itemName": "棉花糖",
+          "durationTicks": 80,
+          "amplifier": 0
+        }
+      ],
       "sources": [
-        "data/magics/function/effection/14_gravity_control/magic14b.mcfunction",
-        "data/magics/function/effection/16_fly/magic16a_toggle.mcfunction",
-        "data/magics/function/effection/16_fly/magic16b_cast_at.mcfunction",
+        "data/food/function/give/blue/give_marshmallow.mcfunction",
+        "data/magic/function/effection/5/c/in_domain/detect.mcfunction",
         "data/props_anan/function/effection/judge_anan/target/th_main.mcfunction",
         "data/props_anan/function/effection/stun_gun/stun_paralyze.mcfunction"
       ]
     },
     {
       "id": "minecraft:mining_fatigue",
-      "name": "mining fatigue",
+      "name": "挖掘疲劳",
       "commandApplications": [
         {
           "target": "@s",
@@ -1428,19 +1576,67 @@
         },
         {
           "target": "@s",
+          "durationSeconds": 30,
+          "amplifier": 3,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+          "rawCommand": "effect give @s mining_fatigue 30 3"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 3,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+          "rawCommand": "effect give @s mining_fatigue 4 3"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 3,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+          "rawCommand": "effect give @s mining_fatigue 4 3"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 8,
+          "amplifier": 5,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+          "rawCommand": "effect give @s mining_fatigue 8 5"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 10,
+          "amplifier": 7,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
+          "rawCommand": "effect give @s mining_fatigue 10 7"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 9,
+          "amplifier": 2,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+          "rawCommand": "effect give @s mining_fatigue 9 2"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 4,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
+          "rawCommand": "effect give @s mining_fatigue 5 4"
+        },
+        {
+          "target": "@s",
           "durationSeconds": 200,
           "amplifier": 0,
           "hideParticles": true,
           "source": "data/props_anan/function/effection/stun_gun/stun_weather.mcfunction",
           "rawCommand": "execute if score #global weather.storm_timer_temp matches 0 as @a[tag=weather.drenched,tag=!weather.cursed] if predicate props_anan:random_20 run effect give @s minecraft:mining_fatigue 200 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 8,
-          "amplifier": 4,
-          "hideParticles": true,
-          "source": "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction",
-          "rawCommand": "execute positioned ~ ~ ~ as @a[tag=temp_freeze_target] at @s run effect give @s mining_fatigue 8 4 true"
         },
         {
           "target": "@s",
@@ -1515,7 +1711,14 @@
           "rawCommand": "effect give @s[scores={dead=0,TalentSort=3}] mining_fatigue infinite 4 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "nether_brick",
+          "itemName": "狱皮阿胶",
+          "durationTicks": 600,
+          "amplifier": 2
+        }
+      ],
       "sources": [
         "data/damage/function/damages/bleed_damage/bleed_mild.mcfunction",
         "data/damage/function/damages/bleed_damage/bleed_moderate.mcfunction",
@@ -1532,9 +1735,16 @@
         "data/damage/function/regens/debuffs/regen_mild.mcfunction",
         "data/damage/function/regens/debuffs/regen_moderate.mcfunction",
         "data/damage/function/regens/debuffs/regen_severe.mcfunction",
+        "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
+        "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
         "data/props_anan/function/effection/stun_gun/stun_weather.mcfunction",
-        "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo_timeout.mcfunction",
+        "data/props_myc/function/give/1th/gold/strider_jiao.mcfunction",
         "data/props_rain/function/effection/parry/parry_bonus.mcfunction",
         "data/props_songbing/function/effection/highlight/painter_skill/purple_shoot.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
@@ -1595,6 +1805,30 @@
           "hideParticles": true,
           "source": "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction",
           "rawCommand": "effect give @s nausea 23 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 9,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_mild.mcfunction",
+          "rawCommand": "effect give @s nausea 9 255 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 17,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+          "rawCommand": "effect give @s nausea 17 255 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 38,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+          "rawCommand": "effect give @s nausea 38 255 true"
         },
         {
           "target": "@s",
@@ -1659,6 +1893,30 @@
           "hideParticles": true,
           "source": "data/damage/function/damages/shock_damage/shock_severe.mcfunction",
           "rawCommand": "effect give @s nausea 38 255 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/3/a/magic_a_main.mcfunction",
+          "rawCommand": "effect give @s minecraft:nausea 4 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/3/b/magic_b_chantover.mcfunction",
+          "rawCommand": "effect give @s minecraft:nausea 4 0 true"
+        },
+        {
+          "target": "@a[scores={ready=1,dead=0},distance=0..10]",
+          "durationSeconds": 2,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/8/c/magic_c_main.mcfunction",
+          "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=0..10] nausea 2 0 true"
         },
         {
           "target": "@s",
@@ -1757,7 +2015,20 @@
           "rawCommand": "effect give @s nausea 10 3 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "turtle_scute",
+          "itemName": "苔藓",
+          "durationTicks": 190,
+          "amplifier": 5
+        },
+        {
+          "itemId": "nether_wart__medicine_wart",
+          "itemName": "伸腿瞪眼丸",
+          "durationTicks": 120,
+          "amplifier": 99
+        }
+      ],
       "sources": [
         "data/damage/function/damages/bleed_damage/bleed_mild.mcfunction",
         "data/damage/function/damages/bleed_damage/bleed_moderate.mcfunction",
@@ -1765,6 +2036,9 @@
         "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
         "data/damage/function/damages/blunt_damage/blunt_moderate.mcfunction",
         "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_mild.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
         "data/damage/function/damages/drown_damage/drown_severe.mcfunction",
         "data/damage/function/damages/explode_damage/explode_mild.mcfunction",
         "data/damage/function/damages/explode_damage/explode_moderate.mcfunction",
@@ -1773,9 +2047,14 @@
         "data/damage/function/damages/shock_damage/shock_mild.mcfunction",
         "data/damage/function/damages/shock_damage/shock_moderate.mcfunction",
         "data/damage/function/damages/shock_damage/shock_severe.mcfunction",
+        "data/food/function/give/white/give_lichen.mcfunction",
+        "data/magic/function/effection/3/a/magic_a_main.mcfunction",
+        "data/magic/function/effection/3/b/magic_b_chantover.mcfunction",
+        "data/magic/function/effection/8/c/magic_c_main.mcfunction",
         "data/props_anan/function/effection/stun_gun/stun_weather.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo_timeout.mcfunction",
         "data/props_myc/function/effection/common/syringe_shrink/shrink_timeout.mcfunction",
+        "data/props_myc/function/give/common/blue/medicine_wart.mcfunction",
         "data/props_skadi/function/effection/common/painkiller/painkiller_addiction_tick.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
@@ -1787,31 +2066,15 @@
     },
     {
       "id": "minecraft:night_vision",
-      "name": "night vision",
+      "name": "夜视",
       "commandApplications": [
         {
           "target": "@s",
-          "durationSeconds": "infinite",
+          "durationSeconds": 5,
           "amplifier": 0,
           "hideParticles": true,
-          "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-          "rawCommand": "execute if score @s vampire_rank matches 1 run effect give @s minecraft:night_vision infinite 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": "infinite",
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/4_cat/magic4a.mcfunction",
-          "rawCommand": "effect give @s night_vision infinite 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 20,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/6_listen/magic6a.mcfunction",
-          "rawCommand": "effect give @s minecraft:night_vision 20 0 true"
+          "source": "data/magic/function/effection/14/c/magic_c_main.mcfunction",
+          "rawCommand": "effect give @s night_vision 5 0 true"
         },
         {
           "target": "@s",
@@ -1845,9 +2108,7 @@
         }
       ],
       "sources": [
-        "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-        "data/magics/function/effection/4_cat/magic4a.mcfunction",
-        "data/magics/function/effection/6_listen/magic6a.mcfunction",
+        "data/magic/function/effection/14/c/magic_c_main.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo.mcfunction",
         "data/props_myc/function/give/common/blue/adrenaline.mcfunction",
         "data/props_myc/function/give/common/purple/adrenaline_pro.mcfunction",
@@ -1858,6 +2119,14 @@
       "id": "minecraft:poison",
       "name": "中毒",
       "commandApplications": [
+        {
+          "target": "@s",
+          "durationSeconds": 12,
+          "amplifier": 1,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion2.mcfunction",
+          "rawCommand": "effect give @s minecraft:poison 12 1 true"
+        },
         {
           "target": "@s",
           "durationSeconds": 180,
@@ -1875,9 +2144,18 @@
           "rawCommand": "effect give @s poison 2 0 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "iron_nugget",
+          "itemName": "实验型\"头眩康\"速释片",
+          "durationTicks": 10,
+          "amplifier": 99
+        }
+      ],
       "sources": [
+        "data/props/function/effection/common/potion/potion2.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo_timeout.mcfunction",
+        "data/props_myc/function/give/common/green/apap.mcfunction",
         "data/talent/function/effection/5_ability_gourmet/bad_poison.mcfunction"
       ]
     },
@@ -1887,11 +2165,35 @@
       "commandApplications": [
         {
           "target": "@s",
-          "durationSeconds": 3,
+          "durationSeconds": 4,
           "amplifier": 2,
           "hideParticles": null,
-          "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-          "rawCommand": "effect give @s minecraft:regeneration 3 2"
+          "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+          "rawCommand": "effect give @s regeneration 4 2"
+        },
+        {
+          "target": "@a[scores={ready=1,dead=0},distance=0..4]",
+          "durationSeconds": 1,
+          "amplifier": 2,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/9/b/magic_circle_pulse.mcfunction",
+          "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=0..4] regeneration 1 2 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 1,
+          "amplifier": 2,
+          "hideParticles": true,
+          "source": "data/props/function/asks/common/medicine/burn_ointment_ask.mcfunction",
+          "rawCommand": "execute if score @s burn_damage matches 1.. run effect give @s minecraft:regeneration 1 2 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion1.mcfunction",
+          "rawCommand": "effect give @s minecraft:regeneration 3 0 true"
         },
         {
           "target": "@s[tag=vampire]",
@@ -1916,6 +2218,14 @@
           "hideParticles": true,
           "source": "data/props_myc/function/effection/common/syringe_majo/syringe_majo_timeout.mcfunction",
           "rawCommand": "effect give @s[scores={role=4}] regeneration infinite 1 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 2,
+          "amplifier": 2,
+          "hideParticles": false,
+          "source": "data/props_skadi/function/effection/common/rapier/rapier_lunge_hit.mcfunction",
+          "rawCommand": "effect give @s regeneration 2 2 false"
         },
         {
           "target": "@s",
@@ -1956,13 +2266,27 @@
           "hideParticles": true,
           "source": "data/talent/function/effection/7_ability_vacumm/cooldown.mcfunction",
           "rawCommand": "execute if score @s consume_MP matches 500.. run effect give @s minecraft:regeneration 30 0 true"
+        },
+        {
+          "target": "@a[scores={ready=1,dead=0}]",
+          "durationSeconds": 1,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/tasks/function/frist_day_task/frist_task_finish.mcfunction",
+          "rawCommand": "effect give @a[scores={ready=1,dead=0}] regeneration 1 255 true"
         }
       ],
       "itemApplications": [
         {
+          "itemId": "nether_wart__give_brittlegill",
+          "itemName": "红菇",
+          "durationTicks": 20,
+          "amplifier": 0
+        },
+        {
           "itemId": "medical_kit",
           "itemName": "医疗包",
-          "durationTicks": 8,
+          "durationTicks": 12,
           "amplifier": 5
         },
         {
@@ -1988,27 +2312,41 @@
           "itemName": "绷带",
           "durationTicks": 10,
           "amplifier": 0
+        },
+        {
+          "itemId": "nether_brick",
+          "itemName": "狱皮阿胶",
+          "durationTicks": 300,
+          "amplifier": 0
         }
       ],
       "sources": [
+        "data/food/function/give/blue/give_brittlegill.mcfunction",
+        "data/food/function/give/gold/give_pie.mcfunction",
         "data/general_props/function/give/green/green7.mcfunction",
-        "data/magics/function/effection/17_vampire/magic17a.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+        "data/magic/function/effection/9/b/magic_circle_pulse.mcfunction",
+        "data/props/function/asks/common/medicine/burn_ointment_ask.mcfunction",
+        "data/props/function/effection/common/potion/potion1.mcfunction",
         "data/props_mtiao/function/effection/vampire/vampire_tick.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo_timeout.mcfunction",
+        "data/props_myc/function/give/1th/gold/strider_jiao.mcfunction",
         "data/props_myc/function/give/common/blue/syringe_lkn.mcfunction",
         "data/props_myc/function/give/common/blue/syringe_lkq.mcfunction",
         "data/props_myc/function/give/common/gold/syringe_lkq.mcfunction",
         "data/props_myc/function/give/common/purple/syringe_lkn.mcfunction",
         "data/props_myc/function/give/common/purple/syringe_lkq.mcfunction",
+        "data/props_skadi/function/effection/common/rapier/rapier_lunge_hit.mcfunction",
         "data/props_songbing/function/give/common/white/ring.mcfunction",
-        "data/props_tiroaw/function/give/common/blue/medical_kit.mcfunction",
         "data/props_tiroaw/function/give/common/green/bandage.mcfunction",
+        "data/props_tiroaw/function/give/common/purple/medical_kit.mcfunction",
         "data/props_tiroaw/recipe/medical_kit.json",
         "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_mixed.mcfunction",
-        "data/talent/function/effection/7_ability_vacumm/cooldown.mcfunction"
+        "data/talent/function/effection/7_ability_vacumm/cooldown.mcfunction",
+        "data/tasks/function/frist_day_task/frist_task_finish.mcfunction"
       ]
     },
     {
@@ -2017,27 +2355,75 @@
       "commandApplications": [
         {
           "target": "@s",
-          "durationSeconds": 5,
-          "amplifier": 4,
-          "hideParticles": false,
-          "source": "data/magics/function/dead_test/dead_effection/undead.mcfunction",
-          "rawCommand": "execute as @a[tag=undead] run effect give @s resistance 5 4 false"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 30,
-          "amplifier": 100,
+          "durationSeconds": 2,
+          "amplifier": 3,
           "hideParticles": true,
-          "source": "data/magics/function/effection/4_cat/magic4b.mcfunction",
-          "rawCommand": "effect give @s resistance 30 100 true"
+          "source": "data/magic/function/effection/10000/a/magic_a_main.mcfunction",
+          "rawCommand": "effect give @s resistance 2 3 true"
         },
         {
           "target": "@s",
-          "durationSeconds": 10,
+          "durationSeconds": 3,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+          "rawCommand": "effect give @s resistance 3 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 1,
           "amplifier": 0,
           "hideParticles": true,
-          "source": "data/props_mtiao/function/effection/beauty/master.mcfunction",
-          "rawCommand": "effect give @s resistance 10 0 true"
+          "source": "data/magic/function/effection/3/a/magic_a_main.mcfunction",
+          "rawCommand": "effect give @s resistance 1 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 1,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/3/b/magic_b_main.mcfunction",
+          "rawCommand": "effect give @s resistance 1 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": "infinite",
+          "amplifier": 1,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/5/c/in_domain/detect.mcfunction",
+          "rawCommand": "execute if entity @s[scores={MagicSort=5}] run return run effect give @s resistance infinite 1 true"
+        },
+        {
+          "target": "@a[scores={ready=1,dead=0,MagicSort=8}]",
+          "durationSeconds": 1,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/8/b/nightmare_entity_tick.mcfunction",
+          "rawCommand": "effect give @a[scores={ready=1,dead=0,MagicSort=8}] resistance 1 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 4,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/8/c/wreckage_shadow_stun.mcfunction",
+          "rawCommand": "effect give @s resistance 3 4 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion1.mcfunction",
+          "rawCommand": "effect give @s minecraft:resistance 5 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 2,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/scroll/game_player_check.mcfunction",
+          "rawCommand": "effect give @s minecraft:resistance 2 0 true"
         },
         {
           "target": "@a[tag=vampire]",
@@ -2081,19 +2467,19 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 1,
+          "durationSeconds": 2,
           "amplifier": 4,
           "hideParticles": false,
           "source": "data/props_skadi/function/effection/common/rapier/rapier_used.mcfunction",
-          "rawCommand": "execute unless score @s rapierBackStepTimer matches 1.. run effect give @s resistance 1 4 false"
+          "rawCommand": "execute unless score @s rapierBackStepTimer matches 1.. run effect give @s resistance 2 4 false"
         },
         {
           "target": "@s",
-          "durationSeconds": "infinite",
+          "durationSeconds": 1,
           "amplifier": 4,
           "hideParticles": true,
           "source": "data/props_skadi/function/effection/unique/incorporeity/incorporeity_tick.mcfunction",
-          "rawCommand": "effect give @s resistance infinite 4 true"
+          "rawCommand": "effect give @s resistance 1 4 true"
         },
         {
           "target": "@a[distance=..3]",
@@ -2170,10 +2556,10 @@
       ],
       "itemApplications": [
         {
-          "itemId": "tourniquet",
-          "itemName": "加压止血带",
+          "itemId": "nether_wart__medicine_wart",
+          "itemName": "伸腿瞪眼丸",
           "durationTicks": 600,
-          "amplifier": 1
+          "amplifier": 0
         },
         {
           "itemId": "syringe_blue__adrenaline_pro",
@@ -2192,15 +2578,29 @@
           "itemName": "肾上腺素注射剂",
           "durationTicks": 200,
           "amplifier": 0
+        },
+        {
+          "itemId": "resin_clump",
+          "itemName": "嘎吱团",
+          "durationTicks": 60,
+          "amplifier": 255
         }
       ],
       "sources": [
-        "data/magics/function/dead_test/dead_effection/undead.mcfunction",
-        "data/magics/function/effection/4_cat/magic4b.mcfunction",
-        "data/props_mtiao/function/effection/beauty/master.mcfunction",
+        "data/magic/function/effection/10000/a/magic_a_main.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+        "data/magic/function/effection/3/a/magic_a_main.mcfunction",
+        "data/magic/function/effection/3/b/magic_b_main.mcfunction",
+        "data/magic/function/effection/5/c/in_domain/detect.mcfunction",
+        "data/magic/function/effection/8/b/nightmare_entity_tick.mcfunction",
+        "data/magic/function/effection/8/c/wreckage_shadow_stun.mcfunction",
+        "data/props/function/effection/common/potion/potion1.mcfunction",
+        "data/props/function/effection/common/scroll/game_player_check.mcfunction",
         "data/props_mtiao/function/effection/vampire/vampire_tick.mcfunction",
         "data/props_mtiao/function/give/unique/lyza/check.mcfunction",
+        "data/props_myc/function/give/1th/gold/gazhi.mcfunction",
         "data/props_myc/function/give/common/blue/adrenaline.mcfunction",
+        "data/props_myc/function/give/common/blue/medicine_wart.mcfunction",
         "data/props_myc/function/give/common/gold/syringe_jjh.mcfunction",
         "data/props_myc/function/give/common/purple/adrenaline_pro.mcfunction",
         "data/props_rain/function/effection/parry/parry.mcfunction",
@@ -2211,8 +2611,6 @@
         "data/props_songbing/function/effection/highlight/painter_skill/blue.mcfunction",
         "data/props_tiroaw/function/effection/general_effection/fire_effect.mcfunction",
         "data/props_tiroaw/function/effection/prison_warden/player_modify.mcfunction",
-        "data/props_tiroaw/function/give/common/purple/tourniquet.mcfunction",
-        "data/props_tiroaw/recipe/tourniquet.json",
         "data/talent/function/effection/14_ability_sturdy/check.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_buff.mcfunction",
         "data/talent/function/effection/20_ability_chorus/ally_chaos.mcfunction",
@@ -2225,14 +2623,6 @@
       "id": "minecraft:saturation",
       "name": "饱和",
       "commandApplications": [
-        {
-          "target": "@s",
-          "durationSeconds": 3,
-          "amplifier": 5,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-          "rawCommand": "effect give @s minecraft:saturation 3 5 true"
-        },
         {
           "target": "@s",
           "durationSeconds": 1,
@@ -2266,9 +2656,16 @@
           "rawCommand": "execute if score @s consume_MP matches 500.. run effect give @s minecraft:saturation 5 1 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "cake",
+          "itemName": "蛋糕",
+          "durationTicks": 3600,
+          "amplifier": 0
+        }
+      ],
       "sources": [
-        "data/magics/function/effection/17_vampire/magic17a.mcfunction",
+        "data/food/function/give/red/give_cake.mcfunction",
         "data/talent/function/effection/18_ability_speed/check.mcfunction",
         "data/talent/function/effection/7_ability_vacumm/cooldown.mcfunction"
       ]
@@ -2279,19 +2676,27 @@
       "commandApplications": [
         {
           "target": "@s",
-          "durationSeconds": 2,
-          "amplifier": 1,
-          "hideParticles": null,
-          "source": "data/magics/function/effection/16_fly/magic16a_toggle.mcfunction",
-          "rawCommand": "execute if score @s fly_state matches 2 run effect give @s minecraft:slow_falling 2 1"
+          "durationSeconds": 1,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/10000/b/flash_main.mcfunction",
+          "rawCommand": "effect give @s slow_falling 1 255 true"
         },
         {
           "target": "@s",
-          "durationSeconds": 4,
-          "amplifier": 1,
-          "hideParticles": null,
-          "source": "data/magics/function/effection/20_ghost/magic20a_toggle.mcfunction",
-          "rawCommand": "execute if score @s ghost_state matches 2 run effect give @s minecraft:slow_falling 4 1"
+          "durationSeconds": 1,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/10001/b/flash_main.mcfunction",
+          "rawCommand": "effect give @s slow_falling 1 255 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/13/c/magic_c_main.mcfunction",
+          "rawCommand": "effect give @s slow_falling 3 255 true"
         },
         {
           "target": "@s",
@@ -2312,8 +2717,9 @@
       ],
       "itemApplications": [],
       "sources": [
-        "data/magics/function/effection/16_fly/magic16a_toggle.mcfunction",
-        "data/magics/function/effection/20_ghost/magic20a_toggle.mcfunction",
+        "data/magic/function/effection/10000/b/flash_main.mcfunction",
+        "data/magic/function/effection/10001/b/flash_main.mcfunction",
+        "data/magic/function/effection/13/c/magic_c_main.mcfunction",
         "data/props/function/asks/common/sparklingwater.mcfunction",
         "data/props_tiroaw/function/effection/umbrella/normal_umbrella.mcfunction"
       ]
@@ -2348,14 +2754,6 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 6,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
-          "rawCommand": "effect give @s slowness 6 0 true"
-        },
-        {
-          "target": "@s",
           "durationSeconds": 10,
           "amplifier": 1,
           "hideParticles": true,
@@ -2369,6 +2767,30 @@
           "hideParticles": true,
           "source": "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction",
           "rawCommand": "effect give @s slowness 15 2 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 1,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_mild.mcfunction",
+          "rawCommand": "effect give @s slowness 5 1 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 6,
+          "amplifier": 3,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+          "rawCommand": "effect give @s slowness 6 3 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 15,
+          "amplifier": 9,
+          "hideParticles": true,
+          "source": "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
+          "rawCommand": "effect give @s slowness 15 9 true"
         },
         {
           "target": "@s",
@@ -2476,19 +2898,19 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 5,
+          "durationSeconds": 4,
           "amplifier": 255,
           "hideParticles": true,
           "source": "data/damage/function/damages/shock_damage/shock_moderate.mcfunction",
-          "rawCommand": "effect give @s slowness 5 255 true"
+          "rawCommand": "effect give @s slowness 4 255 true"
         },
         {
           "target": "@s",
-          "durationSeconds": 15,
+          "durationSeconds": 12,
           "amplifier": 9,
           "hideParticles": true,
           "source": "data/damage/function/damages/shock_damage/shock_severe.mcfunction",
-          "rawCommand": "effect give @s slowness 15 9 true"
+          "rawCommand": "effect give @s slowness 12 9 true"
         },
         {
           "target": "@s",
@@ -2515,68 +2937,188 @@
           "rawCommand": "effect give @s slowness 10 4 true"
         },
         {
-          "target": "@a[distance=..3,gamemode=adventure]",
-          "durationSeconds": 2,
-          "amplifier": 0,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-          "rawCommand": "effect give @a[distance=..3,gamemode=adventure] minecraft:slowness 2 0 false"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 10,
-          "amplifier": 0,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/12_charge/magic12a_back_at.mcfunction",
-          "rawCommand": "effect give @s minecraft:slowness 10 0 false"
-        },
-        {
-          "target": "@p[distance=0.01..4]",
-          "durationSeconds": 3,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-          "rawCommand": "effect give @p[distance=0.01..4] slowness 3 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 10,
-          "amplifier": 1,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
-          "rawCommand": "effect give @s slowness 10 1 true"
-        },
-        {
           "target": "@s",
           "durationSeconds": 3,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/22_red/magic22a_update.mcfunction",
-          "rawCommand": "execute as @a[distance=..5] run effect give @s slowness 3 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 3,
-          "amplifier": 2,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/4_cat/magic4a_damge_1.mcfunction",
-          "rawCommand": "effect give @s slowness 3 2 false"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 3,
-          "amplifier": 2,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/4_cat/magic4a_damge_2.mcfunction",
-          "rawCommand": "effect give @s slowness 3 2 false"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 2,
           "amplifier": 0,
           "hideParticles": null,
-          "source": "data/magics/function/effection/9_turn/magic9a_cast_at.mcfunction",
-          "rawCommand": "effect give @s minecraft:slowness 2 0"
+          "source": "data/magic/function/effection/1/a/flower_summon.mcfunction",
+          "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..5] unless score @s MagicSort matches 1 run effect give @s slowness 3 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/1/b/magic_b_dmg.mcfunction",
+          "rawCommand": "effect give @s slowness 3 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 3,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/1/b/magic_b_spawn.mcfunction",
+          "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..9] unless score @s MagicSort matches 1 run effect give @s slowness 3 3"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 30,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+          "rawCommand": "effect give @s slowness 30 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 1,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/1/passive/freeze_off.mcfunction",
+          "rawCommand": "effect give @s slowness 3 1 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 10,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/10/c/bullet/effect/type/2/apply.mcfunction",
+          "rawCommand": "effect give @s slowness 5 10 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 100,
+          "amplifier": 100,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/12/c/magic_c_main.mcfunction",
+          "rawCommand": "effect give @s slowness 100 100 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 1,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/13/b/eff/1/enhanced_eff.mcfunction",
+          "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..5] unless score @s MagicSort matches 13 run effect give @s slowness 5 1 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/1/loop_eff.mcfunction",
+          "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..3] unless score @s MagicSort matches 13 run effect give @s slowness 3 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+          "rawCommand": "effect give @s slowness 5 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/a/explode_dmg.mcfunction",
+          "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..4.5] unless score @s MagicSort matches 14 run effect give @s slowness 3 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+          "rawCommand": "effect give @s slowness 4 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+          "rawCommand": "effect give @s slowness 4 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 8,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+          "rawCommand": "effect give @s slowness 8 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 10,
+          "amplifier": 2,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
+          "rawCommand": "effect give @s slowness 10 2"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 1,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/passive/other_eff.mcfunction",
+          "rawCommand": "effect give @s slowness 1 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 9,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+          "rawCommand": "effect give @s slowness 9 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
+          "rawCommand": "effect give @s slowness 5 0"
+        },
+        {
+          "target": "@a[tag=m2_back]",
+          "durationSeconds": 3,
+          "amplifier": 3,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+          "rawCommand": "effect give @a[tag=m2_back] slowness 3 3"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 4,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/7/c/player_eff_delay1.mcfunction",
+          "rawCommand": "effect give @s slowness 3 4 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 4,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/7/c/player_eff_delay2.mcfunction",
+          "rawCommand": "effect give @s slowness 3 4 true"
+        },
+        {
+          "target": "@a[tag=bleed_chosen]",
+          "durationSeconds": 4,
+          "amplifier": 5,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/bleed_katana/bleed_katana_modifier.mcfunction",
+          "rawCommand": "effect give @a[tag=bleed_chosen] slowness 4 5 true"
+        },
+        {
+          "target": "@a[tag=bleed_chosen]",
+          "durationSeconds": 4,
+          "amplifier": 5,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/bleed_katana/bleed_katana_modifier_off.mcfunction",
+          "rawCommand": "effect give @a[tag=bleed_chosen] slowness 4 5 true"
         },
         {
           "target": "@a[scores={ready=1,dead=0},distance=..1.5]",
@@ -2585,6 +3127,14 @@
           "hideParticles": true,
           "source": "data/props/function/effection/common/landmine/landmine_boom.mcfunction",
           "rawCommand": "effect give @a[scores={ready=1,dead=0},distance=..1.5] minecraft:slowness 15 4 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 15,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion6.mcfunction",
+          "rawCommand": "effect give @s minecraft:slowness 15 0 true"
         },
         {
           "target": "@s",
@@ -2628,11 +3178,19 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 3,
+          "durationSeconds": 1,
           "amplifier": 4,
           "hideParticles": true,
           "source": "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction",
-          "rawCommand": "execute positioned ~ ~ ~ as @a[tag=temp_freeze_target] at @s run effect give @s slowness 3 4 true"
+          "rawCommand": "execute positioned ~ ~ ~ as @a[tag=temp_freeze_target] at @s run effect give @s slowness 1 4 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 10,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props_myc/function/effection/common/machine_splint/splint_main.mcfunction",
+          "rawCommand": "effect give @s slowness 10 0 true"
         },
         {
           "target": "@s",
@@ -2700,11 +3258,11 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 5,
+          "durationSeconds": 2,
           "amplifier": 3,
           "hideParticles": true,
           "source": "data/props_skadi/function/effection/unique/nnk_rifle/nnk_rifle_headshot.mcfunction",
-          "rawCommand": "effect give @s slowness 5 3 true"
+          "rawCommand": "effect give @s slowness 2 3 true"
         },
         {
           "target": "@s",
@@ -2750,25 +3308,25 @@
           "target": "@s",
           "durationSeconds": 5,
           "amplifier": 0,
-          "hideParticles": null,
+          "hideParticles": false,
           "source": "data/talent/function/effection/20_ability_chorus/chorus_consume.mcfunction",
-          "rawCommand": "execute if score #burden tmp matches 0..2 run effect give @s minecraft:slowness 5 0"
+          "rawCommand": "execute if score #burden tmp matches 1..2 run effect give @s minecraft:slowness 5 0 false"
         },
         {
           "target": "@s",
           "durationSeconds": 5,
           "amplifier": 1,
-          "hideParticles": null,
+          "hideParticles": false,
           "source": "data/talent/function/effection/20_ability_chorus/chorus_consume.mcfunction",
-          "rawCommand": "execute if score #burden tmp matches 3..5 run effect give @s minecraft:slowness 5 1"
+          "rawCommand": "execute if score #burden tmp matches 3..5 run effect give @s minecraft:slowness 5 1 false"
         },
         {
           "target": "@s",
           "durationSeconds": 10,
           "amplifier": 2,
-          "hideParticles": null,
+          "hideParticles": false,
           "source": "data/talent/function/effection/20_ability_chorus/chorus_consume.mcfunction",
-          "rawCommand": "execute if score #burden tmp matches 6.. run effect give @s minecraft:slowness 10 2"
+          "rawCommand": "execute if score #burden tmp matches 6.. run effect give @s minecraft:slowness 10 2 false"
         },
         {
           "target": "@s",
@@ -2827,14 +3385,35 @@
           "rawCommand": "execute if score @s general_random matches 91..100 run return run effect give @s slowness 180 1 true"
         }
       ],
-      "itemApplications": [],
+      "itemApplications": [
+        {
+          "itemId": "iron_nugget",
+          "itemName": "实验型\"头眩康\"速释片",
+          "durationTicks": 10,
+          "amplifier": 99
+        },
+        {
+          "itemId": "resin_clump",
+          "itemName": "嘎吱团",
+          "durationTicks": 60,
+          "amplifier": 255
+        },
+        {
+          "itemId": "nether_brick",
+          "itemName": "狱皮阿胶",
+          "durationTicks": 600,
+          "amplifier": 0
+        }
+      ],
       "sources": [
         "data/damage/function/damages/bleed_damage/bleed_mild.mcfunction",
         "data/damage/function/damages/bleed_damage/bleed_moderate.mcfunction",
         "data/damage/function/damages/bleed_damage/bleed_severe.mcfunction",
-        "data/damage/function/damages/blunt_damage/blunt_mild.mcfunction",
         "data/damage/function/damages/blunt_damage/blunt_moderate.mcfunction",
         "data/damage/function/damages/blunt_damage/blunt_severe.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_mild.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_moderate.mcfunction",
+        "data/damage/function/damages/crush_damage/crush_severe.mcfunction",
         "data/damage/function/damages/drown_damage/drown_mild.mcfunction",
         "data/damage/function/damages/drown_damage/drown_moderate.mcfunction",
         "data/damage/function/damages/drown_damage/drown_severe.mcfunction",
@@ -2853,26 +3432,46 @@
         "data/damage/function/regens/debuffs/regen_mild.mcfunction",
         "data/damage/function/regens/debuffs/regen_moderate.mcfunction",
         "data/damage/function/regens/debuffs/regen_severe.mcfunction",
-        "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-        "data/magics/function/effection/12_charge/magic12a_back_at.mcfunction",
-        "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-        "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
-        "data/magics/function/effection/22_red/magic22a_update.mcfunction",
-        "data/magics/function/effection/4_cat/magic4a_damge_1.mcfunction",
-        "data/magics/function/effection/4_cat/magic4a_damge_2.mcfunction",
-        "data/magics/function/effection/9_turn/magic9a_cast_at.mcfunction",
+        "data/magic/function/effection/1/a/flower_summon.mcfunction",
+        "data/magic/function/effection/1/b/magic_b_dmg.mcfunction",
+        "data/magic/function/effection/1/b/magic_b_spawn.mcfunction",
+        "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+        "data/magic/function/effection/1/passive/freeze_off.mcfunction",
+        "data/magic/function/effection/10/c/bullet/effect/type/2/apply.mcfunction",
+        "data/magic/function/effection/12/c/magic_c_main.mcfunction",
+        "data/magic/function/effection/13/b/eff/1/enhanced_eff.mcfunction",
+        "data/magic/function/effection/13/b/eff/1/loop_eff.mcfunction",
+        "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+        "data/magic/function/effection/14/a/explode_dmg.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
+        "data/magic/function/effection/14/passive/other_eff.mcfunction",
+        "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
+        "data/magic/function/effection/2/c/magic_c_lookback.mcfunction",
+        "data/magic/function/effection/7/c/player_eff_delay1.mcfunction",
+        "data/magic/function/effection/7/c/player_eff_delay2.mcfunction",
+        "data/props/function/effection/common/bleed_katana/bleed_katana_modifier.mcfunction",
+        "data/props/function/effection/common/bleed_katana/bleed_katana_modifier_off.mcfunction",
         "data/props/function/effection/common/landmine/landmine_boom.mcfunction",
+        "data/props/function/effection/common/potion/potion6.mcfunction",
         "data/props_anan/function/effection/judge_anan/target/jd_main.mcfunction",
         "data/props_anan/function/effection/stun_gun/stun_paralyze.mcfunction",
         "data/props_anan/function/effection/stun_gun/stun_weather.mcfunction",
         "data/props_mtiao/function/effection/eject_button/eject.mcfunction",
         "data/props_mtiao/function/effection/tablet/consume.mcfunction",
         "data/props_mtiao/function/effection/thrown_object/ice/on_landing_armor_stand.mcfunction",
+        "data/props_myc/function/effection/common/machine_splint/splint_main.mcfunction",
         "data/props_myc/function/effection/common/nightmare_pendant/morning_effect.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo.mcfunction",
         "data/props_myc/function/effection/common/syringe_majo/syringe_majo_timeout.mcfunction",
         "data/props_myc/function/effection/common/syringe_shrink/shrink_timeout.mcfunction",
         "data/props_myc/function/effection/common/ticl4/ticl4_pool_effect.mcfunction",
+        "data/props_myc/function/give/1th/gold/gazhi.mcfunction",
+        "data/props_myc/function/give/1th/gold/strider_jiao.mcfunction",
+        "data/props_myc/function/give/common/green/apap.mcfunction",
         "data/props_rain/function/effection/parry/parry_bonus.mcfunction",
         "data/props_rain/function/effection/parry/parry_fail.mcfunction",
         "data/props_skadi/function/effection/common/painkiller/painkiller_addiction_tick.mcfunction",
@@ -2896,36 +3495,92 @@
       "name": "速度",
       "commandApplications": [
         {
-          "target": "@s",
-          "durationSeconds": "infinite",
-          "amplifier": 2,
+          "target": "@p[scores={ready=1,dead=0,MagicSort=1}]",
+          "durationSeconds": 15,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+          "rawCommand": "effect give @p[scores={ready=1,dead=0,MagicSort=1}] speed 15 1"
+        },
+        {
+          "target": "@p[scores={ready=1,dead=0},tag=m10000_a_user]",
+          "durationSeconds": 3,
+          "amplifier": 1,
           "hideParticles": true,
-          "source": "data/magics/function/effection/17_vampire/magic17b.mcfunction",
-          "rawCommand": "effect give @s minecraft:speed infinite 2 true"
+          "source": "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+          "rawCommand": "effect give @p[scores={ready=1,dead=0},tag=m10000_a_user] speed 3 1 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 2,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction",
+          "rawCommand": "execute if entity @s[tag=m13_enhanced] as @a[scores={ready=1,dead=0},distance=..4] run effect give @s speed 3 2"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction",
+          "rawCommand": "execute unless entity @s[tag=m13_enhanced] as @a[scores={ready=1,dead=0},distance=..4] run effect give @s speed 3 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/b/self_eff.mcfunction",
+          "rawCommand": "effect give @s speed 3 1"
         },
         {
           "target": "@s",
           "durationSeconds": 3,
           "amplifier": 0,
           "hideParticles": true,
-          "source": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
-          "rawCommand": "execute at @s positioned ~22 ~26 ~10072 if block ~ ~ ~ air if entity @s[scores={magic2=1}] run effect give @s minecraft:speed 3 0 true"
+          "source": "data/magic/function/effection/14/passive/pool_effect.mcfunction",
+          "rawCommand": "execute positioned ~-4 ~-1 ~-4 as @a[tag=m14_pool_select,dx=8,dy=1.7,dz=8] if score @s MagicSort matches 14 run effect give @s speed 3 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 9,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+          "rawCommand": "effect give @s speed 9 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 3,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+          "rawCommand": "effect give @s speed 3 1"
         },
         {
           "target": "@s",
           "durationSeconds": 1,
-          "amplifier": 3,
+          "amplifier": 7,
           "hideParticles": true,
-          "source": "data/magics/function/effection/8_invisibility/magic8a.mcfunction",
-          "rawCommand": "execute if entity @s[predicate=!magics:8_invisibility/magic8a_uninv] run effect give @s speed 1 3 true"
+          "source": "data/magic/function/effection/3/a/magic_a_main.mcfunction",
+          "rawCommand": "effect give @s speed 1 7 true"
         },
         {
           "target": "@s",
-          "durationSeconds": "infinite",
-          "amplifier": 6,
+          "durationSeconds": 5,
+          "amplifier": 1,
           "hideParticles": true,
-          "source": "data/magics/function/effection/8_invisibility/magic8a_uninv.mcfunction",
-          "rawCommand": "effect give @s speed infinite 6 true"
+          "source": "data/magic/function/effection/3/passive/magic3_dodge.mcfunction",
+          "rawCommand": "effect give @s speed 5 1 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 30,
+          "amplifier": 1,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/8/c/magic_c_chantover.mcfunction",
+          "rawCommand": "effect give @s speed 30 1 true"
         },
         {
           "target": "@s",
@@ -2938,10 +3593,18 @@
         {
           "target": "@s",
           "durationSeconds": 10,
-          "amplifier": 1,
+          "amplifier": 0,
+          "hideParticles": true,
+          "source": "data/props/function/effection/common/potion/potion5.mcfunction",
+          "rawCommand": "effect give @s minecraft:speed 10 0 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 10,
+          "amplifier": 0,
           "hideParticles": true,
           "source": "data/props_mtiao/function/effection/beauty/master.mcfunction",
-          "rawCommand": "effect give @s speed 10 1 true"
+          "rawCommand": "effect give @s speed 10 0 true"
         },
         {
           "target": "@s",
@@ -3084,12 +3747,21 @@
       ],
       "sources": [
         "data/general_props/function/give/green/green2.mcfunction",
-        "data/magics/function/effection/17_vampire/magic17b.mcfunction",
-        "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
-        "data/magics/function/effection/8_invisibility/magic8a.mcfunction",
-        "data/magics/function/effection/8_invisibility/magic8a_uninv.mcfunction",
+        "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+        "data/magic/function/effection/10000/a/hit_eff.mcfunction",
+        "data/magic/function/effection/13/b/eff/3/arrow_eff.mcfunction",
+        "data/magic/function/effection/14/b/self_eff.mcfunction",
+        "data/magic/function/effection/14/passive/pool_effect.mcfunction",
+        "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+        "data/magic/function/effection/3/a/magic_a_main.mcfunction",
+        "data/magic/function/effection/3/passive/magic3_dodge.mcfunction",
+        "data/magic/function/effection/8/c/magic_c_chantover.mcfunction",
         "data/props/function/asks/common/scroll.mcfunction",
+        "data/props/function/effection/common/potion/potion5.mcfunction",
         "data/props/function/give/common/broom/broom.mcfunction",
+        "data/props/function/regive/common/broom/main_broom.mcfunction",
+        "data/props/function/regive/common/broom/off_broom.mcfunction",
         "data/props_mtiao/function/effection/beauty/master.mcfunction",
         "data/props_mtiao/function/effection/beauty/picasso.mcfunction",
         "data/props_mtiao/function/give/unique/lyza/check.mcfunction",
@@ -3114,19 +3786,19 @@
       "commandApplications": [
         {
           "target": "@s",
-          "durationSeconds": 30,
+          "durationSeconds": 9,
           "amplifier": 1,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/13_power/magic13b.mcfunction",
-          "rawCommand": "effect give @s strength 30 1 false"
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+          "rawCommand": "effect give @s strength 9 1"
         },
         {
           "target": "@s",
           "durationSeconds": 3,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
-          "rawCommand": "execute at @s positioned ~22 ~26 ~10072 if block ~ ~ ~ air if entity @s[scores={magic2=1}] run effect give @s minecraft:strength 3 0 true"
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
+          "rawCommand": "effect give @s strength 3 1"
         },
         {
           "target": "@s",
@@ -3210,8 +3882,8 @@
         }
       ],
       "sources": [
-        "data/magics/function/effection/13_power/magic13b.mcfunction",
-        "data/magics/function/effection/5_reflect/magic5a_teleport_back.mcfunction",
+        "data/magic/function/effection/15/b/active_effs/posi_act.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/nn_eff.mcfunction",
         "data/props_mtiao/function/effection/beauty/beethoven.mcfunction",
         "data/props_mtiao/function/effection/beauty/master.mcfunction",
         "data/props_mtiao/function/give/unique/lyza/check.mcfunction",
@@ -3249,52 +3921,92 @@
           "rawCommand": "effect give @s weakness 30 1 true"
         },
         {
-          "target": "@a[distance=..3,gamemode=adventure]",
-          "durationSeconds": 2,
-          "amplifier": 0,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-          "rawCommand": "effect give @a[distance=..3,gamemode=adventure] minecraft:weakness 2 0 false"
-        },
-        {
-          "target": "@p[distance=0.01..4]",
-          "durationSeconds": 3,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-          "rawCommand": "effect give @p[distance=0.01..4] weakness 3 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 10,
-          "amplifier": 1,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
-          "rawCommand": "effect give @s weakness 10 1 true"
-        },
-        {
           "target": "@s",
           "durationSeconds": 30,
-          "amplifier": 100,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/4_cat/magic4b.mcfunction",
-          "rawCommand": "effect give @s weakness 30 100 true"
-        },
-        {
-          "target": "@a[distance=0.01..8]",
-          "durationSeconds": 1,
-          "amplifier": 5,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/6_listen/magic6b.mcfunction",
-          "rawCommand": "effect give @a[distance=0.01..8] weakness 1 5 false"
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+          "rawCommand": "effect give @s weakness 30 1"
         },
         {
           "target": "@s",
           "durationSeconds": 5,
-          "amplifier": 5,
-          "hideParticles": false,
-          "source": "data/magics/function/effection/6_listen/magic6b_at.mcfunction",
-          "rawCommand": "effect give @s weakness 5 5 false"
+          "amplifier": 100,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/10/c/bullet/effect/type/2/apply.mcfunction",
+          "rawCommand": "effect give @s weakness 5 100 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 7,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+          "rawCommand": "effect give @s weakness 7 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/13/b/eff/4/main.mcfunction",
+          "rawCommand": "execute as @a[scores={ready=1,dead=0},distance=..4] unless score @s MagicSort matches 13 run effect give @s weakness 5 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 255,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/14/c/magic_c_main.mcfunction",
+          "rawCommand": "effect give @s weakness 5 255 true"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 0,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+          "rawCommand": "effect give @s weakness 4 0"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 4,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+          "rawCommand": "effect give @s weakness 4 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 8,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+          "rawCommand": "effect give @s weakness 8 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 10,
+          "amplifier": 2,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
+          "rawCommand": "effect give @s weakness 10 2"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 9,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+          "rawCommand": "effect give @s weakness 9 1"
+        },
+        {
+          "target": "@s",
+          "durationSeconds": 5,
+          "amplifier": 1,
+          "hideParticles": true,
+          "source": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
+          "rawCommand": "effect give @s weakness 5 1 true"
         },
         {
           "target": "@p[tag=rope,scores={ready=1,dead=0}]",
@@ -3378,11 +4090,11 @@
         },
         {
           "target": "@s",
-          "durationSeconds": 1,
+          "durationSeconds": 2,
           "amplifier": 127,
           "hideParticles": false,
           "source": "data/props_skadi/function/effection/common/rapier/rapier_used.mcfunction",
-          "rawCommand": "execute unless score @s rapierBackStepTimer matches 1.. run effect give @s weakness 1 127 false"
+          "rawCommand": "execute unless score @s rapierBackStepTimer matches 1.. run effect give @s weakness 2 127 false"
         },
         {
           "target": "@a",
@@ -3470,12 +4182,17 @@
         "data/damage/function/damages/shock_damage/shock_mild.mcfunction",
         "data/damage/function/damages/shock_damage/shock_moderate.mcfunction",
         "data/damage/function/damages/shock_damage/shock_severe.mcfunction",
-        "data/magics/function/effection/11_ash/magic11a_back.mcfunction",
-        "data/magics/function/effection/17_vampire/magic17a.mcfunction",
-        "data/magics/function/effection/21_eye/magic21b_curse.mcfunction",
-        "data/magics/function/effection/4_cat/magic4b.mcfunction",
-        "data/magics/function/effection/6_listen/magic6b.mcfunction",
-        "data/magics/function/effection/6_listen/magic6b_at.mcfunction",
+        "data/magic/function/effection/1/c/magic_c_eff.mcfunction",
+        "data/magic/function/effection/10/c/bullet/effect/type/2/apply.mcfunction",
+        "data/magic/function/effection/13/b/eff/2/blind_eff.mcfunction",
+        "data/magic/function/effection/13/b/eff/4/main.mcfunction",
+        "data/magic/function/effection/14/c/magic_c_main.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl1.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl2.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl3.mcfunction",
+        "data/magic/function/effection/14/c/result_eff/result_lvl4.mcfunction",
+        "data/magic/function/effection/15/b/active_effs/nega_act.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
         "data/props/function/asks/common/rope.mcfunction",
         "data/props/function/effection/common/landmine/landmine_boom.mcfunction",
         "data/props_anan/function/effection/stun_gun/stun_paralyze.mcfunction",
@@ -3500,7 +4217,7 @@
     },
     {
       "id": "minecraft:wither",
-      "name": "wither",
+      "name": "凋零",
       "commandApplications": [
         {
           "target": "@s",
@@ -3512,19 +4229,11 @@
         },
         {
           "target": "@s",
-          "durationSeconds": "infinite",
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/20_ghost/magic20b.mcfunction",
-          "rawCommand": "effect give @s wither infinite 0 true"
-        },
-        {
-          "target": "@s",
-          "durationSeconds": 10,
-          "amplifier": 0,
-          "hideParticles": true,
-          "source": "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction",
-          "rawCommand": "execute if score @s witchProg matches 50.. run effect give @s wither 10 0 true"
+          "durationSeconds": 3,
+          "amplifier": 1,
+          "hideParticles": null,
+          "source": "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
+          "rawCommand": "effect give @s wither 3 1"
         },
         {
           "target": "@s[scores={dead=0,TalentSort=3}]",
@@ -3538,8 +4247,7 @@
       "itemApplications": [],
       "sources": [
         "data/damage/function/regens/debuffs/regen_severe.mcfunction",
-        "data/magics/function/effection/20_ghost/magic20b.mcfunction",
-        "data/magics/function/effection/22_red/magic22b_cast_at.mcfunction",
+        "data/magic/function/effection/15/passive/reaction/pp_eff.mcfunction",
         "data/talent/function/effection/3_addition_chivalrous/arrow5.mcfunction"
       ]
     }

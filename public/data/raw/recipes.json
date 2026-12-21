@@ -296,7 +296,7 @@
               ],
               [
                 {
-                  "text": "60.0s",
+                  "text": "45.0s",
                   "bold": true,
                   "italic": false,
                   "color": "white"
@@ -324,7 +324,7 @@
                   "color": "dark_aqua"
                 },
                 {
-                  "text": "获得10秒力量I、速度I、伤害吸收III和抗性提升I",
+                  "text": "获得10秒力量I、速度I、伤害吸收I",
                   "italic": false,
                   "color": "blue"
                 }
@@ -371,7 +371,7 @@
               ]
             ],
             "use_cooldown": {
-              "seconds": 60
+              "seconds": 45
             },
             "consumable": {
               "has_consume_particles": false,
@@ -403,7 +403,7 @@
             "item_name": "weapon",
             "custom_name": {
               "text": "螺纹钢",
-              "color": "dark_purple",
+              "color": "gold",
               "bold": true,
               "italic": false
             },
@@ -417,7 +417,7 @@
               [
                 "",
                 {
-                  "text": "8.0",
+                  "text": "4.0",
                   "bold": true,
                   "italic": false,
                   "color": "white"
@@ -433,7 +433,7 @@
                   "color": "gray"
                 },
                 {
-                  "text": "0.9",
+                  "text": "1.2",
                   "bold": true,
                   "italic": false,
                   "color": "red"
@@ -449,10 +449,10 @@
                   "color": "gray"
                 },
                 {
-                  "text": "3.0",
+                  "text": "3.3",
                   "bold": true,
                   "italic": false,
-                  "color": "white"
+                  "color": "green"
                 },
                 {
                   "text": " 📏",
@@ -462,18 +462,15 @@
                 }
               ],
               [
-                "",
                 {
-                  "text": "-3% ",
-                  "bold": true,
-                  "italic": false,
-                  "color": "red"
+                  "text": "最大耐久：",
+                  "color": "aqua",
+                  "italic": false
                 },
                 {
-                  "atlas": "minecraft:gui",
-                  "sprite": "mob_effect/speed",
-                  "italic": false,
-                  "color": "white"
+                  "text": "12",
+                  "color": "blue",
+                  "italic": false
                 }
               ],
               "",
@@ -516,42 +513,270 @@
                 }
               ]
             ],
+            "enchantments": {
+              "enchantment_skadi:heavy": 10
+            },
+            "enchantment_glint_override": false,
             "tooltip_display": {
               "hidden_components": [
                 "attribute_modifiers"
               ]
             },
-            "max_damage": 6,
+            "max_damage": 12,
             "damage": 0,
             "weapon": {
               "item_damage_per_attack": 1
             },
             "attribute_modifiers": [
               {
-                "amount": 7,
+                "amount": 3,
                 "type": "minecraft:attack_damage",
                 "slot": "mainhand",
                 "operation": "add_value",
                 "id": "props:rebar_damage"
               },
               {
-                "amount": -3.1,
+                "amount": 0.3,
+                "type": "minecraft:entity_interaction_range",
+                "slot": "mainhand",
+                "operation": "add_value",
+                "id": "props:base_attack_range"
+              },
+              {
+                "amount": -2.8,
                 "type": "minecraft:attack_speed",
                 "slot": "mainhand",
                 "operation": "add_value",
                 "id": "props:rebar_speed"
-              },
-              {
-                "amount": -0.003,
-                "type": "minecraft:movement_speed",
-                "slot": "mainhand",
-                "operation": "add_value",
-                "id": "props:rebar_move"
               }
             ],
+            "max_stack_size": 1
+          }
+        }
+      },
+      "parseError": null
+    },
+    {
+      "id": "props_skadi:angle_grinder",
+      "source": "data/props_skadi/recipe/angle_grinder.json",
+      "document": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          "minecraft:purple_glazed_terracotta",
+          "minecraft:glowstone",
+          "minecraft:glowstone",
+          "minecraft:glowstone"
+        ],
+        "result": {
+          "id": "minecraft:gunpowder",
+          "count": 1,
+          "components": {
+            "item_model": "minecraft:player_head",
+            "custom_name": {
+              "text": "角磨机",
+              "color": "gold",
+              "bold": true,
+              "italic": false
+            },
+            "lore": [
+              [
+                {
+                  "text": "磨刀工具",
+                  "color": "#2e3847"
+                }
+              ],
+              [
+                {
+                  "text": "0.5s",
+                  "bold": true,
+                  "italic": false,
+                  "color": "white"
+                },
+                {
+                  "text": " ⌚",
+                  "italic": false,
+                  "bold": false,
+                  "color": "#ffd438"
+                },
+                {
+                  "text": " | ",
+                  "italic": false,
+                  "color": "gray"
+                },
+                {
+                  "text": "0.0",
+                  "bold": true,
+                  "italic": false,
+                  "color": "white"
+                },
+                {
+                  "text": " ⏳",
+                  "italic": false,
+                  "color": "#4fb9ff",
+                  "bold": false
+                }
+              ],
+              [
+                {
+                  "text": "最大耐久：",
+                  "color": "aqua",
+                  "italic": false
+                },
+                {
+                  "text": "50",
+                  "color": "blue",
+                  "italic": false
+                }
+              ],
+              [
+                {
+                  "text": "初始概率：",
+                  "color": "yellow",
+                  "italic": false
+                },
+                {
+                  "text": "20%",
+                  "color": "gold",
+                  "italic": false
+                },
+                {
+                  "text": " | ",
+                  "italic": false,
+                  "color": "gray"
+                },
+                {
+                  "text": "打磨概率衰减：",
+                  "color": "green",
+                  "italic": false
+                },
+                {
+                  "text": "5%",
+                  "color": "dark_green",
+                  "italic": false
+                }
+              ],
+              [
+                {
+                  "text": "期望：",
+                  "color": "#f0be74",
+                  "italic": false
+                },
+                {
+                  "text": "VIII",
+                  "color": "red",
+                  "italic": false
+                }
+              ],
+              [
+                {
+                  "text": "主动效果：",
+                  "bold": true,
+                  "italic": false,
+                  "color": "aqua"
+                }
+              ],
+              [
+                "",
+                {
+                  "text": "⊱  ",
+                  "italic": false,
+                  "color": "dark_aqua"
+                },
+                {
+                  "text": "一定概率为另一手已有锐利的物品附魔：锐利 I，打磨 I",
+                  "italic": false,
+                  "color": "blue"
+                }
+              ],
+              [
+                "",
+                {
+                  "text": "    ",
+                  "italic": false,
+                  "color": "dark_aqua"
+                },
+                {
+                  "text": "打磨等级数越高，概率越低",
+                  "italic": false,
+                  "color": "blue"
+                }
+              ],
+              [
+                "",
+                {
+                  "text": "    ",
+                  "italic": false,
+                  "color": "dark_aqua"
+                },
+                {
+                  "text": "耐久耗尽后，可以与3颗能量水晶合成充满耐久度",
+                  "italic": false,
+                  "color": "blue"
+                }
+              ],
+              "",
+              [
+                "",
+                {
+                  "text": "⊱  ",
+                  "italic": false,
+                  "color": "yellow"
+                },
+                {
+                  "text": "可比你用吃奶的劲儿在一块破石头上磨磨磨高效多了。",
+                  "italic": false,
+                  "color": "gray"
+                }
+              ],
+              [
+                "",
+                {
+                  "text": "    ",
+                  "italic": false,
+                  "color": "yellow"
+                },
+                {
+                  "text": "与外面的世界不同的是，这是使用能量水晶的实验型角磨机。",
+                  "italic": false,
+                  "color": "gray"
+                }
+              ],
+              [
+                "",
+                {
+                  "text": "    ",
+                  "italic": false,
+                  "color": "yellow"
+                },
+                {
+                  "text": "铁杵磨成针",
+                  "italic": true,
+                  "color": "light_purple"
+                }
+              ]
+            ],
             "max_stack_size": 1,
-            "enchantment_glint_override": true,
-            "custom_data": "{\"blunt\":1}"
+            "max_damage": 50,
+            "damage": 0,
+            "consumable": {
+              "animation": "block",
+              "has_consume_particles": false,
+              "consume_seconds": 0.5,
+              "sound": {
+                "sound_id": "minecraft:block.grindstone.use"
+              }
+            },
+            "custom_data": {
+              "angle_grinder": 1
+            },
+            "profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjE4OTJmMmIzZDM2YmM3NDg5YjZlMmJhMmRhNTFlYzNjYjE2ZDY2NDc3OTliYWY3MzExMDA2Zjg5YTk4MmM0MCJ9fX0="
+                }
+              ]
+            }
           }
         }
       },
@@ -782,129 +1007,6 @@
               "consume_seconds": 1,
               "sound": "intentionally_empty",
               "animation": "bow"
-            }
-          }
-        }
-      },
-      "parseError": null
-    },
-    {
-      "id": "props_songbing:eastern_master",
-      "source": "data/props_songbing/recipe/eastern_master.json",
-      "document": {
-        "type": "minecraft:crafting_shapeless",
-        "ingredients": [
-          "minecraft:feather",
-          "minecraft:book",
-          "minecraft:paper"
-        ],
-        "result": {
-          "id": "minecraft:archer_pottery_sherd",
-          "components": {
-            "item_model": "manosaba:eastern_master_off",
-            "custom_name": {
-              "text": "东方宗师(关)",
-              "color": "dark_purple",
-              "bold": true,
-              "italic": false
-            },
-            "lore": [
-              [
-                {
-                  "text": "主动道具",
-                  "color": "#00ffbf"
-                }
-              ],
-              [
-                {
-                  "text": "10.0s",
-                  "bold": true,
-                  "italic": false,
-                  "color": "white"
-                },
-                {
-                  "text": " ⌚",
-                  "italic": false,
-                  "bold": false,
-                  "color": "#ffd438"
-                }
-              ],
-              [
-                {
-                  "text": "主动效果：",
-                  "bold": true,
-                  "italic": false,
-                  "color": "aqua"
-                }
-              ],
-              [
-                "",
-                {
-                  "text": "⊱  ",
-                  "italic": false,
-                  "color": "dark_aqua"
-                },
-                {
-                  "text": "开启并获得15秒速度II、跳跃提升III、伤害吸收II；开启后手持会持续消耗耐久",
-                  "italic": false,
-                  "color": "blue"
-                }
-              ],
-              "",
-              [
-                "",
-                {
-                  "text": "⊱  ",
-                  "italic": false,
-                  "color": "yellow"
-                },
-                {
-                  "text": "来自神秘东方的古籍，似乎是不同著作的集大成者，",
-                  "italic": false,
-                  "color": "gray"
-                }
-              ],
-              [
-                "",
-                {
-                  "text": "     ",
-                  "italic": false,
-                  "color": "yellow"
-                },
-                {
-                  "text": "将不同的战略融会贯通，方能成就宗师。",
-                  "italic": false,
-                  "color": "gray"
-                }
-              ],
-              [
-                "",
-                {
-                  "text": "     ",
-                  "italic": false,
-                  "color": "yellow"
-                },
-                {
-                  "text": "Be water,my friend.",
-                  "color": "light_purple"
-                }
-              ]
-            ],
-            "consumable": {
-              "animation": "brush",
-              "has_consume_particles": false,
-              "consume_seconds": 1,
-              "sound": "intentionally_empty"
-            },
-            "max_stack_size": 1,
-            "max_damage": 45,
-            "damage": 0,
-            "custom_data": {
-              "eastern": 1
-            },
-            "use_cooldown": {
-              "cooldown_group": "eastern",
-              "seconds": 10
             }
           }
         }
@@ -1452,7 +1554,7 @@
             "item_model": "manosaba:medical_kit",
             "custom_name": {
               "text": "医疗包",
-              "color": "blue",
+              "color": "dark_purple",
               "bold": true,
               "italic": false
             },
@@ -1480,11 +1582,11 @@
                 "italic": true
               }
             ],
-            "max_stack_size": 4,
+            "max_stack_size": 1,
             "consumable": {
               "animation": "block",
               "has_consume_particles": false,
-              "consume_seconds": 3,
+              "consume_seconds": 5.5,
               "on_consume_effects": [
                 {
                   "type": "apply_effects",
@@ -1740,20 +1842,6 @@
               "animation": "block",
               "has_consume_particles": false,
               "consume_seconds": 1,
-              "on_consume_effects": [
-                {
-                  "type": "apply_effects",
-                  "effects": [
-                    {
-                      "id": "resistance",
-                      "show_particles": false,
-                      "show_icon": true,
-                      "duration": 600,
-                      "amplifier": 1
-                    }
-                  ]
-                }
-              ],
               "sound": {
                 "sound_id": "minecraft:item.armor.equip_leather"
               }

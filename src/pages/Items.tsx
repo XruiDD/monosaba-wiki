@@ -2,21 +2,29 @@ import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties } fr
 import { MinecraftItemIcon } from "../components/MinecraftItemIcon";
 import { recipeLabel } from "../data/recipeLabels";
 import { typeLabel } from "../data/constants";
-import type { ItemRecord, LoreSegment, RecipeIngredient, RecipeRecord } from "../types/wiki";
+import type { EnchantmentRecord, ItemRecord, LoreSegment, RecipeIngredient, RecipeRecord } from "../types/wiki";
 import { CraftingGrid, ResultSlot } from "./Recipes";
 
-const CATEGORY_ORDER = ["weapon", "prop", "medical", "food", "material", "tool", "arcane", "clue", "accessory", "archive", "system", "other"];
+const CATEGORY_ORDER = ["weapon", "equipment", "prop", "medical", "food", "material", "tool", "arcane", "clue", "accessory", "archive", "system", "other"];
 const WEAPON_CATEGORY_TAG_ORDER = ["近战", "远程", "弹药", "魔法"];
 const ALL_SUBCATEGORIES = "__all__";
 const UNCATEGORIZED_SUBCATEGORY = "__none__";
 
+const vanillaEnchantments: Record<string, string> = {
+  "minecraft:binding_curse": "绑定诅咒", "minecraft:knockback": "击退",
+  "minecraft:sharpness": "锋利", "minecraft:sweeping_edge": "横扫之刃", "minecraft:unbreaking": "耐久",
+};
+
 interface ItemsPageProps {
+  enchantments: EnchantmentRecord[];
   items: ItemRecord[];
   recipes: RecipeRecord[];
   focus: string | null;
 }
 
-export default function ItemsPage({ items, recipes, focus }: ItemsPageProps) {
+export default function ItemsPage({ items, recipes, enchantments, focus }: ItemsPageProps) {
+  const guideRef = useRef<HTMLDetailsElement>(null);
+  const guide = useMemo(() => new Map(enchantments.map((entry) => [entry.id, entry])), [enchantments]);
   const [typeFilter, setTypeFilter] = useState("all");
   const [subcategoryFilter, setSubcategoryFilter] = useState(ALL_SUBCATEGORIES);
   const [selected, setSelected] = useState<ItemRecord | null>(null);
@@ -43,6 +51,15 @@ export default function ItemsPage({ items, recipes, focus }: ItemsPageProps) {
 
   useEffect(() => {
     if (!focus) return;
+    if (guide.has(focus) && guideRef.current) {
+      setSelected(null);
+      guideRef.current.open = true;
+      setPulse(focus);
+      if (pulseRef.current) clearTimeout(pulseRef.current);
+      pulseRef.current = setTimeout(() => setPulse(null), 2400);
+      const timer = setTimeout(() => document.getElementById(focus)?.scrollIntoView({ block: "center" }), 60);
+      return () => clearTimeout(timer);
+    }
     const target = items.find((item) => item.id === focus);
     if (!target) return;
     setTypeFilter("all");
@@ -55,7 +72,7 @@ export default function ItemsPage({ items, recipes, focus }: ItemsPageProps) {
     if (pulseRef.current) clearTimeout(pulseRef.current);
     pulseRef.current = setTimeout(() => setPulse(null), 2400);
     return () => clearTimeout(timer);
-  }, [focus, items]);
+  }, [focus, items, guide]);
 
   const categories = useMemo(() => {
     const present = new Set(items.map((item) => item.category));
@@ -105,12 +122,22 @@ export default function ItemsPage({ items, recipes, focus }: ItemsPageProps) {
         <div className="page-kicker">卷 · 壹 · ITEMS ARCHIVE</div>
         <h1 className="page-title">道具大全</h1>
         <p className="page-dek">
-          本牢房中已登录的 {items.length} 件物品。武器、线索、饰品、处刑装置——每一件都在卷宗中编过号。
-          你所持有的，决定了你在审判庭上能说出的那几句话。
+          收录 {items.length} 件物品及不同使用状态。点开武器可查初始附魔、等级与效果。伤害栏列出基础数值，附魔会影响实际伤害。文字图标表示资源包暂无专用贴图。
         </p>
         <div className="warden-quote">「随身物品不止是你的，也是将来指向你的证物。」— 典狱长</div>
       </div>
 
+      <details className="enchantment-guide" ref={guideRef}>
+        <summary className="serif">武器附魔图鉴 · {enchantments.length} 种</summary>
+        <div className="items-grid">
+          {enchantments.map((entry) => (
+            <article key={entry.id} id={entry.id} className={pulse === entry.id ? "card focus-pulse" : "card"}>
+              <h2 className="item-name serif">{entry.name} <span className="chip">最高 {entry.maxLevel} 级</span></h2>
+              <p>{entry.description}</p>
+            </article>
+          ))}
+        </div>
+      </details>
       <div className="filters">
         {categories.map((category) => (
           <button key={category.id} className={`filter-btn ${typeFilter === category.id ? "active" : ""}`} onClick={() => {
@@ -150,7 +177,7 @@ export default function ItemsPage({ items, recipes, focus }: ItemsPageProps) {
                   {item.stats.durability != null && <span className="chip">耐久 {item.stats.durability}</span>}
                   {item.stats.nutrition != null && <span className="chip">饥饿 {item.stats.nutrition}</span>}
                   {item.stats.saturation != null && <span className="chip">饱和 {item.stats.saturation}</span>}
-                  {item.stats.damage != null && <span className="chip">伤害 {item.stats.damage}</span>}
+                  {item.stats.damage != null && <span className="chip">基础伤害 {item.stats.damage}</span>}
                   {item.stats.attackRange != null && <span className="chip">攻击距离 {item.stats.attackRange}</span>}
                 </div>
                 <ItemDescription item={item} className="item-lore"/>
@@ -162,6 +189,7 @@ export default function ItemsPage({ items, recipes, focus }: ItemsPageProps) {
       {selected && (
         <ItemModal
           item={selected}
+          guide={guide}
           recipes={selected.recipeIds.flatMap((recipeId) => {
             const recipe = recipeMap.get(recipeId);
             return recipe ? [recipe] : [];
@@ -179,7 +207,7 @@ export default function ItemsPage({ items, recipes, focus }: ItemsPageProps) {
 function ItemIcon({ item, large = false }: { item: ItemRecord; large?: boolean }) {
   return (
     <div className={`icon-frame ${large ? "lg" : ""}`}>
-      <MinecraftItemIcon src={item.image.path} className="pixel" alt={item.name}/>
+      <MinecraftItemIcon image={item.image} className="pixel" alt={item.name}/>
     </div>
   );
 }
@@ -227,6 +255,7 @@ function ItemDescription({ item, className, style }: { item: ItemRecord; classNa
 }
 
 interface ItemModalProps {
+  guide: Map<string, EnchantmentRecord>;
   item: ItemRecord;
   recipes: RecipeRecord[];
   ingredientRecipes: RecipeRecord[];
@@ -235,7 +264,7 @@ interface ItemModalProps {
   onClose: () => void;
 }
 
-function ItemModal({ item, recipes, ingredientRecipes, itemMap, itemModelMap, onClose }: ItemModalProps) {
+function ItemModal({ item, guide, recipes, ingredientRecipes, itemMap, itemModelMap, onClose }: ItemModalProps) {
   const modalRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
 
@@ -281,17 +310,31 @@ function ItemModal({ item, recipes, ingredientRecipes, itemMap, itemModelMap, on
               {item.manualTags?.map((tag) => <span className="chip" key={tag}>{tag}</span>)}
               {item.singleUse && <span className="chip">一次性</span>}
               {item.stats.cooldownSeconds != null && <span className="chip">冷却 {item.stats.cooldownSeconds}s</span>}
+              {item.image.displayPlaceholder && <span className="chip">资源包缺少专用贴图</span>}
+              {item.minecraft.maxStackSize != null && <span className="chip">堆叠上限 {item.minecraft.maxStackSize}</span>}
+              {item.stats.activeCooldownSeconds != null && <span className="chip">主动冷却 {item.stats.activeCooldownSeconds}s</span>}
               {item.stats.consumeSeconds != null && <span className="chip">使用 {item.stats.consumeSeconds}s</span>}
               {item.stats.durability != null && <span className="chip">耐久 {item.stats.durability}</span>}
               {item.stats.nutrition != null && <span className="chip">饥饿 {item.stats.nutrition}</span>}
               {item.stats.saturation != null && <span className="chip">饱和 {item.stats.saturation}</span>}
-              {item.stats.damage != null && <span className="chip">伤害 {item.stats.damage}</span>}
+              {item.stats.damage != null && <span className="chip">基础伤害 {item.stats.damage}</span>}
               {item.stats.attackRange != null && <span className="chip">攻击距离 {item.stats.attackRange}</span>}
               {recipes.length > 0 && <span className="chip accent">可合成</span>}
               {ingredientRecipes.length > 0 && item.category !== "material" && <span className="chip">材料</span>}
             </div>
           </div>
         </div>
+        {item.enchantments.length > 0 && (
+          <>
+            <div className="divider">初始附魔</div>
+            {item.enchantments.map(({ id, level }) => (
+              <div className="enchantment-detail" key={id}>
+                <strong className="serif">{guide.get(id)?.name ?? vanillaEnchantments[id] ?? id} · {level} 级</strong>
+                {guide.has(id) && <p>{guide.get(id)?.description}</p>}
+              </div>
+            ))}
+          </>
+        )}
         <div className="divider">道具描述</div>
         <ItemDescription item={item} className="serif" style={{ fontSize: 17, lineHeight: 1.9, whiteSpace: "pre-line" }}/>
         {recipes.length > 0 && (

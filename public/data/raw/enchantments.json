@@ -1,0 +1,2138 @@
+{
+  "schemaVersion": 3,
+  "source": "datapack",
+  "records": [
+    {
+      "id": "enchantment_lamiris:blood_feast",
+      "sources": [
+        "data/enchantment_lamiris/enchantment/blood_feast.json",
+        "data/enchantment_lamiris/advancement/blood_feast_description.json"
+      ],
+      "definition": {
+        "effects": {
+          "post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "run_function",
+                "function": "enchantment_lamiris:blood_feast/blood_feast_tag"
+              },
+              "affected": "attacker",
+              "enchanted": "attacker"
+            },
+            {
+              "effect": {
+                "type": "run_function",
+                "function": "enchantment_lamiris:blood_feast/bleed_settleup"
+              },
+              "affected": "victim",
+              "enchanted": "attacker"
+            },
+            {
+              "effect": {
+                "type": "run_function",
+                "function": "enchantment_lamiris:blood_feast/blood_feast_consume"
+              },
+              "affected": "attacker",
+              "enchanted": "attacker"
+            }
+          ]
+        },
+        "max_level": 5,
+        "slots": [
+          "mainhand"
+        ],
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#ff7700"
+            },
+            {
+              "text": "血宴",
+              "color": "#790d1b"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "supported_items": [],
+        "anvil_cost": 0,
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:beetroot_soup"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#ff7700"
+              },
+              {
+                "text": "血宴",
+                "color": "#790d1b"
+              }
+            ]
+          },
+          "description": {
+            "text": "消耗1层血宴立即结算并清空目标流血，附加短暂失明和特殊血迹\n\n根据结算伤害刷新锐利附魔层数，结算伤害与血宴等级的平方成正比，结算伤害不超过对方生命值上限的70%",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_lamiris:blood_feast/blood_feast_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:ablaze",
+      "sources": [
+        "data/enchantment_skadi/enchantment/ablaze.json",
+        "data/enchantment_skadi/advancement/ablaze_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "附火",
+              "color": "#ffaf02"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:ablaze/ablaze_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:ablaze/ablaze_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 8,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:flint_and_steel"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "附火",
+                "color": "#ffaf02"
+              }
+            ]
+          },
+          "description": {
+            "text": "攻击额外造成25%×附魔等级×造成的伤害的火焰伤害；每30秒衰减一级，若没有手持带附火的物品则每秒会受到0.5点火焰伤害；\n如果持有者在水中或者受到了冻伤伤害，则层数会快速衰减",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:ablaze/ablaze_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:apocalypse",
+      "sources": [
+        "data/enchantment_skadi/enchantment/apocalypse.json",
+        "data/enchantment_skadi/advancement/apocalypse_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#ff7700"
+            },
+            {
+              "text": "天启",
+              "color": "#ffd2d8"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:apocalypse/apocalypse_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:apocalypse/apocalypse_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ],
+          "minecraft:damage": [
+            {
+              "effect": {
+                "type": "minecraft:add",
+                "value": {
+                  "type": "minecraft:linear",
+                  "base": 0.5,
+                  "per_level_above_first": 0.5
+                }
+              }
+            }
+          ],
+          "minecraft:tick": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:apocalypse/apocalypse_hold"
+              }
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 20,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:pale_oak_leaves"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#ff7700"
+              },
+              {
+                "text": "天启",
+                "color": "#ffd2d8"
+              }
+            ]
+          },
+          "description": {
+            "text": "每一级天启+0.5面板伤害；攻击会叠加一级天启并失去2×等级点魔力值并失去除抗性提升之外的所有药水效果",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:apocalypse/apocalypse_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:backstabbing",
+      "sources": [
+        "data/enchantment_skadi/enchantment/backstabbing.json",
+        "data/enchantment_skadi/advancement/backstabbing_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "背刺",
+              "color": "#681010"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:backstabbing/backstabbing_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:backstabbing/backstabbing_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 8,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:netherite_sword"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "背刺",
+                "color": "#681010"
+              }
+            ]
+          },
+          "description": {
+            "text": "从背后攻击时会额外造成50%×附魔等级×造成的伤害的伤害",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:backstabbing/backstabbing_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:crystallise",
+      "sources": [
+        "data/enchantment_skadi/enchantment/crystallise.json",
+        "data/enchantment_skadi/advancement/crystallise_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#ff7700"
+            },
+            {
+              "text": "晶化",
+              "color": "#a582a7"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:crystallise/crystallise_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:crystallise/crystallise_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ],
+          "minecraft:tick": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:crystallise/crystallise_hold"
+              }
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 1,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand",
+          "offhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:nether_quartz_ore"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#ff7700"
+              },
+              {
+                "text": "晶化",
+                "color": "#a582a7"
+              }
+            ]
+          },
+          "description": {
+            "text": "手持的玩家和被晶化武器攻击到的玩家会启动晶化计时器，玩家的最大生命值、攻击速度、移速和跳跃高度将×(1-秒数÷1500)；攻击会对自己造成0.5点荆棘伤害",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:crystallise/crystallise_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:dual_wield",
+      "sources": [
+        "data/enchantment_skadi/enchantment/dual_wield.json",
+        "data/enchantment_skadi/advancement/dual_wield_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "双持",
+              "color": "#ffe030"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:dual_wield/dual_wield_attack"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 1,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:golden_sword"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "双持",
+                "color": "#ffe030"
+              }
+            ]
+          },
+          "description": {
+            "text": "攻击时，若副手也持有带有双持附魔的物品，则获得5秒急迫IV并交换主副手物品",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:dual_wield/dual_wield_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:fragile",
+      "sources": [
+        "data/enchantment_skadi/enchantment/fragile.json",
+        "data/enchantment_skadi/advancement/fragile_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "易碎",
+              "color": "#81caca"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:damage": [
+            {
+              "effect": {
+                "type": "minecraft:all_of",
+                "effects": [
+                  {
+                    "type": "minecraft:add",
+                    "value": {
+                      "type": "minecraft:linear",
+                      "base": 0.25,
+                      "per_level_above_first": 0.25
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:fragile/fragile_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "attacker",
+                "predicate": {
+                  "slots": {
+                    "weapon.mainhand": {
+                      "predicates": {
+                        "minecraft:enchantments": [
+                          {
+                            "enchantments": "enchantment_skadi:fragile",
+                            "levels": {
+                              "min": 5
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:fragile/fragile_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 20,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:red_stained_glass"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "易碎",
+                "color": "#81caca"
+              }
+            ]
+          },
+          "description": {
+            "text": "每一级易碎+0.25面板伤害；攻击会叠加一级易碎；若易碎等级≥5级，攻击则会造成可叠加的流血",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:fragile/fragile_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:gift",
+      "sources": [
+        "data/enchantment_skadi/enchantment/gift.json",
+        "data/enchantment_skadi/advancement/gift_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "赠品",
+              "color": "#3e9628"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:tick": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:gift/gift_hold"
+              }
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 1,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:chest"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "赠品",
+                "color": "#3e9628"
+              }
+            ]
+          },
+          "description": {
+            "text": "副手空时手持时移除该附魔并在副手获得一个此物品的复制品",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:gift/gift_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:heavy",
+      "sources": [
+        "data/enchantment_skadi/enchantment/heavy.json",
+        "data/enchantment_skadi/advancement/heavy_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "沉重",
+              "color": "#3c4650"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:heavy/heavy_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:heavy/heavy_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ],
+          "minecraft:damage": [
+            {
+              "effect": {
+                "type": "minecraft:add",
+                "value": {
+                  "type": "minecraft:linear",
+                  "base": 0.5,
+                  "per_level_above_first": 0.5
+                }
+              }
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 10,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:netherite_block"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "沉重",
+                "color": "#3c4650"
+              }
+            ]
+          },
+          "description": {
+            "text": "每一级沉重+0.5面板伤害且攻击会对目标施加钝伤，3秒内连续攻击时，每次攻击会降低10%攻击速度并获得可叠加的饥饿效果；\n带有沉重附魔的物品在背包中会使持有者每级-3%移速，-2%跳跃高度",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:heavy/heavy_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:knockdown",
+      "sources": [
+        "data/enchantment_skadi/enchantment/knockdown.json",
+        "data/enchantment_skadi/advancement/knockdown_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#ff7700"
+            },
+            {
+              "text": "爆震",
+              "color": "#884f9e"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 0,
+                      "max": 1.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:knockdown/knockdown_fail_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:knockdown/knockdown_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 2,
+                      "max": 99999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:knockdown/knockdown_success_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:knockdown/knockdown_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 2,
+                      "max": 2.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 4,
+                "max_damage": 4
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 3,
+                      "max": 3.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 6,
+                "max_damage": 6
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 4,
+                      "max": 4.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 8,
+                "max_damage": 8
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 5,
+                      "max": 5.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 10,
+                "max_damage": 10
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 6,
+                      "max": 6.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 12,
+                "max_damage": 12
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 7,
+                      "max": 7.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 14,
+                "max_damage": 14
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 8,
+                      "max": 8.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 16,
+                "max_damage": 16
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 9,
+                      "max": 9.9999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 18,
+                "max_damage": 18
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            },
+            {
+              "requirements": {
+                "condition": "minecraft:entity_properties",
+                "entity": "direct_attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"knockdownAvailable\"]}",
+                  "movement": {
+                    "fall_distance": {
+                      "min": 10,
+                      "max": 99999
+                    }
+                  }
+                }
+              },
+              "effect": {
+                "type": "minecraft:damage_entity",
+                "damage_type": "damage:extra_damage",
+                "min_damage": 20,
+                "max_damage": 20
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ],
+          "minecraft:tick": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:knockdown/knockdown_hold"
+              }
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 1,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:mace"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#ff7700"
+              },
+              {
+                "text": "爆震",
+                "color": "#884f9e"
+              }
+            ]
+          },
+          "description": {
+            "text": "手持1秒后攻击会将自身弹起并对前方-45°~45°，半径为4的扇形范围内玩家造成6点伤害，造成眩晕1秒将其小幅击飞；\n若在不小于2格的高度坠落时攻击，则会覆盖上述攻击方式并造成等同于坠落高度*2的伤害（最高20）；如果成功造成下落攻击则并击飞附近6格内所有玩家并造成1.5秒眩晕并给予其6点伤害；\n如果一击就杀死了玩家，造成的此击飞伤害和眩晕时长翻倍",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:knockdown/knockdown_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:lengthen",
+      "sources": [
+        "data/enchantment_skadi/enchantment/lengthen.json",
+        "data/enchantment_skadi/advancement/lengthen_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "延长",
+              "color": "#9eff9e"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:attributes": [
+            {
+              "attribute": "minecraft:entity_interaction_range",
+              "id": "enchantment_skadi:lengthen",
+              "amount": {
+                "type": "minecraft:linear",
+                "base": 0.1,
+                "per_level_above_first": 0.1
+              },
+              "operation": "add_value"
+            },
+            {
+              "attribute": "minecraft:block_interaction_range",
+              "id": "enchantment_skadi:lengthen",
+              "amount": {
+                "type": "minecraft:linear",
+                "base": 0.1,
+                "per_level_above_first": 0.1
+              },
+              "operation": "add_value"
+            },
+            {
+              "attribute": "minecraft:attack_speed",
+              "id": "enchantment_skadi:lengthen",
+              "amount": {
+                "type": "minecraft:linear",
+                "base": -0.05,
+                "per_level_above_first": -0.05
+              },
+              "operation": "add_multiplied_total"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 10,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:stick"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "延长",
+                "color": "#9eff9e"
+              }
+            ]
+          },
+          "description": {
+            "text": "每级延长+0.1攻击距离，-5%攻击速度",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:lengthen/lengthen_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:lunge",
+      "sources": [
+        "data/enchantment_skadi/enchantment/lunge.json",
+        "data/enchantment_skadi/advancement/lunge_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "猛冲",
+              "color": "#96d9ff"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:lunge/lunge_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 5,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:wind_charge"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "猛冲",
+                "color": "#96d9ff"
+              }
+            ]
+          },
+          "description": {
+            "text": "攻击会向前冲刺正比于等级的距离",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:lunge/lunge_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:mirror_curse",
+      "sources": [
+        "data/enchantment_skadi/enchantment/mirror_curse.json",
+        "data/enchantment_skadi/advancement/mirror_curse_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "💀 ",
+              "color": "#6b0000"
+            },
+            {
+              "text": "镜咒",
+              "color": "#775f5f"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:attributes": [
+            {
+              "attribute": "minecraft:max_health",
+              "id": "enchantment_skadi:mirror_curse",
+              "amount": {
+                "type": "minecraft:linear",
+                "base": -0.1,
+                "per_level_above_first": -0.1
+              },
+              "operation": "add_multiplied_total"
+            }
+          ],
+          "minecraft:tick": [
+            {
+              "effect": {
+                "type": "minecraft:apply_mob_effect",
+                "to_apply": "minecraft:weakness",
+                "min_duration": 2,
+                "max_duration": 2,
+                "min_amplifier": {
+                  "type": "minecraft:linear",
+                  "base": 0,
+                  "per_level_above_first": 1
+                },
+                "max_amplifier": {
+                  "type": "minecraft:linear",
+                  "base": 0,
+                  "per_level_above_first": 1
+                }
+              }
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 10,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:ominous_bottle"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "💀 ",
+                "color": "#6b0000"
+              },
+              {
+                "text": "镜咒",
+                "color": "#775f5f"
+              }
+            ]
+          },
+          "description": {
+            "text": "手持时-10%×附魔层数最大生命值，持续获得级别等同于附魔层数的虚弱",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:mirror_curse/mirror_curse_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:nihil",
+      "sources": [
+        "data/enchantment_skadi/enchantment/nihil.json",
+        "data/enchantment_skadi/advancement/nihil_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#ff7700"
+            },
+            {
+              "text": "空无",
+              "color": "#0e0033"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:nihil/nihil_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:nihil/nihil_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 10,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:structure_void"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#ff7700"
+              },
+              {
+                "text": "空无",
+                "color": "#0e0033"
+              }
+            ]
+          },
+          "description": {
+            "text": "攻击会使目标失去等同于空无层数的最大生命值，冷却0.5s",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:nihil/nihil_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:shadow",
+      "sources": [
+        "data/enchantment_skadi/enchantment/shadow.json",
+        "data/enchantment_skadi/advancement/shadow_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "影袭",
+              "color": "#570057"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:shadow/shadow_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:shadow/shadow_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ],
+          "minecraft:damage": [
+            {
+              "effect": {
+                "type": "minecraft:add",
+                "value": {
+                  "type": "minecraft:linear",
+                  "base": 0.75,
+                  "per_level_above_first": 0.75
+                }
+              }
+            }
+          ],
+          "minecraft:attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "id": "enchantment_skadi:shadow",
+              "amount": {
+                "type": "minecraft:linear",
+                "base": 0.04,
+                "per_level_above_first": 0.04
+              },
+              "operation": "add_multiplied_total"
+            }
+          ],
+          "minecraft:tick": [
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:shadow/shadow_hold"
+              }
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 15,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:netherite_hoe"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "影袭",
+                "color": "#570057"
+              }
+            ]
+          },
+          "description": {
+            "text": "每一级影袭+4%移速，+0.75面板伤害；攻击会消耗1级影袭，击杀玩家时增加2级影袭；当影袭等级>10时手持会获得10秒黑暗，影袭等级>12时攻击时自身会受到伤害；被影袭攻击到的玩家会获得8秒黑暗",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:shadow/shadow_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:sharp",
+      "sources": [
+        "data/enchantment_skadi/enchantment/sharp.json",
+        "data/enchantment_skadi/advancement/sharp_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#a348fe"
+            },
+            {
+              "text": "锐利",
+              "color": "#fc3030"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:damage": [
+            {
+              "effect": {
+                "type": "minecraft:all_of",
+                "effects": [
+                  {
+                    "type": "minecraft:add",
+                    "value": {
+                      "type": "minecraft:linear",
+                      "base": 0.25,
+                      "per_level_above_first": 0.25
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:sharp/sharp_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:sharp/sharp_victim"
+              },
+              "enchanted": "attacker",
+              "affected": "victim"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 20,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:iron_axe"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#a348fe"
+              },
+              {
+                "text": "锐利",
+                "color": "#fc3030"
+              }
+            ]
+          },
+          "description": {
+            "text": "每一级锐利+0.25面板伤害；攻击会造成可以叠加的流血并消耗1级锐利（不会低于1级）",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:sharp/sharp_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_skadi:vulnerable",
+      "sources": [
+        "data/enchantment_skadi/enchantment/vulnerable.json",
+        "data/enchantment_skadi/advancement/vulnerable_description.json"
+      ],
+      "definition": {
+        "anvil_cost": 1,
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "💀 ",
+              "color": "#6b0000"
+            },
+            {
+              "text": "脆弱",
+              "color": "#851f1f"
+            }
+          ]
+        },
+        "effects": {
+          "minecraft:post_attack": [
+            {
+              "effect": {
+                "type": "minecraft:change_item_damage",
+                "amount": 1
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            },
+            {
+              "effect": {
+                "type": "minecraft:run_function",
+                "function": "enchantment_skadi:vulnerable/vulnerable_attacker"
+              },
+              "enchanted": "attacker",
+              "affected": "attacker"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "max_level": 20,
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "slots": [
+          "mainhand"
+        ],
+        "supported_items": "#minecraft:enchantable/sharp_weapon",
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:bone_meal"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "💀 ",
+                "color": "#6b0000"
+              },
+              {
+                "text": "脆弱",
+                "color": "#851f1f"
+              }
+            ]
+          },
+          "description": {
+            "text": "攻击时会额外消耗10%×附魔层数的耐久",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_skadi:vulnerable/vulnerable_description"
+        }
+      }
+    },
+    {
+      "id": "enchantment_tiroaw:weapon/electrified",
+      "sources": [
+        "data/enchantment_tiroaw/enchantment/weapon/electrified.json",
+        "data/enchantment_tiroaw/advancement/electrified_discription.json"
+      ],
+      "definition": {
+        "effects": {
+          "post_attack": [
+            {
+              "effect": {
+                "type": "run_function",
+                "function": "enchantment_tiroaw:electrified/electrified_attacker"
+              },
+              "affected": "attacker",
+              "enchanted": "attacker"
+            },
+            {
+              "effect": {
+                "type": "run_function",
+                "function": "enchantment_tiroaw:electrified/electrified_victim"
+              },
+              "affected": "victim",
+              "enchanted": "attacker"
+            }
+          ]
+        },
+        "max_level": 255,
+        "slots": [
+          "mainhand"
+        ],
+        "description": {
+          "text": "",
+          "extra": [
+            {
+              "text": "📖 ",
+              "color": "#87CEEB"
+            },
+            {
+              "text": "盈电",
+              "color": "white"
+            }
+          ]
+        },
+        "max_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "min_cost": {
+          "base": 0,
+          "per_level_above_first": 0
+        },
+        "supported_items": [],
+        "anvil_cost": 0,
+        "weight": 1
+      },
+      "guide": {
+        "parent": "guide:enchantment/start",
+        "display": {
+          "icon": {
+            "id": "minecraft:flint_and_steel"
+          },
+          "title": {
+            "text": "",
+            "extra": [
+              {
+                "text": "📖 ",
+                "color": "#87CEEB"
+              },
+              {
+                "text": "盈电",
+                "color": "white"
+              }
+            ]
+          },
+          "description": {
+            "text": "攻击额外造成50%×附魔等级的触电伤害\n如果持有者在水中则每秒受到等同于层数的触电伤害",
+            "color": "gray"
+          },
+          "show_toast": false,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "impossible": {
+            "trigger": "minecraft:impossible"
+          }
+        },
+        "rewards": {
+          "function": "enchantment_tiroaw:electrified/electrified_description"
+        }
+      }
+    }
+  ]
+}

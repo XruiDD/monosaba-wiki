@@ -22,7 +22,7 @@ export default function TalentsPage({ talents, focus }: { talents: TalentRecord[
         <div className="page-kicker">卷 · 叁 · TALENT REGISTRY</div>
         <h1 className="page-title">天赋档案</h1>
         <p className="page-dek">
-          共收录 {talents.length} 项天赋。它们会带来不同的初始道具与特殊能力，也可能悄悄改变你在牢房中的生存方式。
+          当前版本已暂停开局天赋分配。这里保留数据包中的 {talents.length} 项天赋定义，供查阅旧版效果。
         </p>
         <div className="warden-quote">「所谓天赋，不过是你醒来后首先发现的那一道裂痕。」— 典狱长</div>
       </div>

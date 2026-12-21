@@ -16,7 +16,7 @@
         {
           "name": "back_hub.mcfunction",
           "source": "data/lobby/function/tutorials/tutorial_1/back_hub.mcfunction",
-          "content": "#team leave\nteam leave @a[tag=BackHubDelay]\n\n#hub\nexecute as @a[tag=BackHubDelay] run function manosaba:spectator/spectator_hub\n\n#tag -\ntag @a remove BackHubDelay"
+          "content": "#team leave\nteam leave @a[tag=BackHubDelay]\n\n#hub\nexecute as @a[tag=BackHubDelay] run function manosaba:spectator/spectator_hub\n\n#tag -\ntag @a remove BackHubDelay\n\nteam join unready"
         },
         {
           "name": "cam1_warden_said.mcfunction",
@@ -51,7 +51,7 @@
         {
           "name": "tutorial1_progress.mcfunction",
           "source": "data/lobby/function/tutorials/tutorial_1/tutorial1_progress.mcfunction",
-          "content": "##自调用组件 -3s\n\n##34 music\nexecute as @a[scores={tutorialT=34}] at @s run playsound manosaba:opening ambient @s ~ ~ ~ 0.05\n\n##warden_said\n#cam1\nexecute as @a[scores={tutorialT=28..36}] run function lobby:tutorials/tutorial_1/cam1_warden_said\n#cam2\nexecute as @a[scores={tutorialT=19..27}] run function lobby:tutorials/tutorial_1/cam2_warden_said\n#cam3\nexecute as @a[scores={tutorialT=10..18}] run function lobby:tutorials/tutorial_1/cam3_warden_said\n#cam4\nexecute as @a[scores={tutorialT=5..9}] run function lobby:tutorials/tutorial_1/cam4_warden_said\n#cam5\nexecute as @a[scores={tutorialT=1..4}] run function lobby:tutorials/tutorial_1/cam5_warden_said\n\n#title end\nexecute as @a[scores={tutorialT=1}] run function lobby:tutorials/tutorial_1/tutorial1_end_title\n\n#score --\nscoreboard players remove @a[scores={tutorialT=1..}] tutorialT 1\n\n##hub回大厅\n#actionbar\ntitle @a[gamemode=spectator,scores={tutorialT=1..}] actionbar [{text:\"输入  \",color:yellow},{text:\"/trigger hub\",color:red},{text:\"  以退出教程\",color:yellow}]\n\n#观察者返回大厅\nscoreboard players enable @a[gamemode=spectator,scores={tutorialT=1..}] hub\nexecute as @a[gamemode=spectator,scores={hub=1,tutorialT=1..}] run team leave @s\nexecute as @a[gamemode=spectator,scores={hub=1,tutorialT=1..}] run function manosaba:spectator/spectator_hub\n\n#自调用\nexecute if entity @a[scores={tutorialT=1..}] run schedule function lobby:tutorials/tutorial_1/tutorial1_progress 3s replace"
+          "content": "##自调用组件 -3s\n\n##34 music\nexecute as @a[scores={tutorialT=34}] at @s run playsound manosaba:opening ambient @s ~ ~ ~ 0.05\n\n##warden_said\n#cam1\nexecute as @a[scores={tutorialT=28..36}] run function lobby:tutorials/tutorial_1/cam1_warden_said\n#cam2\nexecute as @a[scores={tutorialT=19..27}] run function lobby:tutorials/tutorial_1/cam2_warden_said\n#cam3\nexecute as @a[scores={tutorialT=10..18}] run function lobby:tutorials/tutorial_1/cam3_warden_said\n#cam4\nexecute as @a[scores={tutorialT=5..9}] run function lobby:tutorials/tutorial_1/cam4_warden_said\n#cam5\nexecute as @a[scores={tutorialT=1..4}] run function lobby:tutorials/tutorial_1/cam5_warden_said\n\n#title end\nexecute as @a[scores={tutorialT=1}] run function lobby:tutorials/tutorial_1/tutorial1_end_title\n\n#score --\nscoreboard players remove @a[scores={tutorialT=1..}] tutorialT 1\n\n#自调用\nexecute if entity @a[scores={tutorialT=1..}] run schedule function lobby:tutorials/tutorial_1/tutorial1_progress 3s replace"
         },
         {
           "name": "tutorial1_start.mcfunction",

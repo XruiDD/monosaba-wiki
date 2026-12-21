@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent as ReactKeyboardEvent, ReactNode } from "react";
+import { iconUrl } from "../lib/iconUrl";
 import { pinyin } from "pinyin-pro";
-import { ACC_DATA, TEAM } from "../data/accessories";
+import { ACC_DATA, COMBO_DATA, TEAM } from "../data/accessories";
 import { typeLabel } from "../data/constants";
 import type { Navigate, PageId, WikiData } from "../types/wiki";
 
@@ -182,6 +183,13 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
   const index = useMemo<SearchEntry[]>(() => {
     const idx: SearchEntry[] = [];
 
+    wikiData.enchantments.forEach((entry) =>
+      idx.push({
+        id: `enchantment:${entry.id}`, kind: "附魔", name: entry.name,
+        sub: "武器附魔", extra: entry.description, page: "items", focus: entry.id,
+      }),
+    );
+
     wikiData.items.forEach((i) =>
       idx.push({
         id: `item:${i.id}`,
@@ -191,7 +199,7 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
         extra: `${(i.lore || []).join(" ")} ${JSON.stringify(i.stats || {})}`,
         page: "items",
         focus: i.id,
-        icon: i.image?.path,
+        icon: iconUrl(i.image),
       }),
     );
 
@@ -201,7 +209,7 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
         kind: "饰品",
         name: a.name,
         sub: a.team.toUpperCase(),
-        extra: a.effect,
+        extra: [a.effect, ...COMBO_DATA.filter((c) => c.members.includes(a.slug)).map((c) => c.name + c.effect)].join(" "),
         page: "chars",
         focus: a.slug,
         icon: `assets/characters/${a.img}`,
@@ -216,10 +224,10 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
           kind: "魔法",
           name: `${m.name} · ${v.name}`,
           sub: `MAGIC · ${String(m.id).padStart(2, "0")}`,
-          extra: (v.lore || []).join(" "),
+          extra: [v.kind, m.profile.characterName, m.profile.specialty, v.stats.unlockCondition, ...v.lore].join(" "),
           page: "magics",
-          focus: String(m.id),
-          icon: v.image?.path,
+          focus: [m.id, v.id].join("/"),
+          icon: iconUrl(v.image),
         }),
       ),
     );
@@ -341,7 +349,7 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
           <input
             ref={inputRef}
             className="palette-input"
-            placeholder="搜索 · 道具 / 配方 / 魔法 / 天赋 / 任务 / 伤害 ……"
+            placeholder="搜索 · 道具 / 附魔 / 配方 / 魔法 / 天赋 / 任务 / 伤害 ……"
             value={q}
             onChange={(e) => { setQ(e.target.value); setActive(0); }}
             onKeyDown={onKeyDown}
@@ -462,7 +470,7 @@ function PaletteItem({ r, active, q, onHover, onClick }: { r: SearchEntry; activ
         )}
         {!r.icon && (
           <div className="palette-item-icon ph" style={{ background: r.color || undefined }}>
-            {r.name?.[0] || "?"}
+            {r.name.match(/[\p{Script=Han}A-Za-z0-9]/u)?.[0] || "?"}
           </div>
         )}
         <div className="palette-item-body">

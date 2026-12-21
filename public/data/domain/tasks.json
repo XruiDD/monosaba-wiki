@@ -294,7 +294,7 @@
     {
       "id": "5_check_furnace",
       "category": "private/survey/5_check_furnace",
-      "name": "‌焚烬鉴明",
+      "name": "焚烬鉴明",
       "type": "调查任务",
       "background": "‌焚化炉及其附属设备似乎老化严重...",
       "objective": "使用放大镜(右键长按)调查焚烧室内的白色调查点",

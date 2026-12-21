@@ -1,16 +1,25 @@
 {
   "schemaVersion": 3,
   "source": "resource",
-  "recordCount": 566,
+  "recordCount": 655,
   "records": [
     {
-      "path": "assets/magics/items/magic1b_inhand.json",
+      "path": "assets/magics/items/m13_arrow.json",
       "pack": "resource",
-      "sha256": "1f0f53bf1b9fd643d5f5f10b7209a90cf33a7abce7a2861c1bdce0c955559a76",
+      "sha256": "ed49957686c371a70c34e5792acc1b6d04060e7e95c0e460dd03fd4ce3fd543f",
       "roles": [
         "resource-catalog"
       ],
-      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"magics:item/magic_1b_inhand\"\n  }\n}"
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"magics:item/m13_arrow\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/m13_bow.json",
+      "pack": "resource",
+      "sha256": "1852e181aabea892e389ef49e9865329fdfa632619ab7cb012f6797a5aea2023",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:condition\",\n    \"on_false\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"magics:item/m13_bow0\"\n    },\n    \"on_true\": {\n      \"type\": \"minecraft:range_dispatch\",\n      \"entries\": [\n        {\n          \"model\": {\n            \"type\": \"minecraft:model\",\n            \"model\": \"magics:item/m13_bow2\"\n          },\n          \"threshold\": 0.65\n        },\n        {\n          \"model\": {\n            \"type\": \"minecraft:model\",\n            \"model\": \"magics:item/m13_bow3\"\n          },\n          \"threshold\": 0.9\n        }\n      ],\n      \"fallback\": {\n        \"type\": \"minecraft:model\",\n        \"model\": \"magics:item/m13_bow1\"\n      },\n      \"property\": \"minecraft:use_duration\",\n      \"scale\": 0.05\n    },\n    \"property\": \"minecraft:using_item\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_10a.json",
@@ -33,6 +42,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_10b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
+      "path": "assets/magics/items/magic_10c.json",
+      "pack": "resource",
+      "sha256": "1bba89d88fc324fb5f2595d7d398e250f1a54b297ec196045a6cb9afec549517",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_10c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/items/magic_11a.json",
       "pack": "resource",
       "sha256": "18c0ccb4fb92804921ae1d4bd5d1cda3ff2c43d9851c8c85b9b8277c30f24ceb",
@@ -51,6 +70,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_11b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_11c.json",
+      "pack": "resource",
+      "sha256": "6d10432dd15ef0bcff01a961814dd3d0763329967aa102e835123e76cd99d252",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_11c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_12a.json",
@@ -73,6 +102,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_12b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
+      "path": "assets/magics/items/magic_12c.json",
+      "pack": "resource",
+      "sha256": "ede0e2c68807cfa1904ede9adee9ee4e9ab2f57a8de64cd896c259aa5ae373a5",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_12c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/items/magic_13a.json",
       "pack": "resource",
       "sha256": "28585d09b9b8fdd35abb4d92e9e0acc5dec967e63f0a98479e508532a7300369",
@@ -91,6 +130,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_13b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_13c.json",
+      "pack": "resource",
+      "sha256": "ccab2b5cc25430e5531eb4ae95eccfa454e564c6581701234110627fda15595e",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_13c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_14a.json",
@@ -113,6 +162,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_14b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
+      "path": "assets/magics/items/magic_14c.json",
+      "pack": "resource",
+      "sha256": "faf432f577e9670d4ce42598839e49e8639ed530defbe0c53a6617f2604661fd",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_14c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/items/magic_15a.json",
       "pack": "resource",
       "sha256": "8c91dd372b116e4c513fa09a3febe8df7595e189387c0b2f399f51488a5efd92",
@@ -133,11 +192,20 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_15b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
+      "path": "assets/magics/items/magic_15c.json",
+      "pack": "resource",
+      "sha256": "30fcbfbcaa1b61ffbe7e382b7eb684791a2ead0181a51f9411eae6aa927b82c3",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_15c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/items/magic_16a.json",
       "pack": "resource",
       "sha256": "cd8ba413c226edc6adbe579950dbffa267f19aaf348fe83e1c572d5b45d2683a",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_16a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -147,17 +215,24 @@
       "pack": "resource",
       "sha256": "61e5c6bd114b186d27c9a05a3b524e73e9aeacc8c88061c32a6f22774026adca",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_16b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_16c.json",
+      "pack": "resource",
+      "sha256": "9fea2925b1aefdfaeea6c3fcaa0d1de5648de1536ad4a58c1ce2aaf874667647",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_16c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_17a.json",
       "pack": "resource",
       "sha256": "c67f13815c44c9876161916fce7be5b5e654f096c886f5e44c8f8b0efad588a2",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_17a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -167,17 +242,24 @@
       "pack": "resource",
       "sha256": "c5bf85d7ca69fb699721bee097db75f6a868111f8eb84c19daf9237522401938",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_17b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_17c.json",
+      "pack": "resource",
+      "sha256": "27d12324da4812d524f11965b7dfdf42bc6e3d730dae4e22f11fa13cac2b452f",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_17c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_18a.json",
       "pack": "resource",
       "sha256": "7c73dceef40f7cc72ff0a6f63947190421204bc1533e86593a4e49d3938a5cd6",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_18a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -187,7 +269,15 @@
       "pack": "resource",
       "sha256": "4c41c1e65bc451eef61b27e2ab03baae43663cedf3d154dd7b74db5aca62e532",
       "roles": [
-        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_18b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_18c.json",
+      "pack": "resource",
+      "sha256": "4c41c1e65bc451eef61b27e2ab03baae43663cedf3d154dd7b74db5aca62e532",
+      "roles": [
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_18b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -197,7 +287,6 @@
       "pack": "resource",
       "sha256": "64c7cf4b9fd9427bae07e8bf2c8c78684ada7fddd33d87d7100ec6ef8605afaf",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_19a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -207,10 +296,18 @@
       "pack": "resource",
       "sha256": "5d9ececa7eab804903bde670c71ee89cdfd29b336ec4c1673b6392511df05ae5",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_19b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_19c.json",
+      "pack": "resource",
+      "sha256": "abcfc4bc08006dd50d853f3a5d2ad348b670ff65dce683adb3b161b582e47a00",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_19c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_1a.json",
@@ -247,7 +344,6 @@
       "pack": "resource",
       "sha256": "ac5cf2aa5ae633d36eb3a1d3de2b265046c5c88d7aae88138671feab20833b18",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_20a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -257,17 +353,24 @@
       "pack": "resource",
       "sha256": "7475092940988f43047f5131fc53a22e087e2793103a16854a12fe82c024449e",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_20b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_20c.json",
+      "pack": "resource",
+      "sha256": "3b932838914519eb8d9560fa0399bb2c3f36d642e2d9d9750efa0757197cc47b",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_20c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_21a.json",
       "pack": "resource",
       "sha256": "75460b1fece6bc0a7a96de92eab8696da94a28e23165e5c9a9a4825bc1193760",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_21a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -277,17 +380,24 @@
       "pack": "resource",
       "sha256": "6333d6ffaa311e0dfb7198a8b1c6f1691457f1a0fcdb60c14534381a2bed415c",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_21b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_21c.json",
+      "pack": "resource",
+      "sha256": "e679abff3a6374bc7d2c6eb0e8c6511a3e8d7a27e53764f131846927df6ef28f",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_21c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_22a.json",
       "pack": "resource",
       "sha256": "0470ee9b5b98cb86b7b56d3de148d370a452572125803ff623433aa75c7b6d04",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_22a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -297,17 +407,24 @@
       "pack": "resource",
       "sha256": "5ef1fb0f837677670d191ae8ec4d2e14ee287cd3209aa620e62038deae06323a",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_22b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_22c.json",
+      "pack": "resource",
+      "sha256": "41418e3b3833b0ce29d80037fa7d40728d998947b9539b5af4852d21e29b1b6d",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_22c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_23a.json",
       "pack": "resource",
       "sha256": "29160a601e78a512252209c7df78c2bafc8635c9612ac344f354050630c10179",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_23a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -317,17 +434,24 @@
       "pack": "resource",
       "sha256": "cf74a05ff5c552866d58615f64f10a48746bac3e9f6bdee69caa1e79bed185e7",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_23b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_23c.json",
+      "pack": "resource",
+      "sha256": "d8a44a600a1ebfc606ffec15b2bf479f90da13842a537ff04eddf47d4ecae6dd",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_23c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_24a.json",
       "pack": "resource",
       "sha256": "a297971780fc246445393eec438ad1c0dff90ce21cf42702625b0c07c3111c39",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_24a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -337,10 +461,18 @@
       "pack": "resource",
       "sha256": "1cb0808cc01d232a09d835fdae33b05dbcfa21183f026a612222b81ee7af20e1",
       "roles": [
-        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_24b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_24c.json",
+      "pack": "resource",
+      "sha256": "e1898d87d3de8f46b0d2ae006cc10f7e9b50bebdb72ac57b79f58dba85cf9696",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_24c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_2a.json",
@@ -367,6 +499,7 @@
       "pack": "resource",
       "sha256": "c1348ae225b346e139542075e61203c0cd55e541f9841e57dfd33f90a978f3fe",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_2c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -396,6 +529,7 @@
       "pack": "resource",
       "sha256": "0b31cd2d70fdf940f071bf5d9006f49af31af558c00714526e8ad936abb43f67",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_3c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -421,6 +555,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_4b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
+      "path": "assets/magics/items/magic_4c.json",
+      "pack": "resource",
+      "sha256": "d31ee9f5426f076e3a97d3d3aa2991a6a328d2698973e433b66045fa1e13c07e",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_4c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/items/magic_5a.json",
       "pack": "resource",
       "sha256": "c14e2d40e8cc4eab4ab9b34ddaf70e5f3e58a0f1c4dfbf7b68017e7ca69a57d9",
@@ -429,15 +573,6 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_5a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
-    },
-    {
-      "path": "assets/magics/items/magic_5a_stick.json",
-      "pack": "resource",
-      "sha256": "5c04912c3af387f6c2e732f3296f31e78f1a62c1f0d903fd819ac2620001cd7c",
-      "roles": [
-        "resource-catalog"
-      ],
-      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_5a_stick\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_5b.json",
@@ -450,6 +585,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_5b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
+      "path": "assets/magics/items/magic_5c.json",
+      "pack": "resource",
+      "sha256": "9af20f377a2e2a35166c4c595e29d122395204f12ddb4647a16f490ec7be81bd",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_5c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/items/magic_6a.json",
       "pack": "resource",
       "sha256": "0b1c63e95bee91a20a4d3296eb63b0e659adc181bde9728d310c1ed1aeac2e19",
@@ -460,24 +605,6 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_6a\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
-      "path": "assets/magics/items/magic_6a_attack.json",
-      "pack": "resource",
-      "sha256": "ff31f44b21af4743abb5f2b122f815a6caa8b51f9b520bf0e3e68431bb5ad1e5",
-      "roles": [
-        "resource-catalog"
-      ],
-      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_6a_attack\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
-    },
-    {
-      "path": "assets/magics/items/magic_6a_defend.json",
-      "pack": "resource",
-      "sha256": "69abdf1f36662c720d3eef2dd67e3b691c434d2e1b8c78bb0dc2dbe9313ea9fe",
-      "roles": [
-        "resource-catalog"
-      ],
-      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_6a_defend\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
-    },
-    {
       "path": "assets/magics/items/magic_6b.json",
       "pack": "resource",
       "sha256": "3d5de7a17c9a98c48075375d7682b08cf504b23f92436cab606df7a919f5f332",
@@ -486,6 +613,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_6b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_6c.json",
+      "pack": "resource",
+      "sha256": "78efb89e93ef2f0079bfd43d3c3187f3f45fa597cd97b5428b8c279329a5154d",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_6c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_7a.json",
@@ -506,6 +643,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_7b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/items/magic_7c.json",
+      "pack": "resource",
+      "sha256": "994632fcaeca122510d10a91cd05fbd79c9d44dfa9da412794c300521280d7b4",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_7c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
       "path": "assets/magics/items/magic_8a.json",
@@ -532,6 +679,7 @@
       "pack": "resource",
       "sha256": "9b43e107b4b95956e5a60f71f1faab8e86a7109e0ce7af998ff12fcb6e7fe66c",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_8c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
@@ -557,6 +705,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_9b\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
     },
     {
+      "path": "assets/magics/items/magic_9c.json",
+      "pack": "resource",
+      "sha256": "3cbf47853c7fe25767653cc26fede80aecc3603b3b8f396de332b0d00583656c",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"magics:item/magic_9c\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/items/magicb_unlock.json",
       "pack": "resource",
       "sha256": "659611b668d1b3f9a5735f8f1b5282cfc2a7fe94f78b227b023259ec3fc37fc6",
@@ -564,6 +722,51 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"manosaba:item/unknown_in_gui\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_lefthand\",\n          \"firstperson_righthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/unknown\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/m13_arrow.json",
+      "pack": "resource",
+      "sha256": "ce23bd3825ab286f411296b30cc2cba7713e6bf582a30606dc06973bf151136c",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/m13_arrow\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/m13_bow0.json",
+      "pack": "resource",
+      "sha256": "3837a795e40a33cc502d6183f1b508465a664b5b88c78315c4ce4370369e1072",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/bow\",\n  \"textures\": {\n    \"layer0\": \"magics:item/m13_bow0\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/m13_bow1.json",
+      "pack": "resource",
+      "sha256": "d081abf8cb77cecf1a0bfbd442941a4f7b5bacd25bb454c50190b2bde6a0b21a",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/bow\",\n  \"textures\": {\n    \"layer0\": \"magics:item/m13_bow1\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/m13_bow2.json",
+      "pack": "resource",
+      "sha256": "6b285512a9cf2e7f1ae7be5d9ec484256db406c28958c64e276e18ecaaff03e5",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/bow\",\n  \"textures\": {\n    \"layer0\": \"magics:item/m13_bow2\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/m13_bow3.json",
+      "pack": "resource",
+      "sha256": "60c18506c00f170ba93d1170372be623f6b8b71445e74491e414dc48a1e10667",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/bow\",\n  \"textures\": {\n    \"layer0\": \"magics:item/m13_bow3\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_10a.json",
@@ -586,6 +789,16 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_10b\"\n  }\n}"
     },
     {
+      "path": "assets/magics/models/item/magic_10c.json",
+      "pack": "resource",
+      "sha256": "c7abaf48699e50326caf91d4c0a9fd554f2c8e7afbc65a7e6fc36da01916b9f8",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_10c\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/models/item/magic_11a.json",
       "pack": "resource",
       "sha256": "ba952d780ccd08b0e88a27e5bacc43a401f8631b6ed702fa2b7a5ee9b5eb3cc5",
@@ -604,6 +817,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_11b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_11c.json",
+      "pack": "resource",
+      "sha256": "3550f17c38c334d121d6a8b54dab78ee5be068daed3da6c1a06d902c170d0752",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_11c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_12a.json",
@@ -626,6 +849,16 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_12b\"\n  }\n}"
     },
     {
+      "path": "assets/magics/models/item/magic_12c.json",
+      "pack": "resource",
+      "sha256": "3f6f3d819b8efb8d2fd2b5b566377e1ffab32cf06296348805805d5a065152cb",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_12c\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/models/item/magic_13a.json",
       "pack": "resource",
       "sha256": "ea70d32c761184e107057403767fa7d6dcdffbf5fc4978846f187b0147a0b2c5",
@@ -644,6 +877,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_13b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_13c.json",
+      "pack": "resource",
+      "sha256": "eca9005397f47c32727e16631fb35d2c12293f6854555d8269025b48a147486c",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_13c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_14a.json",
@@ -666,6 +909,16 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_14b\"\n  }\n}"
     },
     {
+      "path": "assets/magics/models/item/magic_14c.json",
+      "pack": "resource",
+      "sha256": "97e601aaaa636a83eeaeaea1c493a4d0393cc1cbcd2f7548910d8b54ad672259",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_14c\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/models/item/magic_15a.json",
       "pack": "resource",
       "sha256": "cf454b6bcde980619ba1d1853a711d3ed07d61dbc1868cad5b0e4ab31f8e96d7",
@@ -686,11 +939,20 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_15b\"\n  }\n}"
     },
     {
+      "path": "assets/magics/models/item/magic_15c.json",
+      "pack": "resource",
+      "sha256": "c48bbeee117f535da69e90125ceb645985ab92b77a84568a62d1c62504b08e64",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_15c\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/models/item/magic_16a.json",
       "pack": "resource",
       "sha256": "01025177ea67651c21da008df8598217bfab646f8890dfca9395e17bba3c786a",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_16a\"\n  }\n}"
@@ -700,17 +962,24 @@
       "pack": "resource",
       "sha256": "4c316ee36d02915b6d5a0ebdc5551c532739505cb608fc6094ce758ae9f05127",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_16b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_16c.json",
+      "pack": "resource",
+      "sha256": "1361b13757dfc9d2a0633b2e6470ab1d4be541455a9f2b060c7c6b720ff21f9e",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_16c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_17a.json",
       "pack": "resource",
       "sha256": "7c149b6c3729a56ab72b32b5223527e6e9be4d106feb1d94ccef5018f541cd7d",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_17a\"\n  }\n}"
@@ -720,17 +989,24 @@
       "pack": "resource",
       "sha256": "ea07d6cb29f65b187ffdc1851f7be4b87600707f07854bc0dbde45575b551c53",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_17b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_17c.json",
+      "pack": "resource",
+      "sha256": "137a14daef4dcb6569cdf416d7d408f5b2cd127e31b90d0c656827fb3f8e8194",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_17c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_18a.json",
       "pack": "resource",
       "sha256": "8e59fa496a5fe68b6f9337a373a5674296eb3b5d09bd91dfc63c0064a4b1b998",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_18a\"\n  }\n}"
@@ -740,17 +1016,24 @@
       "pack": "resource",
       "sha256": "862488f7911e2ef09b918e6cc7d57f6aec869bd9a82ec9307985d4caee9cff91",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_18b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_18c.json",
+      "pack": "resource",
+      "sha256": "d4eb1bc629f65c6ffca06fa7f64ec1f98516ff4c201a52a5a35fcccbb4c6e0c8",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_18c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_19a.json",
       "pack": "resource",
       "sha256": "c24f529ee04f28dfdca2d88fd64927cfeb8f3f14dce08c5245d8a2874d09ba45",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_19a\"\n  }\n}"
@@ -760,10 +1043,18 @@
       "pack": "resource",
       "sha256": "303300823e42dc88819dbd3a01359e07f6fc92d039ae4020b6cc1a105ce51ff1",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_19b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_19c.json",
+      "pack": "resource",
+      "sha256": "7d3f0f60630cb11022e51aaa13ae05826142700b159d9c84894cefbf86207e9e",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_19c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_1a.json",
@@ -800,7 +1091,6 @@
       "pack": "resource",
       "sha256": "f8690cf4a6a6e5fbb494a7ece3cf60dbfb8ac80564684fbaadc26ae4a2dabbf1",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_20a\"\n  }\n}"
@@ -810,17 +1100,24 @@
       "pack": "resource",
       "sha256": "1f047aee6c25eac79510aa0c59b845de2358f36897b19769509474aedf81b05c",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_20b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_20c.json",
+      "pack": "resource",
+      "sha256": "c5a983e5a9f38c5edef91dc4849a4e1d5100f4065ec0659caf7753d117777171",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_20c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_21a.json",
       "pack": "resource",
       "sha256": "1223ea055107a91d4ed8efdb7662951b57ccd8d3ef695b132ad213cc8cce8cbb",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_21a\"\n  }\n}"
@@ -830,17 +1127,24 @@
       "pack": "resource",
       "sha256": "1aaa63d051f12634d82c617fbb82979dc0073d381ca244112532d45159af589d",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_21b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_21c.json",
+      "pack": "resource",
+      "sha256": "7bb495e4d7f6236225b7e88638c252e3467364ab96b30b6bca33fdf19df609a4",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_21c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_22a.json",
       "pack": "resource",
       "sha256": "4043888b778040e220fed90413d9b4ceedad6f3b7c0ed2d561e0c911526a6582",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_22a\"\n  }\n}"
@@ -850,17 +1154,24 @@
       "pack": "resource",
       "sha256": "56bc59b5cbfeefa682fe13095e8814926d235e822af4c20b982bdcda0a24684f",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_22b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_22c.json",
+      "pack": "resource",
+      "sha256": "c7a633b9d12991ecc2b821aa7d4a0648b5aa23151b36021fd4472405b51b12b2",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_22c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_23a.json",
       "pack": "resource",
       "sha256": "1ac7bfe74323bf4e02bac02b824c3918471b974e882d3cb08fdefc2fdc161900",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_23a\"\n  }\n}"
@@ -868,19 +1179,26 @@
     {
       "path": "assets/magics/models/item/magic_23b.json",
       "pack": "resource",
-      "sha256": "1ac7bfe74323bf4e02bac02b824c3918471b974e882d3cb08fdefc2fdc161900",
+      "sha256": "3913ea87be72e64fe4cf69c1f32dedc863930345a9474e6df463a4ca3e980937",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
-      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_23a\"\n  }\n}"
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_23b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_23c.json",
+      "pack": "resource",
+      "sha256": "c5e1db0c243e5bf7421dedae97f20d33418488d8cfa300555edf09f9d910a5d1",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_23c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_24a.json",
       "pack": "resource",
       "sha256": "0924e4fbf936c529ed55f34581e39a40c0ae21d7ee3b20c5f426e7b20957ee33",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_24a\"\n  }\n}"
@@ -890,10 +1208,18 @@
       "pack": "resource",
       "sha256": "7fdb46be9b6b2eeb84ab9afb9398c263c407303c7e642d3010cbd9b2a4ad5c6f",
       "roles": [
-        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_24b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_24c.json",
+      "pack": "resource",
+      "sha256": "03b04ed7e3dd2681659f18f6ffb341c1bb0ca5b7d537896f9696a8a892b49a93",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_24c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_2a.json",
@@ -920,6 +1246,7 @@
       "pack": "resource",
       "sha256": "9cd3dd851a26ff7116c1c63b6e2a3dbd5eebc702d78052d6ab2fc7e67dd65ea9",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_2c\"\n  }\n}"
@@ -949,6 +1276,7 @@
       "pack": "resource",
       "sha256": "7cb0a7f9041cb2ce4ab52de8d86a1d5c4e629dc1fd0e845616d846788c1ee8fe",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_3c\"\n  }\n}"
@@ -974,6 +1302,16 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_4b\"\n  }\n}"
     },
     {
+      "path": "assets/magics/models/item/magic_4c.json",
+      "pack": "resource",
+      "sha256": "26632dff7da0a5401f458abaa2e7aa57c387363968ff8a7bc892de0e7f63e703",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_4c\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/models/item/magic_5a.json",
       "pack": "resource",
       "sha256": "912443b7721faf7a9011940d314027980f8ed2c7dfad0546293ec6c614444d06",
@@ -982,15 +1320,6 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_5a\"\n  }\n}"
-    },
-    {
-      "path": "assets/magics/models/item/magic_5a_stick.json",
-      "pack": "resource",
-      "sha256": "b91dea6927272b6d3cae1f0d482856c7b28f753502036a7ac5d7c883b038b006",
-      "roles": [
-        "resource-catalog"
-      ],
-      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_5a_stick\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_5b.json",
@@ -1003,6 +1332,16 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_5b\"\n  }\n}"
     },
     {
+      "path": "assets/magics/models/item/magic_5c.json",
+      "pack": "resource",
+      "sha256": "c0950348c08609f21fad7221375b147aa6b0a0d835254c70f0a90586c43feef6",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_5c\"\n  }\n}"
+    },
+    {
       "path": "assets/magics/models/item/magic_6a.json",
       "pack": "resource",
       "sha256": "b1117c4f54b91aaabbb66eeb53eb0939f5851bd8975d992875d2f2d899ede1ea",
@@ -1013,24 +1352,6 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_6a\"\n  }\n}"
     },
     {
-      "path": "assets/magics/models/item/magic_6a_attack.json",
-      "pack": "resource",
-      "sha256": "b661ddf3122a737f825ca2c777fda07d9e7d56133ea4a3ade43b4f76408d1d5e",
-      "roles": [
-        "resource-catalog"
-      ],
-      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_6a_attack\"\n  }\n}"
-    },
-    {
-      "path": "assets/magics/models/item/magic_6a_defend.json",
-      "pack": "resource",
-      "sha256": "2258db50f32ada09ee76b07f79945876d9347c5cd6415cb92c07b4cfbdc6f4cc",
-      "roles": [
-        "resource-catalog"
-      ],
-      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_6a_defend\"\n  }\n}"
-    },
-    {
       "path": "assets/magics/models/item/magic_6b.json",
       "pack": "resource",
       "sha256": "31918403ec41b8e18f1cb2407bbb85f524bc93657ce7a205174f233a65b92526",
@@ -1039,6 +1360,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_6b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_6c.json",
+      "pack": "resource",
+      "sha256": "dbcf8aec8d865eefb36fa92b759570c738078aaa8e7eadc24628692ddb1c4b51",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_6c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_7a.json",
@@ -1059,6 +1390,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_7b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_7c.json",
+      "pack": "resource",
+      "sha256": "86b72e382cc62f32f2cdf008bac9a0505dd4f32c645bf796ae46ceba218bbf31",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_7c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magic_8a.json",
@@ -1085,6 +1426,7 @@
       "pack": "resource",
       "sha256": "25960957d7c4d7cfb8078d18847d5226370d20dad83c6105529d934e408775f6",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_8c\"\n  }\n}"
@@ -1108,6 +1450,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_9b\"\n  }\n}"
+    },
+    {
+      "path": "assets/magics/models/item/magic_9c.json",
+      "pack": "resource",
+      "sha256": "2e99cb11d35956d9250230c354973a4d770ade77274b64ce1ad00bc5ff8a07b7",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"magics:item/magic_9c\"\n  }\n}"
     },
     {
       "path": "assets/magics/models/item/magicb_unlock.json",
@@ -1200,6 +1552,7 @@
       "pack": "resource",
       "sha256": "e45c3f37d601a2dc16e600d63152237669b48edcc4f555b51f3882caeb12fa88",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/baseball_bat\"\n  }\n}"
@@ -1317,6 +1670,15 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/brick\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/items/broken_baseball_bat.json",
+      "pack": "resource",
+      "sha256": "ac929d66da2ef33be6ea87d872d7e9d3f4eea5a3a09fde0c762e9567c65449c0",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_baseball_bat\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/items/broken_branch.json",
       "pack": "resource",
       "sha256": "188c54eb174c54e914f9bbe537d1916df6ba4d190e60ae2f2ca4822954cc921b",
@@ -1371,6 +1733,24 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_dagger\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/items/broken_electric_guitar.json",
+      "pack": "resource",
+      "sha256": "c0227af3e1a4f3992060d26c2d956c5fa83f3f9bfa616f1609f1bda421f2f608",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_electric_guitar\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/broken_fire_spear.json",
+      "pack": "resource",
+      "sha256": "8857c8ccec49d79434e11ebdd20bedfb4a15324cbf4452b80d2e1dad5b000f7a",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_fire_spear\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/items/broken_fireaxe.json",
       "pack": "resource",
       "sha256": "e2650cb4f00067d4bb048c2b650634c70551051be4b1254c0e589d76e1144f7f",
@@ -1405,6 +1785,42 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_highlighter\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/broken_kitchen_knife.json",
+      "pack": "resource",
+      "sha256": "eae39bde15f6376b0e6422121fa22cf378dc59715f5cdf3b4cdee28a7741e8ed",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_kitchen_knife\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/broken_kunckles.json",
+      "pack": "resource",
+      "sha256": "d146e238522015bed24424ac034fba826c55104221a01cad8c7aff29f5f86a47",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_kunckles\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/broken_rust_sword.json",
+      "pack": "resource",
+      "sha256": "20b4a58e878e54685d6e79459303cf19ca9d6c468e521bd6ee98ca4b91a49ad7",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_rust_sword\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/broken_shadow_daggers.json",
+      "pack": "resource",
+      "sha256": "5cc5e24a75638d213a6c99291acaa2ba5b5390a385c45bdc8a40505dadb0af0f",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broken_shadow_daggers\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/items/broken_simple_short_spear.json",
@@ -1443,6 +1859,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/broom\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/burn_ointment.json",
+      "pack": "resource",
+      "sha256": "2425bca77f0a68b04c864d27789d14f86a2910f590dc80a78779868de7dffcd9",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/burn_ointment\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/items/burn_stick.json",
@@ -1487,6 +1913,7 @@
       "pack": "resource",
       "sha256": "17d51443e729cd37001cfc1b40234981421324e3915977e4fa9f5facb977fc36",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\r\n  \"model\": {\r\n    \"type\": \"minecraft:select\",\r\n    \"cases\": [\r\n      {\r\n        \"model\": {\r\n          \"type\": \"minecraft:model\",\r\n          \"model\": \"manosaba:item/ceremonial_sword\"\r\n        },\r\n        \"when\": [\r\n          \"gui\",\r\n          \"fixed\"\r\n        ]\r\n      }\r\n    ],\r\n    \"fallback\": {\r\n      \"type\": \"minecraft:model\",\r\n      \"model\": \"manosaba:item/unknown\"\r\n\r\n    },\r\n    \"property\": \"minecraft:display_context\"\r\n  }\r\n}"
@@ -1548,10 +1975,21 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/collector\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/items/conch.json",
+      "pack": "resource",
+      "sha256": "caf981aeb1e5132419128f4145776f3cbb3c40cd6b0dcc94a8999c6e26ace68b",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/conch\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/items/copper_dagger.json",
       "pack": "resource",
       "sha256": "aff554a88a360a7b76c00fff2e71966884367292a84d4f627cc2abe67885e967",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/copper_dagger\"\n  }\n}"
@@ -1614,6 +2052,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/dandelion_water\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/dark_art.json",
+      "pack": "resource",
+      "sha256": "24d6431b3729419836020c4f8b8cda976ba6c88a3da95c5d8f82b260926c7cc2",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/dark_art\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/items/darkened_yourworth.json",
@@ -1684,6 +2132,36 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/drug_13\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/items/duplicator.json",
+      "pack": "resource",
+      "sha256": "c1c5e55d9d2d4636e29f6cedd8baef54eeab45b158646b53d7b3d417bdda2146",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/duplicator\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/dynamic_auxiliary_device.json",
+      "pack": "resource",
+      "sha256": "fe5a9932ed239f52feb2fe9c65d588dc18bfb46f54ed176dd38fa69f8902e7dd",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/dynamic_auxiliary_device\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/echo.json",
+      "pack": "resource",
+      "sha256": "736763a23d48141014efb94199c5b702965c1cf1efac8de0dc83364850926092",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/echo\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/items/electric_baton.json",
       "pack": "resource",
       "sha256": "4d44aea4f600eeec79ee858242962b1b5fee96f2b8488796bf098ebc4f2e46d9",
@@ -1698,6 +2176,7 @@
       "pack": "resource",
       "sha256": "b0ed2e0883ef9b0d97334470604f0e0ba43618bb459c35764a09beb3635136bc",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/electric_guitar\"\n  }\n}"
@@ -1736,6 +2215,7 @@
       "pack": "resource",
       "sha256": "6054a925f92e292850be9efedfdc82c239585734bb483a3f6a07aad97c87bd98",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/eternal_night\"\n  }\n}"
@@ -1777,6 +2257,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/fence\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/fire_spear.json",
+      "pack": "resource",
+      "sha256": "ed11cd5d06a96fe9afe18c8c3abd59f6f4f126c8df916e621587531986e3c33d",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/fire_spear\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/items/fireaxe.json",
@@ -1968,6 +2458,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/katana\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/items/kikai_no_tsubasa.json",
+      "pack": "resource",
+      "sha256": "a7c898bd9de086db281fbfde7206168ffcf8942959740caa7f51d693da49e603",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/kikai_no_tsubasa\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/items/killer_trakcer.json",
       "pack": "resource",
       "sha256": "6f32b97215f33159acbb3ab2181d22883c897918f3a0c0cdb8710e43172df5af",
@@ -1982,9 +2482,30 @@
       "pack": "resource",
       "sha256": "e01d9f1f65aac31d514b69619c69012b1c401f069fb023e5f9d90a28c7be2841",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/kitchen_knife\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/knuckles.json",
+      "pack": "resource",
+      "sha256": "8ddb1cbcc1dff4655d7f9dbed6e6f350f708c79703b0646b1803589b9d22720b",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:select\",\n    \"cases\": [\n      {\n        \"model\": {\n          \"type\": \"minecraft:model\",\n          \"model\": \"manosaba:item/knuckles\"\n        },\n        \"when\": [\n          \"gui\",\n          \"ground\",\n          \"fixed\",\n          \"firstperson_righthand\",\n          \"firstperson_lefthand\"\n        ]\n      }\n    ],\n    \"fallback\": {\n      \"type\": \"minecraft:model\",\n      \"model\": \"manosaba:item/knuckles_inhand\"\n\n    },\n    \"property\": \"minecraft:display_context\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/lancet.json",
+      "pack": "resource",
+      "sha256": "dfacabc97a66a5e60f45cf35f62df25bf174cbc4a3109c4d34faf61754bf41dc",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/lancet\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/items/landmine.json",
@@ -2069,6 +2590,15 @@
         "resource-catalog"
       ],
       "content": "{\r\n  \"model\": {\r\n    \"type\": \"minecraft:model\",\r\n    \"model\": \"manosaba:item/lyza_hat\"\r\n  }\r\n}"
+    },
+    {
+      "path": "assets/manosaba/items/magic_page.json",
+      "pack": "resource",
+      "sha256": "8779a6944423aced5e922f20f0d604abe38097ced8e03d22691a159b8087fe43",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/magic_page\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/items/magnify.json",
@@ -2320,6 +2850,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/profile\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/items/projector.json",
+      "pack": "resource",
+      "sha256": "59803fe3f29c9cdf0e262acb0e13a52553dd7cf4ae030b57c768ed4b13b9a68e",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/projector\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/items/pupgpu33hat.json",
       "pack": "resource",
       "sha256": "8f1983d66d5bbf546d0b92220a1d4494ac0d14fedc74679a151664ec9915cf53",
@@ -2395,6 +2935,15 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/rotten_apple\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/rust_sword.json",
+      "pack": "resource",
+      "sha256": "e3d3914f1e888d84482a2273ab72511e1411a415aa170735b64d4f6ffd427170",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/rust_sword\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/items/scabbard.json",
@@ -2541,6 +3090,7 @@
       "pack": "resource",
       "sha256": "9425fa0df855526e52f40148fd662b11e1c5259be29cf16586840d1c89d5285a",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/shadow_daggers\"\n  }\n}"
@@ -2560,6 +3110,7 @@
       "pack": "resource",
       "sha256": "7340de7a7763781894d559a4d9fe0cea048776be71461eef432cc44efd209334",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/shovel\"\n  }\n}"
@@ -2688,6 +3239,16 @@
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/staff_down\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/items/starless_night.json",
+      "pack": "resource",
+      "sha256": "8b1769f4b64ada793282b901f4f7f527a7799991dd4eaa86920da6d87b8242e5",
+      "roles": [
+        "item-definition",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/starless_night\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/items/steel.json",
       "pack": "resource",
       "sha256": "393fe4a8d080277e7dc108461ee17f30272ea8a6468a39f693de5c2c17964e61",
@@ -2711,6 +3272,7 @@
       "pack": "resource",
       "sha256": "f2e67a8c8f5d23650ed72e37fd4fb40e93910efce5a608ea2d78ec517a0ee9fc",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/syringe\"\n  }\n}"
@@ -2872,6 +3434,7 @@
       "pack": "resource",
       "sha256": "12b299332f097cc92ade4fb8d575855cd8ecdd4101fbf11a3a0bf8d5b51bfd16",
       "roles": [
+        "item-definition",
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/testify\"\n  }\n}"
@@ -2894,6 +3457,24 @@
         "resource-catalog"
       ],
       "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/tiroawhat\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/title_a.json",
+      "pack": "resource",
+      "sha256": "37041f5afddd2d547c7264ea566076a6ad09787669816561453db36d937b6762",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/title_a\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/items/title_b.json",
+      "pack": "resource",
+      "sha256": "af89d0bb60b7f9524aa94b41ba9d31ecbd71923083226d48b41008062cf485cd",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"model\": {\n    \"type\": \"minecraft:model\",\n    \"model\": \"manosaba:item/title_b\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/items/tourniquet.json",
@@ -3083,6 +3664,7 @@
       "pack": "resource",
       "sha256": "2f032fe6e20930af401cd4b41c1bcf43b3030eaf61a78fbdfb4a4c28af6011dd",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/baseball_bat\"\n  }\n}"
@@ -3191,6 +3773,15 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/brick\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/models/item/broken_baseball_bat.json",
+      "pack": "resource",
+      "sha256": "741f56ad8c8b663d1f861220fd19ca9b46047f11f7146edd3600d8d41f240afb",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_baseball_bat\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/broken_branch.json",
       "pack": "resource",
       "sha256": "af661a6c5ccee196d346d13a7daec43c1b91fd7fece608520ff15dd945adcc51",
@@ -3227,6 +3818,15 @@
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_chisel\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/models/item/broken_copper_dagger.json",
+      "pack": "resource",
+      "sha256": "b1cbcee1b82ca04eff84f2dc679d0f6d836b25737fe100e5ced4825ff866856d",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_copper_dagger\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/broken_cue.json",
       "pack": "resource",
       "sha256": "4c9c60f458e05e720b663f0779593fe00b6e99dfe715afd436dd33c8fdc37940",
@@ -3243,6 +3843,15 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_dagger\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/broken_fire_spear.json",
+      "pack": "resource",
+      "sha256": "65500a6b9df4191367a27b5dda75dbd956515ab1c0244107cd95676a78e23037",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/fishing_rod\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_fire_spear\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/broken_fireaxe.json",
@@ -3281,6 +3890,42 @@
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_highlighter\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/models/item/broken_kitchen_knife.json",
+      "pack": "resource",
+      "sha256": "38312035eb10484628ff135537266cc0953e659cd7ba3afcd0568a9c2a43e5ec",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_kitchen_knife\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/broken_kunckles.json",
+      "pack": "resource",
+      "sha256": "87ae16abebd6accf65d80b0f2a832f034bd21f5b4f32f8e8fed24e48cc8f6c09",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/fishing_rod\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_knuckles\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/broken_rust_sword.json",
+      "pack": "resource",
+      "sha256": "1609f4d496eb8d02f943778696c2ce358f36364e046c2b65b733930fc1233424",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_rust_sword\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/broken_shadow_daggers.json",
+      "pack": "resource",
+      "sha256": "6d6a0b2164677cebbb900d298decb1b4a0ddebcc58fc0eb8e4195da3a08c1072",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/fishing_rod\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_shadow_daggers\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/broken_simple_short_spear.json",
       "pack": "resource",
       "sha256": "49ce64577bf2f4e1c3bcfb746e9bd212915c4832b6f6a8be6d4208398f140cb5",
@@ -3317,6 +3962,15 @@
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_wooden_sword\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/models/item/brolen_electric_guitar.json",
+      "pack": "resource",
+      "sha256": "c02c572fb2b5043a9cdd720904b09796e726839c9461f31f185bb6e25a2ce8db",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broken_electric_guitar\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/broom.json",
       "pack": "resource",
       "sha256": "0b73511aaa83140ea3444e7eac569eaa2dc61d0bbc55948d97a35f423943b080",
@@ -3325,6 +3979,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/broom\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/burn_ointment.json",
+      "pack": "resource",
+      "sha256": "01e9dff01f475181db9f80d8057bc294be3d7ee20a764410811f8501279c3494",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/burn_ointment\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/burn_stick.json",
@@ -3421,10 +4085,21 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/collector\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/models/item/conch.json",
+      "pack": "resource",
+      "sha256": "56a6bee9714c8aa6d2a9da2bd11f6668838d82c2202f9d6fb50c1d65887dbc32",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/conch\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/copper_dagger.json",
       "pack": "resource",
       "sha256": "a3eb6c306df28c0dd9c519e4d01cb1acf281c801c428c42353aab641346d23fe",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/copper_dagger\"\n  }\n}"
@@ -3499,6 +4174,16 @@
       "content": "{\r\n  \"parent\": \"minecraft:item/generated\",\r\n  \"textures\": {\r\n    \"layer0\": \"manosaba:item/dandelion_water\"\r\n  }\r\n}"
     },
     {
+      "path": "assets/manosaba/models/item/dark_art.json",
+      "pack": "resource",
+      "sha256": "5beb6ddff040a457578b0a8bac0e5e60377496f65726dbecde3745d099ddfec3",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/dark_art\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/darkened_yourworth.json",
       "pack": "resource",
       "sha256": "8e50eee52daf490c0b268873ffe055be0095f4035c2c406532cb57f0f489e09a",
@@ -3567,6 +4252,36 @@
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/drug_13\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/models/item/duplicator.json",
+      "pack": "resource",
+      "sha256": "c2000954ffcde62a002a0c1f60b647480b281dc2b8040227e9445f71cf229643",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/duplicator\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/dynamic_auxiliary_device.json",
+      "pack": "resource",
+      "sha256": "332811f25064b542f193d9bbf3cd8070c8fd19b2f39411a3691acfd999f43b29",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/dynamic_auxiliary_device\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/echo.json",
+      "pack": "resource",
+      "sha256": "6eb151eb7bc3135f2a21590e8c338af57ea52bb2d68455b2a8e3e31b3bf5013a",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/echo\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/electric_baton.json",
       "pack": "resource",
       "sha256": "77812b6c61f291f1afd35bf6ac43c6fda59cd1653b789bb3134c132a019788ad",
@@ -3581,6 +4296,7 @@
       "pack": "resource",
       "sha256": "c42dfe35116c59d04d933127f9c119f904523bffd6421c883db57022e2260f5d",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/electric_guitar\"\n  }\n}"
@@ -3619,6 +4335,7 @@
       "pack": "resource",
       "sha256": "0017a4a6869f6cc2c8362102a98d99820239d974580b99a58c9e069a539b0981",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/eternal_night\"\n  }\n}"
@@ -3660,6 +4377,16 @@
         "resource-catalog"
       ],
       "content": "{\n\t\"format_version\": \"1.21.6\",\n\t\"credit\": \"Made with Blockbench\",\n\t\"texture_size\": [64, 64],\n\t\"textures\": {\n\t\t\"0\": \"manosaba:item/fence\",\n\t\t\"particle\": \"manosaba:item/fence\"\n\t},\n\t\"elements\": [\n\t\t{\n\t\t\t\"from\": [23, 0, 6.99219],\n\t\t\t\"to\": [25, 20, 8.99219],\n\t\t\t\"rotation\": {\"angle\": 0, \"axis\": \"y\", \"origin\": [23, 0, 6.99219]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [1, 4, 1.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [1, 4, 0.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [0, 4, 0.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [2, 4, 1.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [4.5, 5.25, 4, 4.75], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [5, 4.75, 4.5, 5.25], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [-7.625, 5.175, 7.21719],\n\t\t\t\"to\": [23, 6.825, 8.81719],\n\t\t\t\"rotation\": {\"angle\": 0, \"axis\": \"y\", \"origin\": [23, 5, 6.99219]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [0, 2.5, 7.75, 3], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [5, 4, 5.5, 4.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [0, 2, 7.75, 2.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [5, 4.5, 5.5, 5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [0, 3, 7.75, 3.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [7.75, 3.5, 0, 4], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [-7.625, 15.175, 7.21719],\n\t\t\t\"to\": [23, 16.825, 8.81719],\n\t\t\t\"rotation\": {\"angle\": 0, \"axis\": \"y\", \"origin\": [23, 15, 6.99219]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [0, 0.5, 7.75, 1], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [3, 4.75, 3.5, 5.25], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [0, 0, 7.75, 0.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [3.5, 4.75, 4, 5.25], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [0, 1, 7.75, 1.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [7.75, 1.5, 0, 2], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [23, 20, 7.49219],\n\t\t\t\"to\": [25, 22, 8.49219],\n\t\t\t\"rotation\": {\"angle\": 0, \"axis\": \"y\", \"origin\": [23, 7, 7.49219]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [5, 5, 5.5, 5.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [5.5, 5.5, 5.75, 6], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [3, 5.25, 3.5, 5.75], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [2.5, 5.75, 2.75, 6.25], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [3.25, 6, 2.75, 5.75], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [5.5, 5.75, 5, 6], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [23.96256, 19.30239, 7.50391],\n\t\t\t\"to\": [25.96256, 22.30239, 8.50391],\n\t\t\t\"rotation\": {\"angle\": -32.5, \"axis\": \"z\", \"origin\": [24.96256, 20.80239, 8.50391]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [2, 4, 2.5, 4.75], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [3.5, 5.25, 3.75, 6], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [2.5, 4, 3, 4.75], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [3.75, 5.25, 4, 6], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [3, 5.75, 2.5, 5.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [6, 4, 5.5, 4.25], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [23.93238, 20.68533, 7.49609],\n\t\t\t\"to\": [25.93238, 23.68533, 8.49609],\n\t\t\t\"rotation\": {\"angle\": 35, \"axis\": \"z\", \"origin\": [24.93238, 22.18533, 8.49609]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [4, 4, 4.5, 4.75], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [4.5, 5.25, 4.75, 6], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [4.5, 4, 5, 4.75], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [4.75, 5.25, 5, 6], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [6, 5, 5.5, 4.75], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [5.5, 5.5, 5, 5.75], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [22.03744, 19.30239, 7.49609],\n\t\t\t\"to\": [24.03744, 22.30239, 8.49609],\n\t\t\t\"rotation\": {\"angle\": 32.5, \"axis\": \"z\", \"origin\": [23.03744, 20.80239, 8.49609]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [3, 4, 3.5, 4.75], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [4, 5.25, 4.25, 6], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [3.5, 4, 4, 4.75], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [4.25, 5.25, 4.5, 6], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [6, 4.5, 5.5, 4.25], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [6, 4.5, 5.5, 4.75], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [22.06762, 20.68533, 7.5],\n\t\t\t\"to\": [24.06762, 23.68533, 8.5],\n\t\t\t\"rotation\": {\"angle\": -35, \"axis\": \"z\", \"origin\": [23.06762, 22.18533, 8.5]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [2, 4.75, 2.5, 5.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [2, 5.5, 2.25, 6.25], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [2.5, 4.75, 3, 5.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [2.25, 5.5, 2.5, 6.25], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [6, 5.25, 5.5, 5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [6, 5.25, 5.5, 5.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [23.3266, 23.46263, 7.50391],\n\t\t\t\"to\": [24.6016, 24.73763, 8.50391],\n\t\t\t\"rotation\": {\"angle\": -45, \"axis\": \"z\", \"origin\": [23.8266, 23.98763, 8.50391]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [3.25, 5.75, 3.5, 6], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [5.75, 5.5, 6, 5.75], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [5.75, 5.75, 6, 6], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [2.75, 6, 3, 6.25], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [3.25, 6.25, 3, 6], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [3.5, 6, 3.25, 6.25], \"texture\": \"#0\"}\n\t\t\t}\n\t\t}\n\t]\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/fire_spear.json",
+      "pack": "resource",
+      "sha256": "21d7c95899ddca03c7e2315e41fdff7c6b75179524ea68957d912c37dc31e200",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/fishing_rod\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/fire_spear\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/fireaxe.json",
@@ -3861,6 +4588,16 @@
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/katana\"\n  }\n}"
     },
     {
+      "path": "assets/manosaba/models/item/kikai_no_tsubasa.json",
+      "pack": "resource",
+      "sha256": "9b01965f26239442a69cd4ddcb521298b76d314be00b1d1d95509ab2ce7f2517",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/kikai_no_tsubasa\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/killer_trakcer.json",
       "pack": "resource",
       "sha256": "c7350b808bef7d8d9dca367662402342ab4d8acc45a6222c7f1e4753eb3df7fa",
@@ -3875,9 +4612,40 @@
       "pack": "resource",
       "sha256": "0e56ba6924968a89e5de60e073dcc6c646c1a9d92c4e468015b09531039f2a97",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/kitchen_knife\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/knuckles.json",
+      "pack": "resource",
+      "sha256": "37c992301edd3ffff837b0d04f7119e6be3f9771f67c8d4eafa5f5f204eb6028",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/fishing_rod\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/kunckles\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/knuckles_inhand.json",
+      "pack": "resource",
+      "sha256": "eca8076694a0b7b565f70c4aed546ae075f9b8be75a5ffe4400a0889e3809578",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/kunckles\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/lancet.json",
+      "pack": "resource",
+      "sha256": "79b58e41178570cb5176d143b406c756a4f73bb23bceb5e0ca9d8a134b6c2d61",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/lancet\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/landmine.json",
@@ -3953,6 +4721,15 @@
         "resource-catalog"
       ],
       "content": "{\n\t\"format_version\": \"1.21.11\",\n\t\"credit\": \"Made with Blockbench\",\n\t\"texture_size\": [32, 32],\n\t\"textures\": {\n\t\t\"0\": \"manosaba:item/lyza_hat\",\n\t\t\"particle\": \"manosaba:item/lyza_hat\"\n\t},\n\t\"elements\": [\n\t\t{\n\t\t\t\"from\": [-5, 0, 3],\n\t\t\t\"to\": [0, 2, 5],\n\t\t\t\"rotation\": {\"angle\": -42.5, \"axis\": \"z\", \"origin\": [0, 0, 3]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [5.5, 3, 8, 4], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [5.5, 9, 6.5, 10], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [5.5, 4, 8, 5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [6.5, 9, 7.5, 10], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [8, 6, 5.5, 5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [8, 6, 5.5, 7], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [0, 0, 3],\n\t\t\t\"to\": [2, 4.25, 5],\n\t\t\t\"rotation\": {\"angle\": -32.5, \"axis\": \"x\", \"origin\": [0, 0, 3]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [4.5, 6.5, 5.5, 8.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [0, 7, 1, 9], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [1, 7, 2, 9], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [2, 7, 3, 9], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [8.5, 10, 7.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [9.5, 9, 8.5, 10], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [0, 0, 4.3],\n\t\t\t\"to\": [2, 4.25, 6.3],\n\t\t\t\"rotation\": {\"angle\": 40, \"axis\": \"x\", \"origin\": [0, 0, 4.3]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [3, 7, 4, 9], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [5.5, 7, 6.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [6.5, 7, 7.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [7.5, 7, 8.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10.5, 5.5, 9.5, 4.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [10.5, 5.5, 9.5, 6.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [-0.575, 0.325, 3.3],\n\t\t\t\"to\": [1.425, 7.25, 6.65],\n\t\t\t\"rotation\": {\"angle\": 12.5, \"axis\": \"z\", \"origin\": [-0.575, 3, 3.3]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [1.5, 3.5, 2.5, 7], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [0, 0, 1.5, 3.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [2.5, 3.5, 3.5, 7], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [1.5, 0, 3, 3.5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [9.5, 9, 8.5, 7.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [1, 9, 0, 10.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [-0.675, 2.325, 2.775],\n\t\t\t\"to\": [0.725, 8.1, 4.725],\n\t\t\t\"rotation\": {\"angle\": -17.5, \"axis\": \"x\", \"origin\": [-1.275, 5, 2.775]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [8, 4, 8.5, 7], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [4.5, 3.5, 5.5, 6.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [9, 4.5, 9.5, 7.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [5.5, 0, 6.5, 3], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10.5, 2, 10, 1], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [10.5, 2, 10, 3], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [-1.49487, 7.05811, 3.99234],\n\t\t\t\"to\": [0.50513, 13.98311, 7.21734],\n\t\t\t\"rotation\": {\"angle\": 15, \"axis\": \"x\", \"origin\": [-1.49487, 9.73311, 3.99234]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [3.5, 3.5, 4.5, 7], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [3, 0, 4.5, 3.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [4.5, 0, 5.5, 3.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [0, 3.5, 1.5, 7], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10, 1.5, 9, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [2, 9, 1, 10.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [-0.69487, 7.62843, 7.23245],\n\t\t\t\"to\": [0.50513, 11.92843, 8.35745],\n\t\t\t\"rotation\": {\"angle\": 32.5, \"axis\": \"x\", \"origin\": [-0.69487, 10.30343, 5.13245]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [4, 7, 4.5, 10.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [8.5, 4, 9, 7.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [4.5, 8.5, 5, 12], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [3.61622, 10.03579, 4.17872, 12.18579], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10.5, 3.5, 10, 3], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [10.5, 3.5, 10, 4], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [-2.02644, 12.50732, 4.98243],\n\t\t\t\"to\": [-0.02644, 15.90732, 8.20743],\n\t\t\t\"rotation\": {\"angle\": 12.5, \"axis\": \"z\", \"origin\": [-2.02644, 15.18232, 4.98243]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [9, 1.5, 10, 3], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [6.5, 0, 8, 1.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [2, 9, 3, 10.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [6.5, 1.5, 8, 3], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [4, 10.5, 3, 9], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [10, 3, 9, 4.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [-0.6, 1.1, 2.525],\n\t\t\t\"to\": [1.075, 5.2, 3.725],\n\t\t\t\"rotation\": {\"angle\": -15, \"axis\": \"x\", \"origin\": [-0.925, 3, 2.525]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [8, 0, 9, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [9.5, 6.5, 10, 8.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [8, 2, 9, 4], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [9.5, 8.5, 10, 10.5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [11, 0.5, 10, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [11, 0.5, 10, 1], \"texture\": \"#0\"}\n\t\t\t}\n\t\t}\n\t],\n\t\"gui_light\": \"front\",\n\t\"display\": {\n\t\t\"thirdperson_righthand\": {\n\t\t\t\"translation\": [0.5, 0, 0],\n\t\t\t\"scale\": [0.1, 0.1, 0.1]\n\t\t},\n\t\t\"thirdperson_lefthand\": {\n\t\t\t\"translation\": [-1.5, 0, 0],\n\t\t\t\"scale\": [0.1, 0.1, 0.1]\n\t\t},\n\t\t\"firstperson_righthand\": {\n\t\t\t\"translation\": [9.75, 0, 0]\n\t\t},\n\t\t\"firstperson_lefthand\": {\n\t\t\t\"translation\": [-4.75, 0, 0]\n\t\t},\n\t\t\"ground\": {\n\t\t\t\"rotation\": [0, -180, 1],\n\t\t\t\"translation\": [-9, 5.25, 0]\n\t\t},\n\t\t\"gui\": {\n\t\t\t\"rotation\": [-90, -42.5, -90],\n\t\t\t\"translation\": [-1.25, 1.5, 0]\n\t\t},\n\t\t\"head\": {\n\t\t\t\"rotation\": [12.87, 1.96, 10.53],\n\t\t\t\"translation\": [-0.25, 8.25, 1.75]\n\t\t},\n\t\t\"fixed\": {\n\t\t\t\"rotation\": [85.53, -47.92, 86.66],\n\t\t\t\"translation\": [-1.75, -1.25, 9]\n\t\t}\n\t}\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/magic_page.json",
+      "pack": "resource",
+      "sha256": "44786d6bc05cbcd6b35ca5b45798e8e6ceba35630e64f61275a7c3f6cf6483d8",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/magic_page\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/magnify.json",
@@ -4117,6 +4894,15 @@
       "content": "{\n\t\"format_version\": \"1.21.6\",\n\t\"credit\": \"Made with Blockbench\",\n\t\"texture_size\": [64, 64],\n\t\"textures\": {\n\t\t\"0\": \"manosaba:item/paintwheel\"\n\t},\n\t\"elements\": [\n\t\t{\n\t\t\t\"from\": [10.32128, 0, 11.01277],\n\t\t\t\"to\": [18.32128, 1, 15.16902],\n\t\t\t\"rotation\": {\"angle\": 0, \"axis\": \"y\", \"origin\": [17.32128, 0.5, 13.01277]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [11.5, 9, 15.5, 9.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [13, 6.5, 15, 7], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [11.5, 9.5, 15.5, 10], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [13, 7, 15, 7.5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [11.5, 11, 7.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [13.5, 0, 9.5, 2], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [3, 0, 6],\n\t\t\t\"to\": [8, 1, 16],\n\t\t\t\"rotation\": {\"angle\": 25, \"axis\": \"y\", \"origin\": [7, 0.5, 7]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [12, 7.5, 14.5, 8], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [9.5, 4, 14.5, 4.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [1.5, 12.5, 4, 13], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [9.5, 4.5, 14.5, 5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [2.5, 5, 0, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [5, 0, 2.5, 5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [2.56818, 0, 8.21718],\n\t\t\t\"to\": [4.56818, 1, 11.21718],\n\t\t\t\"rotation\": {\"angle\": -30, \"axis\": \"y\", \"origin\": [3.56818, 0.5, 8.71718]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [14.5, 0, 15.5, 0.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [13.5, 10, 15, 10.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [14.5, 0.5, 15.5, 1], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [13.5, 10.5, 15, 11], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [7.5, 11, 6.5, 9.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [2.5, 10, 1.5, 11.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [1.24781, 0, 10.49993],\n\t\t\t\"to\": [3.24781, 1, 13.49993],\n\t\t\t\"rotation\": {\"angle\": -7.5, \"axis\": \"y\", \"origin\": [2.24781, 0.5, 11.99993]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [1, 14.5, 2, 15], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [13.5, 12, 15, 12.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [14.5, 1, 15.5, 1.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [13.5, 12.5, 15, 13], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [13, 7.5, 12, 6], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [12, 12, 11, 13.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [1.51329, 0, 12.92409],\n\t\t\t\"to\": [4.30236, 1, 15.92409],\n\t\t\t\"rotation\": {\"angle\": 20, \"axis\": \"y\", \"origin\": [2.51329, 0.5, 14.42409]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [3, 14, 4.5, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [4.5, 14, 6, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [6, 14, 7.5, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [7.5, 14, 9, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [1.5, 11.5, 0, 10], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [8, 11, 6.5, 12.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [2.79313, 0, 15.25692],\n\t\t\t\"to\": [5.58219, 1, 18.25692],\n\t\t\t\"rotation\": {\"angle\": 37.5, \"axis\": \"y\", \"origin\": [3.79313, 0.5, 16.75692]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [14, 8, 15.5, 8.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [14, 8.5, 15.5, 9], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [9, 14, 10.5, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [10.5, 14, 12, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [9.5, 12.5, 8, 11], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [11, 11, 9.5, 12.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [4.0938, 0, 16.90408],\n\t\t\t\"to\": [7.0938, 1, 18.90408],\n\t\t\t\"rotation\": {\"angle\": -12.5, \"axis\": \"y\", \"origin\": [5.5938, 0.5, 17.90408]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [12, 14, 13.5, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [14.5, 1.5, 15.5, 2], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [14, 13, 15.5, 13.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [2, 14.5, 3, 15], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [13.5, 13, 12, 12], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [1.5, 12.5, 0, 13.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.99696, 0, 9.00598],\n\t\t\t\"to\": [10.99696, 1, 18.52552],\n\t\t\t\"rotation\": {\"angle\": 35, \"axis\": \"y\", \"origin\": [7.49696, 0.5, 17.52552]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [4, 12.5, 6.5, 13], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [9.5, 5, 14.5, 5.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [6.5, 12.5, 9, 13], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [9.5, 5.5, 14.5, 6], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [2.5, 10, 0, 5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [7.5, 0, 5, 5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [6.99696, 1, 9.00598],\n\t\t\t\"to\": [8.99696, 1.47656, 10.52552],\n\t\t\t\"rotation\": {\"angle\": 35, \"axis\": \"y\", \"origin\": [7.49696, 0.5, 17.52552]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [14.5, 2, 15.5, 2.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [14.5, 2.5, 15.5, 3], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [3, 14.5, 4, 15], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [4, 14.5, 5, 15], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [13, 14, 12, 13], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [14, 13, 13, 14], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.45571, 1, 8.12253],\n\t\t\t\"to\": [7.45571, 1.47656, 9.64207],\n\t\t\t\"rotation\": {\"angle\": 10, \"axis\": \"y\", \"origin\": [6.45571, 1.23828, 8.8823]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [14.5, 4, 15.5, 4.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [14.5, 4.5, 15.5, 5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [5, 14.5, 6, 15], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [14.5, 5, 15.5, 5.5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [1, 14.5, 0, 13.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [14.5, 0, 13.5, 1], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [8.91274, 1, 7.36472],\n\t\t\t\"to\": [10.91274, 1.47656, 8.88425],\n\t\t\t\"rotation\": {\"angle\": -5, \"axis\": \"y\", \"origin\": [9.91274, 1.23828, 8.12449]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [14.5, 5.5, 15.5, 6], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [6, 14.5, 7, 15], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [7, 14.5, 8, 15], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [14.5, 7.5, 15.5, 8], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [2, 14.5, 1, 13.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [14.5, 1, 13.5, 2], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [12.91274, 1, 8.36472],\n\t\t\t\"to\": [14.91274, 1.47656, 9.88425],\n\t\t\t\"rotation\": {\"angle\": -22.5, \"axis\": \"y\", \"origin\": [12.91274, 1.23828, 8.12449]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [8, 14.5, 9, 15], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [9, 14.5, 10, 15], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [10, 14.5, 11, 15], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [11, 14.5, 12, 15], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [3, 14.5, 2, 13.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [14.5, 2, 13.5, 3], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [14.85654, 1, 10.51904],\n\t\t\t\"to\": [16.85654, 1.47656, 12.03858],\n\t\t\t\"rotation\": {\"angle\": -35, \"axis\": \"y\", \"origin\": [12.68857, 1.23828, 11.27881]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [11, 13.5, 12, 14], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [13.5, 14, 14.5, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [14, 13.5, 15, 14], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [0, 14.5, 1, 15], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10, 13.5, 9, 12.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [11, 12.5, 10, 13.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [9.69755, 0, 14.82577],\n\t\t\t\"to\": [14.69755, 1, 16.82577],\n\t\t\t\"rotation\": {\"angle\": -5, \"axis\": \"y\", \"origin\": [11.19755, 0.5, 15.82577]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [1.5, 13, 4, 13.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [12, 14.5, 13, 15], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [4, 13, 6.5, 13.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [13, 14.5, 14, 15], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [12, 7, 9.5, 6], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [12, 7, 9.5, 8], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [13.96584, 0, 14.54738],\n\t\t\t\"to\": [18.19631, 1, 16.54738],\n\t\t\t\"rotation\": {\"angle\": 27.5, \"axis\": \"y\", \"origin\": [15.46584, 0.5, 15.54738]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [3, 13.5, 5, 14], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [14, 14.5, 15, 15], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [13.5, 3, 15.5, 3.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [14.5, 14, 15.5, 14.5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [6.5, 12.5, 4.5, 11.5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [13.5, 10, 11.5, 11], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [7.43769, 0, 5.77917],\n\t\t\t\"to\": [12.43769, 1, 14.77917],\n\t\t\t\"rotation\": {\"angle\": -2.5, \"axis\": \"y\", \"origin\": [9.93769, 0.5, 6.77917]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [13, 6, 15.5, 6.5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [9.5, 8, 14, 8.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [6.5, 13, 9, 13.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [9.5, 8.5, 14, 9], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [5, 9.5, 2.5, 5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [7.5, 5, 5, 9.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [11.96069, 0, 6.00706],\n\t\t\t\"to\": [15.96069, 1, 15.00706],\n\t\t\t\"rotation\": {\"angle\": -27.5, \"axis\": \"y\", \"origin\": [12.46069, 0.5, 7.00706]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [13.5, 3.5, 15.5, 4], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [11, 11, 15.5, 11.5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [5, 13.5, 7, 14], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [0, 11.5, 4.5, 12], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [9.5, 4.5, 7.5, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [9.5, 4.5, 7.5, 9], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [9.35497, 0, 7.94805],\n\t\t\t\"to\": [17.35497, 1, 11.94805],\n\t\t\t\"rotation\": {\"angle\": 35, \"axis\": \"y\", \"origin\": [16.35497, 0.5, 9.94805]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [11, 11.5, 15, 12], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [7, 13.5, 9, 14], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [0, 12, 4, 12.5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [9, 13.5, 11, 14], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [13.5, 4, 9.5, 2], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [6.5, 9.5, 2.5, 11.5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t}\n\t],\n\t\"groups\": [\n\t\t{\n\t\t\t\"name\": \"cube\",\n\t\t\t\"origin\": [17.32128, 0.5, 13.01277],\n\t\t\t\"color\": 0,\n\t\t\t\"children\": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]\n\t\t}\n\t]\n}"
     },
     {
+      "path": "assets/manosaba/models/item/palette.json",
+      "pack": "resource",
+      "sha256": "750630eefb957f662ce55175d728720369ef538f238bc8b9d0ffb0465830d05d",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/palette\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/parchment.json",
       "pack": "resource",
       "sha256": "86225be6465950f3f44da0bd14110531bc6d9f8d6a097e98f3219bc89f25589a",
@@ -4176,12 +4962,12 @@
     {
       "path": "assets/manosaba/models/item/pike.json",
       "pack": "resource",
-      "sha256": "b4b61912daf286097805b9052e6daaf370e32d6fb970ef53c57c6b88c1e35ba1",
+      "sha256": "1a572af320563aef2b62377026db26de5e63659b94f4f398ce2b9f7aa4ea60e1",
       "roles": [
         "item-model",
         "resource-catalog"
       ],
-      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/pike\"\n  }\n}"
+      "content": "{\n  \"parent\": \"minecraft:item/fishing_rod\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/pike\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/prison_warden.json",
@@ -4201,6 +4987,16 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/profile\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/projector.json",
+      "pack": "resource",
+      "sha256": "5e53aab2820bf390cf7d66402ebdcdb34498c6b2cf9677eaaafdb8df12530428",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\r\n  \"parent\": \"minecraft:item/generated\",\r\n  \"textures\": {\r\n    \"layer0\": \"manosaba:item/projector\"\r\n  }\r\n}"
     },
     {
       "path": "assets/manosaba/models/item/pupgpu33hat.json",
@@ -4298,6 +5094,15 @@
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/rotten_apple\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/rust_sword.json",
+      "pack": "resource",
+      "sha256": "983067666c2b6f584b6158a7b6954c71f62791cde2c3817623b4e2e90ede01ec",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/rust_sword\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/sbookstack.json",
@@ -4451,11 +5256,12 @@
     {
       "path": "assets/manosaba/models/item/shadow_daggers.json",
       "pack": "resource",
-      "sha256": "032c7d38323fcc8789a3cac4ceadef913988a0e930f53339553b7c9fd7b3abc8",
+      "sha256": "813f8802cdd4081ac0a92031da9c73978ca88729de4361b1a45218e2681671af",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
-      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/shadow_daggers\"\n  }\n}"
+      "content": "{\n  \"parent\": \"minecraft:item/fishing_rod\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/shadow_daggers\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/shield.json",
@@ -4472,6 +5278,7 @@
       "pack": "resource",
       "sha256": "5e21fafcd1c3d373887b5de94d58e7b66cd9a938214a5bc52af34de01c5e4322",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/shovel\"\n  }\n}"
@@ -4619,6 +5426,16 @@
       "content": "{\n\t\"format_version\": \"1.21.6\",\n\t\"credit\": \"Made with Blockbench\",\n\t\"texture_size\": [64, 64],\n\t\"textures\": {\n\t\t\"1\": \"manosaba:item/staff\"\n\t},\n\t\"elements\": [\n\t\t{\n\t\t\t\"from\": [7, 0, 7],\n\t\t\t\"to\": [9, 32, 9],\n\t\t\t\"rotation\": {\"angle\": 0, \"axis\": \"y\", \"origin\": [7, 0, 7]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [0, 0, 1, 16], \"texture\": \"#1\"},\n\t\t\t\t\"east\": {\"uv\": [1, 0, 2, 16], \"texture\": \"#1\"},\n\t\t\t\t\"south\": {\"uv\": [2, 0, 3, 16], \"texture\": \"#1\"},\n\t\t\t\t\"west\": {\"uv\": [3, 0, 4, 16], \"texture\": \"#1\"},\n\t\t\t\t\"up\": {\"uv\": [9, 7.5, 8, 6.5], \"texture\": \"#1\"},\n\t\t\t\t\"down\": {\"uv\": [9, 7.5, 8, 8.5], \"texture\": \"#1\"}\n\t\t\t}\n\t\t}\n\t]\n}"
     },
     {
+      "path": "assets/manosaba/models/item/starless_night.json",
+      "pack": "resource",
+      "sha256": "307b1c6c6ff9f32f412ac743db94c4cc624d9ec9fb194dc46c61191630edbc05",
+      "roles": [
+        "item-model",
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/starless_night\"\n  }\n}"
+    },
+    {
       "path": "assets/manosaba/models/item/steel.json",
       "pack": "resource",
       "sha256": "223557fbc3316e6e43f2f33b0bf2e9f239c43adceb881975d9d5eff260f9cd71",
@@ -4642,6 +5459,7 @@
       "pack": "resource",
       "sha256": "da50cf81f40f104501cb394a5d3f6529732996f1945fe7ebd68d4cdd29b3ce05",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/syringe\"\n  }\n}"
@@ -4803,6 +5621,7 @@
       "pack": "resource",
       "sha256": "2370faa9eca4af7cca1e38d5d9ade856fa8ccfee31561c822b561b2baf87dcb4",
       "roles": [
+        "item-model",
         "resource-catalog"
       ],
       "content": "{\n  \"parent\": \"minecraft:item/handheld\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/testify\"\n  }\n}"
@@ -4825,6 +5644,24 @@
         "resource-catalog"
       ],
       "content": "{\n\t\"format_version\": \"1.21.6\",\n\t\"credit\": \"Made with Blockbench\",\n\t\"textures\": {\n\t\t\"0\": \"manosaba:item/tiroawhat\",\n\t\t\"particle\": \"manosaba:item/tiroawhat\"\n\t},\n\t\"elements\": [\n\t\t{\n\t\t\t\"from\": [5, 4, 7],\n\t\t\t\"to\": [5, 6, 9],\n\t\t\t\"rotation\": {\"angle\": 25, \"axis\": \"z\", \"origin\": [5, 5, 8]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [4, 0, 6, 2], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [4, 2, 6, 4], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [0, 2, 0, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.00091, 2.18781, 7],\n\t\t\t\"to\": [5.00091, 4.18781, 9],\n\t\t\t\"rotation\": {\"angle\": -25, \"axis\": \"z\", \"origin\": [5.00091, 3.18781, 8]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [4, 4, 6, 6], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [0, 5, 2, 7], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [0, 2, 0, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [4.00091, 3.18781, 7],\n\t\t\t\"to\": [6.00091, 5.18781, 7],\n\t\t\t\"rotation\": {\"angle\": -40, \"axis\": \"y\", \"origin\": [5.00091, 4.18781, 7]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [2, 5, 4, 7], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [6, 0, 8, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [2, 0, 0, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [2, 0, 0, 0], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [4.00091, 3.18781, 9],\n\t\t\t\"to\": [6.00091, 5.18781, 9],\n\t\t\t\"rotation\": {\"angle\": 37.5, \"axis\": \"y\", \"origin\": [5.00091, 4.18781, 9]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [0, 7, 2, 9], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [2, 7, 4, 9], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [2, 0, 0, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [2, 0, 0, 0], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [4.30091, 3.41281, 7.475],\n\t\t\t\"to\": [6.00091, 4.96281, 7.475],\n\t\t\t\"rotation\": {\"angle\": -40, \"axis\": \"y\", \"origin\": [5.00091, 4.18781, 7.475]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [6, 2, 8, 4], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [4, 6, 6, 8], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [2, 0, 0, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [2, 0, 0, 0], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.27591, 3.41281, 7.65],\n\t\t\t\"to\": [5.27591, 4.96281, 9.35],\n\t\t\t\"rotation\": {\"angle\": -40, \"axis\": \"y\", \"origin\": [5.27591, 4.18781, 8.35]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [6, 4, 8, 6], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [6, 6, 8, 8], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [0, 2, 0, 0], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [0, 0, 0, 2], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [4.95, 5.375, 7.4],\n\t\t\t\"to\": [5.55, 6.375, 8.275],\n\t\t\t\"rotation\": {\"angle\": 22.5, \"axis\": \"z\", \"origin\": [4.7, 5.375, 7.4]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [11, 5, 13, 7], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [12, 7, 14, 9], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [13, 5, 11, 7], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [11, 7, 12, 9], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [13, 11, 11, 9], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [9, 4, 8, 5], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [4.4026, 5.17498, 7.29609],\n\t\t\t\"to\": [5.8026, 5.72498, 8.37109],\n\t\t\t\"rotation\": {\"angle\": -27.5, \"axis\": \"z\", \"origin\": [5.1026, 5.44998, 7.63359]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [13, 0, 14, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [8, 5, 9, 6], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [13, 0, 14, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [8, 6, 9, 7], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [8, 9, 7, 8], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [9, 7, 8, 8], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.2, 6.65, 7.4],\n\t\t\t\"to\": [5.7, 7.65, 8.275],\n\t\t\t\"rotation\": {\"angle\": 35, \"axis\": \"z\", \"origin\": [4.9, 6.65, 7.4]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [11, 1, 13, 3], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [12, 7, 14, 9], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [13, 3, 11, 5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [11, 7, 12, 9], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [13, 11, 11, 9], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [11, 2, 10, 3], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.15, 6.675, 7.3],\n\t\t\t\"to\": [5.5, 7.3, 8.375],\n\t\t\t\"rotation\": {\"angle\": 17.5, \"axis\": \"z\", \"origin\": [4.3526, 7.625, 7.6375]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [14, 0, 15, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [7, 9, 8, 10], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [14, 0, 15, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [8, 9, 9, 10], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10, 9, 9, 8], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [10, 9, 9, 10], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [4.5776, 6.72498, 7.29609],\n\t\t\t\"to\": [5.8026, 7.12498, 8.37109],\n\t\t\t\"rotation\": {\"angle\": -15, \"axis\": \"z\", \"origin\": [5.1026, 6.84998, 7.63359]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [13, 0, 14, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [4, 9, 5, 10], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [13, 0, 14, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [5, 9, 6, 10], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10, 6, 9, 5], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [7, 9, 6, 10], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.275, 7.75, 7.4],\n\t\t\t\"to\": [5.775, 8.5, 8.275],\n\t\t\t\"rotation\": {\"angle\": 35, \"axis\": \"z\", \"origin\": [4.975, 7.75, 7.4]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [11, 3, 13, 5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [12, 7, 14, 9], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [13, 1, 11, 3], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [12, 7, 11, 9], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [13, 11, 11, 9], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [2, 11, 1, 12], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.35, 7.775, 7.3],\n\t\t\t\"to\": [5.7, 8.4, 8.375],\n\t\t\t\"rotation\": {\"angle\": 12.5, \"axis\": \"z\", \"origin\": [4.5526, 8.725, 7.6375]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [14, 0, 15, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [10, 6, 11, 7], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [14, 0, 15, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [10, 7, 11, 8], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [9, 11, 8, 10], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [11, 8, 10, 9], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.2776, 7.82498, 7.29609],\n\t\t\t\"to\": [5.8026, 8.22498, 8.37109],\n\t\t\t\"rotation\": {\"angle\": -15, \"axis\": \"z\", \"origin\": [5.1026, 7.94998, 7.63359]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [13, 0, 14, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [10, 3, 11, 4], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [13, 0, 14, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [10, 4, 11, 5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [6, 11, 5, 10], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [11, 5, 10, 6], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.1, 5.275, 7.3],\n\t\t\t\"to\": [5.5, 6.225, 8.375],\n\t\t\t\"rotation\": {\"angle\": 5, \"axis\": \"z\", \"origin\": [4.3526, 6.225, 7.6375]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [14, 0, 15, 2], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [0, 9, 1, 10], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [14, 0, 15, 2], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [1, 9, 2, 10], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10, 2, 9, 1], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [3, 9, 2, 10], \"texture\": \"#0\"}\n\t\t\t}\n\t\t},\n\t\t{\n\t\t\t\"from\": [5.48779, 2.85938, 7.85],\n\t\t\t\"to\": [5.88779, 8.28438, 8.275],\n\t\t\t\"rotation\": {\"angle\": 0, \"axis\": \"z\", \"origin\": [5.68779, 6.33438, 7.9375]},\n\t\t\t\"faces\": {\n\t\t\t\t\"north\": {\"uv\": [0, 0, 1, 5], \"texture\": \"#0\"},\n\t\t\t\t\"east\": {\"uv\": [1, 0, 2, 5], \"texture\": \"#0\"},\n\t\t\t\t\"south\": {\"uv\": [2, 0, 3, 5], \"texture\": \"#0\"},\n\t\t\t\t\"west\": {\"uv\": [3, 0, 4, 5], \"texture\": \"#0\"},\n\t\t\t\t\"up\": {\"uv\": [10, 3, 9, 2], \"texture\": \"#0\"},\n\t\t\t\t\"down\": {\"uv\": [4, 9, 3, 10], \"texture\": \"#0\"}\n\t\t\t}\n\t\t}\n\t],\n\t\"display\": {\n\t\t\"head\": {\n\t\t\t\"translation\": [-1.5, 6, -2.5],\n\t\t\t\"scale\": [2, 2, 2]\n\t\t}\n\t}\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/title_a.json",
+      "pack": "resource",
+      "sha256": "34e4225645e8cd95e0162e4321973a694ae99776cca26bb6cbe157e560fb6f80",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/title_a\"\n  }\n}"
+    },
+    {
+      "path": "assets/manosaba/models/item/title_b.json",
+      "pack": "resource",
+      "sha256": "e5da43e9019112888a024ef6964eca72405b5e0f404e3963497adb22e6ecee25",
+      "roles": [
+        "resource-catalog"
+      ],
+      "content": "{\n  \"parent\": \"minecraft:item/generated\",\n  \"textures\": {\n    \"layer0\": \"manosaba:item/title_b\"\n  }\n}"
     },
     {
       "path": "assets/manosaba/models/item/tourniquet.json",

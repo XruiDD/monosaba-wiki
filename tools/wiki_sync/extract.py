@@ -23,9 +23,9 @@ from .common import (
 )
 
 
-PROP_NAMESPACE_RE = re.compile(r"^(?:general_props|props(?:_.+)?)$")
+PROP_NAMESPACE_RE = re.compile(r"^(?:food|general_props|props(?:_.+)?)$")
 ITEM_COMMAND_RE = re.compile(
-    r"(?:^|\s)(?:give\s+\S+|item\s+replace\s+.+?\s+with)\s+"
+    r"(?:^|\s)\$?(?:give\s+\S+|item\s+replace\s+.+?\s+with)\s+"
     r"(?P<item>(?:[a-z0-9_.-]+:)?[a-z0-9_./-]+)\s*(?P<bracket>\[)",
     re.IGNORECASE,
 )
@@ -89,7 +89,7 @@ def extract_item_commands(path: Path, data_root: Path, registry: SourceRegistry,
     records: list[dict] = []
     for index, match in enumerate(ITEM_COMMAND_RE.finditer(text)):
         component_block, component_end = balanced_value(text, match.start("bracket"))
-        components = parse_snbt_map(component_block)
+        components = parse_snbt_map(component_block, "=")
         command_end = text.find("\n", component_end)
         if command_end < 0:
             command_end = len(text)
@@ -136,7 +136,39 @@ def extract_prop_items(datapack: Path, registry: SourceRegistry) -> list[dict]:
             if not root.exists():
                 continue
             for path in sorted(root.rglob("*.mcfunction")):
-                records.extend(extract_item_commands(path, data_root, registry, kind))
+                commands = extract_item_commands(path, data_root, registry, kind)
+                if path.stem == "ceremonial_give_macro":
+                    caller = path.with_name("ceremonial_give.mcfunction")
+                    source = registry.add(caller, "item:cooldown")
+                    cooldowns = re.findall(r"ready matches ([.\d]+).*?\{cd:(\d+)\}", active_text(read_text(caller)))
+                    for command in commands:
+                        command["cooldownSource"] = source
+                        command["cooldownByPlayerCount"] = {key: int(value) for key, value in cooldowns}
+                records.extend(commands)
+    for group in ("magic_books", "paper"):
+        for path in sorted((data_root / "magic_book" / "function" / group).glob("*/give.mcfunction")):
+            records.extend(extract_item_commands(path, data_root, registry, "give"))
+    return records
+
+
+def extract_enchantments(datapack: Path, registry: SourceRegistry) -> list[dict]:
+    """Pair each player guide entry with the corresponding registered enchantment."""
+    records = []
+    for namespace in sorted((datapack / "data").glob("enchantment_*")):
+        for path in sorted((namespace / "advancement").glob("*scription.json")):
+            # The electrified guide uses the spelling "discription".
+            key = path.stem.rsplit("_", 1)[0]
+            definitions = list((namespace / "enchantment").rglob(f"{key}.json"))
+            if len(definitions) != 1:
+                raise ValueError(f"Expected one enchantment definition for {path}")
+            definition = definitions[0]
+            identifier = definition.relative_to(namespace / "enchantment").with_suffix("").as_posix()
+            records.append({
+                "id": f"{namespace.name}:{identifier}",
+                "sources": [registry.add(definition, "enchantment"), registry.add(path, "enchantment:guide")],
+                "definition": json.loads(read_text(definition)),
+                "guide": json.loads(read_text(path)),
+            })
     return records
 
 
@@ -230,7 +262,7 @@ def extract_magic_properties(datapack: Path, registry: SourceRegistry) -> dict:
         if not assignment:
             continue
         branch_id, raw = assignment
-        fields = parse_snbt_map(raw.replace(":", "=", 0)) if False else {}
+        fields = {}
         # SNBT storage uses ':' rather than '='.
         for field in split_top_level(raw):
             match_field = re.match(r'\s*["\']?([\w.-]+)["\']?\s*:\s*(.*)', field, re.DOTALL)
@@ -244,6 +276,8 @@ def extract_magic_properties(datapack: Path, registry: SourceRegistry) -> dict:
 
 
 def magic_variant_key(path: Path) -> tuple[int | None, str | None]:
+    if path.parent.name.isdigit() and re.fullmatch(r"magic_[abc]", path.stem):
+        return int(path.parent.name), path.stem[-1]
     match = re.search(r"magic(\d+)(?:_)?(unlock|[a-z])(?:_give)?$", path.stem)
     if not match:
         return None, None
@@ -290,6 +324,23 @@ def extract_magic_unlocks(data_root: Path, registry: SourceRegistry) -> list[dic
     return unlocks
 
 
+def magic_timers(root: Path, registry: SourceRegistry) -> dict:
+    """Some spells start a new timer only after the active effect ends."""
+    timers = {}
+    for branch, skill, filename in [(5, "a", "magic_a_end"), (13, "a", "bowsus_over"), (13, "b", "b_over")]:
+        path = root / f"effection/{branch}/{skill}/{filename}.mcfunction"
+        if not path.exists():
+            continue
+        text = active_text(read_text(path))
+        key = "cd1" if skill == "a" else "cd2"
+        values = dict(re.findall(r"^scoreboard players set @s (cd[12]d?) (\d+)$", text, re.M))
+        timers[f"{branch}{skill}"] = {
+            "cooldownSeconds": int(values[key]) + int(values[key + "d"]) / 10,
+            "source": registry.add(path, "magic:timer"),
+        }
+    return timers
+
+
 def extract_magics(datapack: Path, registry: SourceRegistry) -> dict:
     data_root = datapack / "data"
     roots = [
@@ -315,6 +366,18 @@ def extract_magics(datapack: Path, registry: SourceRegistry) -> dict:
                     }
                 )
 
+    assignment = data_root / "manosaba/function/game/operation/magic/sort_random.mcfunction"
+    pool = None
+    if assignment.exists():
+        bounds = re.search(r"sort_test .*?random value (\d+)\.\.(\d+)", active_text(read_text(assignment)))
+        if not bounds:
+            raise ValueError("Cannot determine the random magic pool")
+        pool = {"min": int(bounds[1]), "max": int(bounds[2]), "source": registry.add(assignment, "magic:pool")}
+    unlock_sources = []
+    for relative in ("api/ask/magic_unlock/unlock_check", "give/unlock/magic_unlock_prop"):
+        path = data_root / "magic/function" / f"{relative}.mcfunction"
+        if path.exists():
+            unlock_sources.append(registry.add(path, "magic:unlock"))
     names: dict[str, str] = {}
     listen = data_root / "magics" / "function" / "effection" / "6_listen" / "magic6a_times_6_at.mcfunction"
     if listen.exists():
@@ -326,6 +389,9 @@ def extract_magics(datapack: Path, registry: SourceRegistry) -> dict:
                 names[id_match.group(1)] = bytes(texts[-1], "utf-8").decode("unicode_escape") if "\\u" in texts[-1] else texts[-1]
     return {
         "variants": variants,
+        "randomPool": pool,
+        "timers": magic_timers(data_root / "magic/function", registry),
+        "unlockSources": unlock_sources,
         "unlocks": extract_magic_unlocks(data_root, registry),
         "names": names,
         "properties": extract_magic_properties(datapack, registry),
@@ -473,7 +539,7 @@ def extract_tutorials(datapack: Path, registry: SourceRegistry) -> list[dict]:
 def wiki_module_roots(data_root: Path) -> list[Path]:
     roots = [
         path for path in data_root.iterdir()
-        if path.is_dir() and (PROP_NAMESPACE_RE.match(path.name) or path.name in {"magic", "magics", "talent", "tasks", "damage"})
+        if path.is_dir() and (PROP_NAMESPACE_RE.match(path.name) or path.name in {"magic", "magic_book", "magics", "talent", "tasks", "damage"})
     ]
     tutorial_root = data_root / "lobby" / "function" / "tutorials"
     if tutorial_root.exists():
@@ -484,7 +550,7 @@ def wiki_module_roots(data_root: Path) -> list[Path]:
 def extract_effects(datapack: Path, registry: SourceRegistry) -> list[dict]:
     data_root = datapack / "data"
     records: list[dict] = []
-    for root in wiki_module_roots(data_root):
+    for root in sorted(wiki_module_roots(data_root)):
         for path in sorted(root.rglob("*.mcfunction")):
             text = active_text(read_text(path))
             for line_number, line in enumerate(text.splitlines(), 1):
@@ -512,6 +578,7 @@ def extract_all(datapack: Path) -> tuple[dict, SourceRegistry]:
     raw = {
         "items": {"records": [*prop_items, *recipe_items]},
         "recipes": {"records": recipes},
+        "enchantments": {"records": extract_enchantments(datapack, registry)},
         "magics": extract_magics(datapack, registry),
         "tasks": {"records": extract_tasks(datapack, registry)},
         "talents": {"records": extract_talents(datapack, registry)},
@@ -524,7 +591,7 @@ def extract_all(datapack: Path) -> tuple[dict, SourceRegistry]:
     # represented by the Wiki so mechanics that are not yet understood by the
     # normalizer are still exported verbatim.
     data_root = datapack / "data"
-    for root in wiki_module_roots(data_root):
+    for root in sorted(wiki_module_roots(data_root)):
         for path in sorted(root.rglob("*")):
             if not path.is_file():
                 continue

@@ -36,7 +36,7 @@ const TweaksPanel = lazy(() => import("./components/TweaksPanel"));
 const PAGE_IDS = new Set<PageId>(["home", "items", "recipes", "magics", "talents", "chars", "tasks", "systems", "rules", "tutorial"]);
 const PAGE_DATASETS: Record<PageId, readonly WikiDatasetName[]> = {
   home: [],
-  items: ["items", "recipes"],
+  items: ["items", "recipes", "enchantments"],
   recipes: ["items", "recipes"],
   magics: ["magics"],
   talents: ["talents"],
@@ -46,7 +46,7 @@ const PAGE_DATASETS: Record<PageId, readonly WikiDatasetName[]> = {
   rules: [],
   tutorial: ["tutorials"],
 };
-const SEARCH_DATASETS: readonly WikiDatasetName[] = ["items", "recipes", "magics", "tasks", "talents", "damage"];
+const SEARCH_DATASETS: readonly WikiDatasetName[] = ["items", "recipes", "enchantments", "magics", "tasks", "talents", "damage"];
 const PAGE_MODULE_PRELOADERS: Partial<Record<PageId, () => Promise<unknown>>> = {
   items: loadItemsPage,
   recipes: loadRecipesPage,
@@ -285,7 +285,7 @@ export default function App() {
             : routeDataReady
               ? (
                 <Suspense fallback={<PageMessage title="卷宗展开中……"/>}>
-                  {page === "items" && <ItemsPage items={wikiData.items} recipes={wikiData.recipes} focus={focus}/>}
+                  {page === "items" && <ItemsPage enchantments={wikiData.enchantments} items={wikiData.items} recipes={wikiData.recipes} focus={focus}/>}
                   {page === "recipes" && <RecipesPage recipes={wikiData.recipes} items={wikiData.items} focus={focus}/>}
                   {page === "magics" && <MagicsPage magics={wikiData.magics} focus={focus}/>}
                   {page === "talents" && <TalentsPage talents={wikiData.talents} focus={focus}/>}

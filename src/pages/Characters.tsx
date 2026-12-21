@@ -116,9 +116,9 @@ function AccessoryDetail({ a, relatedCombos }: { a: AccessoryRecord; relatedComb
 
 function CombosTable({ selected, setSelected }: { selected: AccessoryRecord; setSelected: Dispatch<SetStateAction<AccessoryRecord>> }) {
   const tiers: Array<{ id: ComboRecord["tier"]; label: string }> = [
-    { id: "main",   label: "主联动"   },
+    { id: "main",   label: "三件套"   },
     { id: "minor",  label: "二件套"   },
-    { id: "easter", label: "彩蛋成就" },
+    { id: "easter", label: "四件套" },
   ];
   return (
     <div className="combos-wrap">

@@ -49,6 +49,7 @@ def validate(
     domain: dict,
     datapack_sources: list[dict],
     hidden_item_record_ids: set[str],
+    hidden_magics: tuple[str, ...] = (),
 ) -> list[str]:
     errors: list[str] = []
     source_ids = {source["path"] for source in datapack_sources}
@@ -70,7 +71,15 @@ def validate(
     if unmapped_raw_items:
         errors.append(f"items: {len(unmapped_raw_items)} named raw definitions are not represented in the domain layer")
 
-    for section in ("tasks", "talents", "damage"):
+    enchantment_ids = {entry["id"] for entry in domain["enchantments"]}
+    for item in domain["items"]:
+        if any("$(" in value for value in [item["id"], item["name"], *item["description"]]):
+            errors.append(f"items/{item['id']}: unresolved macro in presentation")
+        for enchantment in item["enchantments"]:
+            key = enchantment["id"]
+            if not key.startswith("minecraft:") and key not in enchantment_ids:
+                errors.append(f"items/{item['id']}: no guide for {key}")
+    for section in ("tasks", "talents", "damage", "enchantments"):
         for record in domain[section]:
             sources = record.get("sources") or ([record["source"]] if record.get("source") else [])
             for source in sources:
@@ -86,13 +95,30 @@ def validate(
                 errors.append(f"tutorials/{tutorial['id']}: missing source {source}")
 
     modern_branches = {record["branchId"] for record in raw["magics"]["variants"] if record["generation"] == "modern"}
+    pool = raw["magics"].get("randomPool")
+    if not domain["magics"]:
+        errors.append("magics: empty export, check give function paths")
+    if pool:
+        properties = raw["magics"]["properties"]["branches"]
+        for magic in domain["magics"]:
+            branch_key = str(magic["id"])
+            if branch_key not in properties or magic["profile"]["unlockValue"] is None:
+                errors.append(f"magics/{branch_key}: missing properties or unlock value")
+            for variant in magic["variants"]:
+                if variant["source"] not in source_ids or (variant["timerSource"] and variant["timerSource"] not in source_ids):
+                    errors.append(f"magics/{branch_key}: missing skill source")
+        for branch in range(pool["min"], pool["max"] + 1):
+            variants = {v["variant"] for v in raw["magics"]["variants"] if v["branchId"] == branch}
+            if not {"a", "b", "c"} <= variants or str(branch) in hidden_magics:
+                errors.append(f"magics/{branch}: incomplete random pool branch")
+    modern_branches -= set(map(int, hidden_magics))
     selected_generation = {record["id"]: record["generation"] for record in domain["magics"]}
     for branch in modern_branches:
         if selected_generation.get(branch) != "modern":
             errors.append(f"magics/{branch}: modern source exists but was not selected")
     domain_magics = {record["id"]: record for record in domain["magics"]}
     raw_magic_branches = {record["branchId"] for record in raw["magics"]["variants"]}
-    if raw_magic_branches != set(domain_magics):
+    if raw_magic_branches - set(map(int, hidden_magics)) != set(domain_magics):
         errors.append("magics: raw and domain branch sets differ")
     for branch_id, magic in domain_magics.items():
         expected_generation = magic["generation"]
@@ -127,7 +153,7 @@ def validate(
         c_variant = next((variant for variant in magic["variants"] if variant["id"] == "c"), None)
         modern_unlock_value = magic["profile"].get("unlockValue") if expected_generation == "modern" else None
         expected_c_condition = (
-            f"压力值大于 {modern_unlock_value} 后，丢出联携术即可解锁"
+            f"魔女化进度达到 {modern_unlock_value} 后，使用解放术解锁道具"
             if c_variant and modern_unlock_value is not None else None
         )
         actual_c_condition = c_variant["stats"]["unlockCondition"] if c_variant else None
@@ -142,6 +168,8 @@ def validate(
             if source not in source_ids:
                 errors.append(f"magics/{branch_id}: missing C unlock source {source}")
     for recipe in domain["recipes"]:
+        if not recipe.get("result", {}).get("itemId"):
+            errors.append(f"recipes/{recipe['id']}: no matching result item")
         if recipe.get("parseError"):
             errors.append(f"recipes/{recipe['id']}: source JSON cannot be parsed")
     if len(raw["talents"]["records"]) != len(domain["talents"]):
@@ -192,7 +220,12 @@ def run(datapack: Path, resource: Path, overrides_path: Path, check: bool) -> in
     )
     datapack_sources = datapack_registry.records()
     resource_sources = resource_registry.records()
-    errors = validate(raw, domain, datapack_sources, hidden_item_record_ids)
+    errors = validate(
+        raw, domain, datapack_sources, hidden_item_record_ids, tuple(overrides.get("magics", {}).get("hiddenIds", []))
+    )
+    for record in [*domain["items"], *(v for magic in domain["magics"] for v in magic["variants"])]:
+        if not record["image"].get("resolved"):
+            errors.append(f"missing rendered icon: {record['name']}")
     if errors:
         for error in errors:
             print(f"[ERROR] {error}")
@@ -208,7 +241,7 @@ def run(datapack: Path, resource: Path, overrides_path: Path, check: bool) -> in
     print(f"[{mode}] schema v{SCHEMA_VERSION}; raw source files: {len(datapack_sources)} + {len(resource_sources)}")
     print(
         f"[{mode}] items {len(domain['items'])} / recipes {len(domain['recipes'])} / "
-        f"magics {len(domain['magics'])} / tasks {len(domain['tasks'])} / "
+        f"enchantments {len(domain['enchantments'])} / magics {len(domain['magics'])} / tasks {len(domain['tasks'])} / "
         f"talents {len(domain['talents'])} / damage {len(domain['damage'])} / "
         f"effects {len(domain['effects'])} / tutorials {len(domain['tutorials'])}"
     )

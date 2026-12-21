@@ -157,10 +157,10 @@ def split_assignment(value: str, separators: str = "=:") -> tuple[str, str] | No
     return None
 
 
-def parse_snbt_map(value: str) -> dict[str, str]:
+def parse_snbt_map(value: str, separators: str = "=:") -> dict[str, str]:
     result: dict[str, str] = {}
     for part in split_top_level(value):
-        assignment = split_assignment(part)
+        assignment = split_assignment(part, separators)
         if not assignment:
             continue
         key, raw = assignment

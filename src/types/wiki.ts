@@ -47,6 +47,7 @@ export interface RichLoreLine {
 }
 
 export interface ItemStats {
+  activeCooldownSeconds: number | null;
   cooldownSeconds: number | null;
   damage: number | null;
   attackRange: number | null;
@@ -61,7 +62,15 @@ export interface ItemStats {
   blockInteractionRangeBonus: number | null;
 }
 
+export interface EnchantmentRecord {
+  id: string;
+  name: string;
+  description: string;
+  maxLevel: number;
+}
+
 export interface ItemRecord {
+  enchantments: { id: string; level: number }[];
   id: string;
   name: string;
   category: string;
@@ -125,6 +134,9 @@ export interface MagicVariant {
   lore: string[];
   stats: {
     mpCost: number | null;
+    maxMpCost: number | null;
+    range: number | null;
+    chantSeconds: number | null;
     cooldownSeconds: number | null;
     duration: string | null;
     unlockCondition: string | null;
@@ -142,8 +154,12 @@ export interface MagicRecord {
   id: number;
   name: string;
   generation: "modern" | "legacy";
+  availability?: string;
   profile: {
     characterName: string | null;
+    difficulty: string | null;
+    specialty: string;
+    inRandomPool: boolean | null;
     roleName: string | null;
     unlockValue: number | null;
   };
@@ -213,6 +229,7 @@ export interface WikiCatalog {
 export interface WikiData {
   catalog: WikiCatalog | null;
   items: ItemRecord[];
+  enchantments: EnchantmentRecord[];
   recipes: RecipeRecord[];
   magics: MagicRecord[];
   tasks: TaskRecord[];

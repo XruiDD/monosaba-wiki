@@ -22,7 +22,7 @@ export default function SystemsPage({ damage, focus }: { damage: DamageRecord[];
         <div className="page-kicker">卷 · 伍 · DAMAGE SYSTEM</div>
         <h1 className="page-title">伤害机制</h1>
         <p className="page-dek">
-          这里收录了 {damage.length} 类伤害与异常状态。部分伤势会逐步恶化，请留意屏幕上的提示并及时寻找对应的治疗手段。
+          这里收录了 {damage.length} 组伤害与状态判定。带有沉重附魔的武器可造成钝伤。吊灯的灯链被破坏后，坠落的吊灯会造成挤压。
         </p>
         <div className="warden-quote">「疼痛不是惩罚，只是身体递交给你的证词。」— 典狱长</div>
       </div>

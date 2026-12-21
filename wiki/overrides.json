@@ -5,6 +5,12 @@
     "byModel": {},
     "byName": {
       "点亮的灯笼": { "hidden": true },
+      "止血棉": { "category": "medical", "subcategory": "主动药物" },
+      "伸腿瞪眼丸": { "category": "medical", "subcategory": "主动药物" },
+      "实验型\"头眩康\"速释片": { "category": "medical", "subcategory": "主动药物" },
+      "卷式机械夹板": { "category": "medical", "subcategory": "主动药物" },
+      "龙息": { "hidden": true },
+      "2%": { "hidden": true },
       "占位符": { "hidden": true },
       "一截绳子": { "category": "material", "subcategory": "材料" },
       "磁吸感应炸弹": { "category": "weapon", "subcategory": null, "categoryTag": "远程" },
@@ -27,7 +33,7 @@
       },
       "props:simple_spear/simple_spear": {
         "ingredientItems": {
-          "A": "stick",
+          "A": "stick__green6",
           "B": "scabbard",
           "C": "foil",
           "D": "arrow",
@@ -48,6 +54,12 @@
           "minecraft:iron_bars": "iron_bars"
         }
       },
+      "props_skadi:angle_grinder": {
+        "ingredientItems": {
+          "minecraft:purple_glazed_terracotta": "player_head__uncharged_angle_grinder",
+          "minecraft:glowstone": "glowstone"
+        }
+      },
       "props_skadi:simple_explosive": {
         "ingredientItems": {
           "minecraft:yellow_glazed_terracotta": "matchbox",
@@ -61,17 +73,10 @@
           "minecraft:string": "sewing_kit"
         }
       },
-      "props_songbing:eastern_master": {
-        "ingredientItems": {
-          "minecraft:feather": "three",
-          "minecraft:book": "art",
-          "minecraft:paper": "nine"
-        }
-      },
       "props_tiroaw:broken_umbrella_1": {
         "ingredientItems": {
           "input": "broken_umbrella__purple1",
-          "material": "stick"
+          "material": "stick__green6"
         },
         "stageLabel": "第一步：更换伞骨"
       },
@@ -84,7 +89,7 @@
       },
       "props_tiroaw:broom": {
         "ingredientItems": {
-          "minecraft:stick": "stick",
+          "minecraft:stick": "stick__green6",
           "minecraft:wheat": "wheat"
         }
       },
@@ -140,7 +145,11 @@
     }
   },
   "magics": {
-    "byId": {}
+    "hiddenIds": ["16"],
+    "byId": {
+      "10000": { "availability": "补充分配" },
+      "10001": { "availability": "万圣惊魂夜专属" }
+    }
   },
   "tasks": {
     "byId": {}
@@ -153,6 +162,7 @@
       "bleed_damage": { "name": "出血", "label": "BLEED", "color": "#c93c38" },
       "blunt_damage": { "name": "钝伤", "label": "BLUNT", "color": "#a0845a" },
       "burn_damage": { "name": "灼伤", "label": "BURN", "color": "#e8894b" },
+      "crush_damage": { "name": "挤压", "label": "CRUSH", "color": "#af816d" },
       "drown_damage": { "name": "溺水", "label": "DROWN", "color": "#5a8fa8" },
       "explode_damage": { "name": "震荡", "label": "EXPLODE", "color": "#e8c14b" },
       "fall_damage": { "name": "坠伤", "label": "FALL", "color": "#8a7550" },
@@ -166,6 +176,15 @@
   },
   "effects": {
     "byId": {
+      "minecraft:darkness": { "name": "黑暗" },
+      "minecraft:glowing": { "name": "发光" },
+      "minecraft:haste": { "name": "急迫" },
+      "minecraft:hunger": { "name": "饥饿" },
+      "minecraft:instant_health": { "name": "瞬间治疗" },
+      "minecraft:levitation": { "name": "飘浮" },
+      "minecraft:mining_fatigue": { "name": "挖掘疲劳" },
+      "minecraft:night_vision": { "name": "夜视" },
+      "minecraft:wither": { "name": "凋零" },
       "minecraft:absorption": { "name": "伤害吸收" },
       "minecraft:blindness": { "name": "失明" },
       "minecraft:fire_resistance": { "name": "防火" },
