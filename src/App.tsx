@@ -147,9 +147,19 @@ export default function App() {
     };
   }, [mobileNavOpen]);
 
+  const closeItem = useCallback(() => {
+    window.history.replaceState(window.history.state, "", "#items");
+    setRoute(parseHash());
+  }, []);
+
   const navigate = useCallback<Navigate>((p, focusKey = null) => {
     const hash = focusKey ? `${p}/${encodeURIComponent(focusKey)}` : p;
     setMobileNavOpen(false);
+    if (focusKey && window.location.hash === "#" + hash) {
+      // An identical search destination does not fire a hashchange event.
+      setRoute(parseHash());
+      return;
+    }
     window.location.hash = hash;
     window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
@@ -285,14 +295,14 @@ export default function App() {
             : routeDataReady
               ? (
                 <Suspense fallback={<PageMessage title="卷宗展开中……"/>}>
-                  {page === "items" && <ItemsPage enchantments={wikiData.enchantments} items={wikiData.items} recipes={wikiData.recipes} focus={focus}/>}
+                  {page === "items" && <ItemsPage onClose={closeItem} enchantments={wikiData.enchantments} items={wikiData.items} recipes={wikiData.recipes} focus={focus}/>}
                   {page === "recipes" && <RecipesPage recipes={wikiData.recipes} items={wikiData.items} focus={focus}/>}
                   {page === "magics" && <MagicsPage magics={wikiData.magics} focus={focus}/>}
                   {page === "talents" && <TalentsPage talents={wikiData.talents} focus={focus}/>}
                   {page === "chars" && <CharactersPage focus={focus}/>}
                   {page === "tasks" && <TasksPage tasksRaw={wikiData.tasks} focus={focus}/>}
                   {page === "systems" && <SystemsPage damage={wikiData.damage} focus={focus}/>}
-                  {page === "rules" && <RulesPage focus={focus}/>}
+                  {page === "rules" && <RulesPage route={route}/>}
                   {page === "tutorial" && <TutorialPage tutorials={wikiData.tutorials} focus={focus}/>}
                 </Suspense>
               )

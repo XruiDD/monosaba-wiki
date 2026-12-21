@@ -327,6 +327,15 @@ body[data-variant="paper"] .card {
   position: relative;
 }
 body[data-variant="paper"] .icon-frame { background: rgba(0,0,0,0.05); border-color: var(--rule-strong); }
+.wiki-illustration {
+  color: var(--accent); display: inline-grid; place-items: center;
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  border-radius: 4px; line-height: 1; flex-shrink: 0;
+}
+.wiki-illustration svg { width: 72%; height: 72%; }
+.icon-frame .wiki-illustration { width: 40px; height: 40px; }
+.icon-frame.lg .wiki-illustration { width: 72px; height: 72px; }
+.palette-item-icon .wiki-illustration { width: 100%; height: 100%; }
 .icon-initials {
   display: inline-grid; place-items: center; color: var(--accent);
   font: 500 17px/1 var(--serif); letter-spacing: 1px;
@@ -647,6 +656,11 @@ kbd {
   font-size: 11px;
 }
 .palette-item-meta .dot { opacity: .5; }
+.palette-item-meta { color: var(--ink-dim); }
+.palette-shortcuts { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 14px 0; }
+.palette-shortcuts .filter-btn { font-size: 13px; }
+[id^="rule-"] { scroll-margin: 84px 0 50px; }
+[id^="rule-"]:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
 .palette-item-meta mark {
   background: transparent;
   color: var(--accent-strong);

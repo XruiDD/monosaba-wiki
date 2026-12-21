@@ -167,6 +167,12 @@ def validate(
         for source in c_variant.get("unlockSources", []) if c_variant else []:
             if source not in source_ids:
                 errors.append(f"magics/{branch_id}: missing C unlock source {source}")
+    # Check both directions. A valid output can still be linked from another same-name item.
+    output_ids = {recipe["id"]: recipe.get("result", {}).get("itemId") for recipe in domain["recipes"]}
+    for item in domain["items"]:
+        expected = sorted(key for key, item_id in output_ids.items() if item_id == item["id"])
+        if sorted(item["recipeIds"]) != expected:
+            errors.append(f"items/{item['id']}: recipe links disagree with outputs")
     for recipe in domain["recipes"]:
         if not recipe.get("result", {}).get("itemId"):
             errors.append(f"recipes/{recipe['id']}: no matching result item")

@@ -1,10 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent as ReactKeyboardEvent, ReactNode } from "react";
-import { iconUrl } from "../lib/iconUrl";
+import { MinecraftItemIcon } from "./MinecraftItemIcon";
+import { ruleSections } from "../data/rules";
+import { recipeLabel } from "../data/recipeLabels";
+import { protectionNotes } from "../data/itemEffects";
 import { pinyin } from "pinyin-pro";
 import { ACC_DATA, COMBO_DATA, TEAM } from "../data/accessories";
-import { typeLabel } from "../data/constants";
-import type { Navigate, PageId, WikiData } from "../types/wiki";
+import { typeLabel, FACTIONS } from "../data/constants";
+import type { Navigate, PageId, WikiData, WikiImage } from "../types/wiki";
 
 interface SearchEntry {
   id: string;
@@ -16,6 +19,9 @@ interface SearchEntry {
   extra?: string;
   en?: string;
   icon?: string;
+  image?: WikiImage;
+  iconName?: string;
+  keywords?: string[];
   color?: string;
   badge?: string;
   badgeClass?: string;
@@ -94,6 +100,7 @@ function fuzzyScore(text: string, needle: string) {
 function entryScore(e: SearchEntry, q: string) {
   const scores = [
     fuzzyScore(e.name, q) * 3.0,
+    ...(e.keywords ?? []).map((word) => fuzzyScore(word, q) * 2.8),
     fuzzyScore(e.en || "", q) * 2.0,
     fuzzyScore(e.sub, q) * 1.5,
     fuzzyScore(e.kind, q) * 1.5,
@@ -195,11 +202,12 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
         id: `item:${i.id}`,
         kind: "道具",
         name: i.name,
-        sub: typeLabel(i.category),
-        extra: `${(i.lore || []).join(" ")} ${JSON.stringify(i.stats || {})}`,
+        sub: i.subcategory || typeLabel(i.category),
+        extra: [...i.lore, i.useHint, i.deathProtection && "死亡保护 抵挡致命伤害",
+          ...protectionNotes(i), i.stats.attackSpeed != null && "攻速 攻击速度"].filter(Boolean).join(" "),
         page: "items",
         focus: i.id,
-        icon: iconUrl(i.image),
+        image: i.image,
       }),
     );
 
@@ -227,7 +235,7 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
           extra: [v.kind, m.profile.characterName, m.profile.specialty, v.stats.unlockCondition, ...v.lore].join(" "),
           page: "magics",
           focus: [m.id, v.id].join("/"),
-          icon: iconUrl(v.image),
+          image: v.image, iconName: v.name,
         }),
       ),
     );
@@ -249,19 +257,32 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
       sub: `TALENT · ${String(talent.id).padStart(2, "0")}`,
       extra: `${talent.effect} ${talent.description}`, page: "talents", focus: String(talent.id), color: talent.color,
     }));
-    wikiData.recipes.forEach((recipe) => idx.push({
-      id: `recipe:${recipe.id}`, kind: "配方", name: recipe.result?.name || recipe.id,
-      sub: recipe.type?.split(":").pop() || "RECIPE", extra: JSON.stringify(recipe.ingredients || []), page: "recipes", focus: recipe.id,
-    }));
+    const itemMap = new Map(wikiData.items.map((item) => [item.id, item]));
+    wikiData.recipes.forEach((recipe) => {
+      const result = itemMap.get(recipe.result?.itemId ?? "");
+      const materials = recipe.ingredients.map((i) => itemMap.get(i.itemId ?? "")?.name);
+      const kind = recipeLabel(recipe.type);
+      idx.push({
+        id: "recipe:" + recipe.id, kind: "配方", name: recipe.result?.name || result?.name || recipe.id,
+        sub: recipe.stageLabel || kind, extra: [kind, ...materials].join(" "),
+        page: "recipes", focus: recipe.id, image: result?.image,
+      });
+    });
     wikiData.damage.forEach((record) => idx.push({
       id: `damage:${record.id}`, kind: "伤害", name: record.name, sub: record.label,
       extra: record.messages.join(" "), page: "systems", focus: record.id, color: record.color,
     }));
     // 规则页面 + 三阵营
     idx.push({ id: "page:rules",    kind: "页面", name: "规则与阵营", sub: "RULES",    page: "rules" });
-    idx.push({ id: "faction:witch",      kind: "阵营", name: "魔女阵营",   sub: "WITCH",    page: "rules", focus: "witch" });
-    idx.push({ id: "faction:witch_prep", kind: "阵营", name: "预备魔女",   sub: "PREP.",    page: "rules", focus: "witch_prep" });
-    idx.push({ id: "faction:witch_kill", kind: "阵营", name: "杀意魔女",   sub: "KILLER",   page: "rules", focus: "witch_kill" });
+    FACTIONS.forEach((f) => idx.push({
+      id: "faction:" + f.id, kind: "阵营", name: f.zh, sub: "规则与阵营", en: f.en,
+      extra: [f.gist, ...f.detail].join(" "), page: "rules", focus: f.id,
+    }));
+    ruleSections.forEach((section) => section.entries.forEach((rule) => idx.push({
+      id: "rule:" + rule.id, kind: "规则", name: rule.title,
+      sub: section.name, extra: rule.text, keywords: rule.keywords.split(" ").filter(Boolean),
+      page: "rules", focus: rule.id,
+    })));
 
     // 教程 5 章
     const chapterNames = ["引子·三个阵营", "魔法与意志力", "地图与探索", "死亡与审判", "终章·悖演残响"];
@@ -322,7 +343,8 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
   }, [showing.length]);
 
   const onKeyDown = (e: ReactKeyboardEvent<HTMLInputElement>) => {
-    if (e.key === "Escape") { e.preventDefault(); onClose(); }
+    if (e.nativeEvent.isComposing) return;
+    if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); onClose(); }
     else if (e.key === "ArrowDown") { e.preventDefault(); setActive((i) => Math.min(showing.length - 1, i + 1)); }
     else if (e.key === "ArrowUp")   { e.preventDefault(); setActive((i) => Math.max(0, i - 1)); }
     else if (e.key === "Enter")     { e.preventDefault(); pick(showing[active]); }
@@ -349,9 +371,10 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
           <input
             ref={inputRef}
             className="palette-input"
-            placeholder="搜索 · 道具 / 附魔 / 配方 / 魔法 / 天赋 / 任务 / 伤害 ……"
+            aria-label="搜索全部档案"
+            placeholder="搜索道具、魔法、配方、规则、计分……"
             value={q}
-            onChange={(e) => { setQ(e.target.value); setActive(0); }}
+            onChange={(e) => { setQ(e.target.value); setActive(0); listRef.current?.scrollTo(0, 0); }}
             onKeyDown={onKeyDown}
             autoComplete="off"
             autoCorrect="off"
@@ -404,7 +427,13 @@ export default function SearchPalette({ open, onClose, wikiData, navigate }: { o
           {q.trim() && showing.length === 0 && (
             <div className="palette-hint">
               <div className="palette-hint-title faint">无匹配结果</div>
-              <div className="palette-hint-sub">试试更短的关键词，或切换词语顺序</div>
+              <div className="palette-hint-sub">试试更短的关键词，或直接查看相关章节</div>
+              <div className="palette-shortcuts">
+                {["abstain", "result", "breakout"].map((id) => {
+                  const entry = index.find((r) => r.id === "rule:" + id);
+                  return entry && <button className="filter-btn" key={id} onClick={() => pick(entry)}>{entry.name}</button>;
+                })}
+              </div>
             </div>
           )}
 
@@ -468,8 +497,11 @@ function PaletteItem({ r, active, q, onHover, onClick }: { r: SearchEntry; activ
             />
           </div>
         )}
-        {!r.icon && (
-          <div className="palette-item-icon ph" style={{ background: r.color || undefined }}>
+        {r.image && <div className="palette-item-icon">
+          <MinecraftItemIcon image={r.image} label={r.iconName || r.name} className="pixel" alt=""/>
+        </div>}
+        {!r.icon && !r.image && (
+          <div aria-hidden="true" className="palette-item-icon ph" style={{ background: r.color || undefined }}>
             {r.name.match(/[\p{Script=Han}A-Za-z0-9]/u)?.[0] || "?"}
           </div>
         )}

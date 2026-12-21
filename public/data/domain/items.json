@@ -71,7 +71,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -362,7 +362,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -739,7 +739,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -1063,7 +1063,7 @@
     },
     {
       "id": "decorated_umbrella",
-      "name": "雨伞",
+      "name": "雨伞（系上蒲公英）",
       "category": "arcane",
       "subcategory": null,
       "categoryTag": null,
@@ -1121,7 +1121,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 32767,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 2,
@@ -1130,6 +1130,26 @@
         "movementSpeedBonus": null,
         "entityInteractionRangeBonus": null,
         "blockInteractionRangeBonus": null
+      },
+      "deathProtection": {
+        "clearsEffects": true,
+        "effects": [
+          {
+            "id": "minecraft:invisibility",
+            "level": 2,
+            "durationTicks": 200
+          },
+          {
+            "id": "minecraft:regeneration",
+            "level": 1,
+            "durationTicks": 200
+          },
+          {
+            "id": "minecraft:absorption",
+            "level": 2,
+            "durationTicks": 100
+          }
+        ]
       },
       "recipeIds": [
         "props_tiroaw:decorated_umbrella"
@@ -1140,26 +1160,58 @@
           "file": "data/props_tiroaw/function/give/unique/dandelion/decorated_umbrella.mcfunction",
           "kind": "give",
           "function": "props_tiroaw:give/unique/dandelion/decorated_umbrella"
+        },
+        {
+          "recordId": "data/props_tiroaw/recipe/decorated_umbrella.json#result",
+          "file": "data/props_tiroaw/recipe/decorated_umbrella.json",
+          "kind": "recipe",
+          "function": ""
         }
       ],
       "image": {
         "path": "assets/items/decorated_umbrella.png",
         "resolved": true,
-        "source": "resource:placeholder:manosaba:item/missingno",
-        "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+        "source": "resource:compatibility-item-model:manosaba:umbrella",
+        "sha256": "37475b8b27884db8a038c9085f6e5de231f522eabde53a227d13823264da2d6e",
         "resourceDependencies": [
-          "assets/manosaba/textures/item/missingno.png"
+          "assets/manosaba/items/umbrella.json",
+          "assets/manosaba/models/item/umbrella.json"
         ],
         "renderer": "block-model-renderer@2.17.0",
         "minecraftVersion": "1.21.10",
-        "missingDefinition": true,
+        "missingDefinition": false,
         "sourceDefinitionMissing": true,
-        "unresolvedResource": true,
-        "displayPlaceholder": true,
-        "compatibilityFallback": null
+        "unresolvedResource": false,
+        "displayPlaceholder": false,
+        "compatibilityFallback": {
+          "type": "item-model",
+          "target": "manosaba:umbrella",
+          "reason": "发放模型缺失，采用合成配方 props_tiroaw:decorated_umbrella 指定的雨伞模型"
+        }
       },
+      "useHint": "按住使用时获得缓降",
       "provenance": {
-        "overrideApplied": false
+        "overrideApplied": true
+      },
+      "craftedDeathProtection": {
+        "clearsEffects": true,
+        "effects": [
+          {
+            "id": "minecraft:invisibility",
+            "level": 1,
+            "durationTicks": 200
+          },
+          {
+            "id": "minecraft:regeneration",
+            "level": 1,
+            "durationTicks": 200
+          },
+          {
+            "id": "minecraft:absorption",
+            "level": 2,
+            "durationTicks": 100
+          }
+        ]
       }
     },
     {
@@ -6746,7 +6798,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -8427,7 +8479,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -12562,7 +12614,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -13096,7 +13148,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -13202,7 +13254,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -13336,7 +13388,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -13570,7 +13622,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -13690,7 +13742,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -14153,7 +14205,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -14512,7 +14564,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -14649,7 +14701,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -14765,7 +14817,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 8,
@@ -14976,7 +15028,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -15082,7 +15134,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -15282,7 +15334,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 9999,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -15330,8 +15382,9 @@
         "displayPlaceholder": false,
         "compatibilityFallback": null
       },
+      "useHint": "使用后在聊天栏选择目标，再次打开名单需等 5 秒",
       "provenance": {
-        "overrideApplied": false
+        "overrideApplied": true
       }
     },
     {
@@ -15406,7 +15459,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -15513,7 +15566,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -16316,7 +16369,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -16638,7 +16691,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 9999,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -16680,8 +16733,9 @@
         "displayPlaceholder": false,
         "compatibilityFallback": null
       },
+      "useHint": "使用后在聊天栏选择名字，再次打开名单需等 5 秒",
       "provenance": {
-        "overrideApplied": false
+        "overrideApplied": true
       }
     },
     {
@@ -16845,7 +16899,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -17593,7 +17647,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -17813,7 +17867,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -17923,7 +17977,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -18022,6 +18076,26 @@
         "entityInteractionRangeBonus": null,
         "blockInteractionRangeBonus": null
       },
+      "deathProtection": {
+        "clearsEffects": true,
+        "effects": [
+          {
+            "id": "minecraft:weakness",
+            "level": 2,
+            "durationTicks": 300
+          },
+          {
+            "id": "minecraft:speed",
+            "level": 3,
+            "durationTicks": 300
+          },
+          {
+            "id": "minecraft:regeneration",
+            "level": 1,
+            "durationTicks": 200
+          }
+        ]
+      },
       "recipeIds": [],
       "sources": [
         {
@@ -18114,7 +18188,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -18235,7 +18309,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -18463,7 +18537,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -18992,7 +19066,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -19192,7 +19266,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 2147483647,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 8,
@@ -19243,8 +19317,9 @@
         "displayPlaceholder": false,
         "compatibilityFallback": null
       },
+      "useHint": "从目标背后持续使用",
       "provenance": {
-        "overrideApplied": false
+        "overrideApplied": true
       }
     },
     {
@@ -19641,7 +19716,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -19742,6 +19817,10 @@
         "movementSpeedBonus": null,
         "entityInteractionRangeBonus": null,
         "blockInteractionRangeBonus": null
+      },
+      "deathProtection": {
+        "clearsEffects": true,
+        "effects": []
       },
       "recipeIds": [],
       "sources": [
@@ -20246,7 +20325,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -20361,6 +20440,16 @@
         "entityInteractionRangeBonus": null,
         "blockInteractionRangeBonus": null
       },
+      "deathProtection": {
+        "clearsEffects": false,
+        "effects": [
+          {
+            "id": "minecraft:resistance",
+            "level": 6,
+            "durationTicks": 60
+          }
+        ]
+      },
       "recipeIds": [],
       "sources": [
         {
@@ -20467,7 +20556,7 @@
         "activeCooldownSeconds": null,
         "damage": 1,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 1,
@@ -20719,7 +20808,7 @@
     },
     {
       "id": "umbrella",
-      "name": "雨伞",
+      "name": "雨伞（修补后）",
       "category": "prop",
       "subcategory": "主动道具",
       "categoryTag": "主动道具",
@@ -20791,7 +20880,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 32767,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 2,
@@ -20802,8 +20891,7 @@
         "blockInteractionRangeBonus": null
       },
       "recipeIds": [
-        "props_tiroaw:broken_umbrella_2",
-        "props_tiroaw:decorated_umbrella"
+        "props_tiroaw:broken_umbrella_2"
       ],
       "sources": [
         {
@@ -20815,12 +20903,6 @@
         {
           "recordId": "data/props_tiroaw/recipe/broken_umbrella_2.json#result",
           "file": "data/props_tiroaw/recipe/broken_umbrella_2.json",
-          "kind": "recipe",
-          "function": ""
-        },
-        {
-          "recordId": "data/props_tiroaw/recipe/decorated_umbrella.json#result",
-          "file": "data/props_tiroaw/recipe/decorated_umbrella.json",
           "kind": "recipe",
           "function": ""
         }
@@ -20842,8 +20924,9 @@
         "displayPlaceholder": false,
         "compatibilityFallback": null
       },
+      "useHint": "按住使用时获得缓降",
       "provenance": {
-        "overrideApplied": false
+        "overrideApplied": true
       }
     },
     {
@@ -20918,7 +21001,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -21128,7 +21211,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -21235,7 +21318,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -22751,8 +22834,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 1,
         "attackRange": 4,
         "consumeSeconds": null,
@@ -22887,8 +22971,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 0,
         "attackRange": 3.2,
         "consumeSeconds": null,
@@ -23321,8 +23406,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1,
         "damage": 21,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -23826,8 +23912,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 2.5,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 2.5,
         "damage": 1.5,
         "attackRange": 2.4,
         "consumeSeconds": null,
@@ -24090,8 +24177,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.2,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.2,
         "damage": 2,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -24210,8 +24298,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 2.65,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 2.65,
         "damage": 3,
         "attackRange": 3.7,
         "consumeSeconds": null,
@@ -24343,9 +24432,10 @@
       "stats": {
         "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 3,
         "damage": 2,
         "attackRange": 3,
-        "consumeSeconds": 1000000000,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 100,
@@ -24381,8 +24471,11 @@
         "displayPlaceholder": false,
         "compatibilityFallback": null
       },
+      "manualTags": [
+        "无法正常获取"
+      ],
       "provenance": {
-        "overrideApplied": false
+        "overrideApplied": true
       }
     },
     {
@@ -24557,8 +24650,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1,
         "damage": 2.4,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -24928,8 +25022,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 0.8,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 0.8,
         "damage": 1.5,
         "attackRange": 3.5,
         "consumeSeconds": null,
@@ -25150,6 +25245,12 @@
           "file": "data/props/function/give/unique/crossbow/arrow_13.mcfunction",
           "kind": "give",
           "function": "props:give/unique/crossbow/arrow_13"
+        },
+        {
+          "recordId": "data/props/recipe/13/arrow.json#result",
+          "file": "data/props/recipe/13/arrow.json",
+          "kind": "recipe",
+          "function": ""
         }
       ],
       "image": {
@@ -25236,7 +25337,7 @@
         "activeCooldownSeconds": null,
         "damage": null,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 10,
@@ -25382,8 +25483,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 2,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 2,
         "damage": 1.5,
         "attackRange": 2.4,
         "consumeSeconds": null,
@@ -25683,8 +25785,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 0.5,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 0.5,
         "damage": -4,
         "attackRange": 4,
         "consumeSeconds": null,
@@ -25835,7 +25938,7 @@
         "activeCooldownSeconds": null,
         "damage": -1,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": null,
@@ -25976,8 +26079,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 2,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 2,
         "damage": 1.5,
         "attackRange": 2.4,
         "consumeSeconds": null,
@@ -26087,8 +26191,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1,
         "damage": 3.5,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -26208,8 +26313,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 3.5,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -26343,8 +26449,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 1.7,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -26464,8 +26571,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1,
         "damage": 2,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -26591,8 +26699,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 3,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 3,
         "damage": 1.2,
         "attackRange": 1,
         "consumeSeconds": null,
@@ -26705,8 +26814,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.1,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.1,
         "damage": 3,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -26825,8 +26935,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 1.2,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -26955,8 +27066,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.4,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.4,
         "damage": 2,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -27094,7 +27206,7 @@
         "activeCooldownSeconds": null,
         "damage": 4,
         "attackRange": null,
-        "consumeSeconds": 32767,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 12,
@@ -27139,8 +27251,9 @@
         "displayPlaceholder": false,
         "compatibilityFallback": null
       },
+      "useHint": "持续使用进行献祭",
       "provenance": {
-        "overrideApplied": false
+        "overrideApplied": true
       }
     },
     {
@@ -27318,8 +27431,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.2,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.2,
         "damage": 3.7,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -27438,11 +27552,12 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 4,
+        "cooldownSeconds": 1,
         "activeCooldownSeconds": 1,
+        "attackSpeed": 4,
         "damage": 2,
         "attackRange": 3,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 6,
@@ -27576,11 +27691,12 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 4,
+        "cooldownSeconds": 1,
         "activeCooldownSeconds": 1,
+        "attackSpeed": 4,
         "damage": 6,
         "attackRange": 3,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 6,
@@ -27698,7 +27814,7 @@
         "activeCooldownSeconds": null,
         "damage": 13,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 6,
@@ -27840,11 +27956,12 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1,
         "damage": 4,
         "attackRange": 3,
-        "consumeSeconds": 32767,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 8,
@@ -27877,8 +27994,9 @@
         "displayPlaceholder": false,
         "compatibilityFallback": null
       },
+      "useHint": "按住使用，松开后尝试重击",
       "provenance": {
-        "overrideApplied": false
+        "overrideApplied": true
       }
     },
     {
@@ -27969,8 +28087,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 2.2,
         "attackRange": 1.6,
         "consumeSeconds": null,
@@ -28189,8 +28308,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 2,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 2,
         "damage": 2,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -28306,8 +28426,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 3.7,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -28431,8 +28552,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 0.3,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 0.3,
         "damage": 4,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -28561,8 +28683,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.2,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.2,
         "damage": 4,
         "attackRange": 3.3,
         "consumeSeconds": null,
@@ -28732,11 +28855,12 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.8,
+        "cooldownSeconds": 10,
         "activeCooldownSeconds": 10,
+        "attackSpeed": 1.8,
         "damage": 1,
         "attackRange": 3.1,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 15,
@@ -28861,8 +28985,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 2,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -29105,8 +29230,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.6,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.6,
         "damage": 1.8,
         "attackRange": 3,
         "consumeSeconds": null,
@@ -29230,8 +29356,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 3,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 3,
         "damage": 1.7,
         "attackRange": 2.4,
         "consumeSeconds": null,
@@ -29345,8 +29472,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 3,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 3,
         "damage": 1,
         "attackRange": 2.6,
         "consumeSeconds": null,
@@ -29506,7 +29634,7 @@
         "activeCooldownSeconds": null,
         "damage": 7,
         "attackRange": null,
-        "consumeSeconds": 0,
+        "consumeSeconds": null,
         "nutrition": null,
         "saturation": null,
         "durability": 4,
@@ -29650,8 +29778,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 1.2,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 1.2,
         "damage": 2,
         "attackRange": 3.5,
         "consumeSeconds": null,
@@ -29782,8 +29911,9 @@
         }
       },
       "stats": {
-        "cooldownSeconds": 2,
+        "cooldownSeconds": null,
         "activeCooldownSeconds": null,
+        "attackSpeed": 2,
         "damage": 7,
         "attackRange": 1,
         "consumeSeconds": null,

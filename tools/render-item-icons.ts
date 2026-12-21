@@ -94,6 +94,11 @@ const VISUAL_COMPONENTS = new Set([
 // asset is unambiguous. A correctly named item definition always wins, so the
 // compatibility entry automatically becomes inactive after the pack is fixed.
 const RESOURCE_BUG_FALLBACKS: Readonly<Record<string, CompatibilityFallback>> = {
+  "manosaba:decorated_umbrella": {
+    type: "item-model",
+    target: "manosaba:umbrella",
+    reason: "发放模型缺失，采用合成配方 props_tiroaw:decorated_umbrella 指定的雨伞模型",
+  },
   "manosaba:sparse_dandelion": {
     type: "texture",
     target: "manosaba:item/sparse_dandelion",

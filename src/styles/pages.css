@@ -1616,3 +1616,8 @@ body[data-density="compact"] .page-title { font-size: 40px; }
   .craft-grid { grid-template-columns: repeat(3, 52px); grid-template-rows: repeat(3, 52px); }
   .craft-item { width: 28px; height: 28px; }
 }
+
+.recipe-ingredients, .item-use-hint { font-size: 14px; line-height: 1.65; color: var(--ink-dim); margin: 10px 0; }
+.item-protection { padding: 14px 16px; margin: 16px 0; border-left: 2px solid var(--accent); background: var(--bg-card); }
+.item-protection h3 { font-size: 17px; color: var(--accent); }
+.item-protection p { margin-top: 6px; font-size: 14px; line-height: 1.7; }

@@ -8,7 +8,7 @@
 
 - 随机池以开局分配函数为准。补充分配的调试拟构体和活动专属的南瓜幽灵单独标记。
 - 数值以执行中的属性表、命令与组件为准。饰品和规则页为人工核对的说明，版本更新时还需核对开局、任务、魔女化、投票和结算函数。
-- 资源包缺图或同名文件实际为占位图时，页面显示文字缩写。具体记录见 public/data/domain/catalog.json 的 diagnostics.unresolvedAssets。
+- 合成版雨伞按配方模型显示。其余缺少专用贴图的道具和术式采用带说明的 Lucide 示意图标，资源包补图后优先展示原图。具体记录见 public/data/domain/catalog.json 的 diagnostics.unresolvedAssets。
 
 ## 数据架构
 
@@ -54,6 +54,8 @@ npm run check-render-profile
 npm run lint
 npm run build
 ```
+
+可选的浏览器回归检查需要本机 Chrome 和 Python 的 Playwright 包。在构建完成后运行 python tools/check_player_flows.py，检查桌面与手机宽度的搜索定位、历史导航、物品数值和配方关联。
 
 ## 前端开发
 

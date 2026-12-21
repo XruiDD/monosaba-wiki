@@ -53,6 +53,7 @@ export default function RecipesPage({ recipes, items, focus }: RecipesPageProps)
                   ? <a className="recipe-result-name-link" href={`#items/${encodeURIComponent(resultItem.id)}`}>{resultName}</a>
                   : resultName}
               </h2>
+              <IngredientList recipe={recipe} itemMap={itemMap} itemModelMap={itemModelMap}/>
               <div className="recipe-workbench">
                 <CraftingGrid recipe={recipe} itemMap={itemMap} itemModelMap={itemModelMap}/>
                 <span className="recipe-arrow" aria-hidden="true">→</span>
@@ -106,13 +107,29 @@ interface IngredientSlotProps {
   itemModelMap: Map<string, ItemRecord>;
 }
 
-function IngredientSlot({ ingredient, itemMap, itemModelMap }: IngredientSlotProps) {
-  if (!ingredient) return <div className="craft-slot empty" aria-label="空气"/>;
+function ingredientInfo(ingredient: RecipeIngredient, itemMap: Map<string, ItemRecord>, itemModelMap: Map<string, ItemRecord>) {
   const custom = (ingredient.itemId ? itemMap.get(ingredient.itemId) : undefined)
     ?? (ingredient.itemModel ? itemModelMap.get(ingredient.itemModel) : undefined)
     ?? (ingredient.item && !ingredient.item.startsWith("minecraft:") ? itemModelMap.get(ingredient.item) : undefined);
   const vanilla = ingredient.item ? MINECRAFT_ITEMS[ingredient.item] : undefined;
   const name = custom?.name ?? vanilla?.name ?? ingredient.item?.split(":").pop()?.replaceAll("_", " ") ?? "未知材料";
+  return { custom, vanilla, name };
+}
+
+export function IngredientList({ recipe, itemMap, itemModelMap }: GridProps) {
+  const counts = new Map<string, number>();
+  const slots = recipe.pattern ? shapedSlots(recipe) : shapelessSlots(recipe);
+  for (const slot of slots) {
+    if (!slot) continue;
+    const name = ingredientInfo(slot, itemMap, itemModelMap).name;
+    counts.set(name, (counts.get(name) ?? 0) + 1);
+  }
+  return <p className="recipe-ingredients">{Array.from(counts, ([name, n]) => n > 1 ? name + " × " + n : name).join(" ＋ ")}</p>;
+}
+
+function IngredientSlot({ ingredient, itemMap, itemModelMap }: IngredientSlotProps) {
+  if (!ingredient) return <div className="craft-slot empty" aria-label="空气"/>;
+  const { custom, vanilla, name } = ingredientInfo(ingredient, itemMap, itemModelMap);
   const content = (
     <>
       <MinecraftItemIcon className="craft-item pixel" image={custom?.image} src={vanilla?.image} label={name} alt=""/>

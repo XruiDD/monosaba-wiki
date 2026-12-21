@@ -1,9 +1,10 @@
 import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { MinecraftItemIcon } from "../components/MinecraftItemIcon";
+import { protectionNotes } from "../data/itemEffects";
 import { recipeLabel } from "../data/recipeLabels";
 import { typeLabel } from "../data/constants";
 import type { EnchantmentRecord, ItemRecord, LoreSegment, RecipeIngredient, RecipeRecord } from "../types/wiki";
-import { CraftingGrid, ResultSlot } from "./Recipes";
+import { CraftingGrid, ResultSlot, IngredientList } from "./Recipes";
 
 const CATEGORY_ORDER = ["weapon", "equipment", "prop", "medical", "food", "material", "tool", "arcane", "clue", "accessory", "archive", "system", "other"];
 const WEAPON_CATEGORY_TAG_ORDER = ["近战", "远程", "弹药", "魔法"];
@@ -16,21 +17,22 @@ const vanillaEnchantments: Record<string, string> = {
 };
 
 interface ItemsPageProps {
+  onClose: () => void;
   enchantments: EnchantmentRecord[];
   items: ItemRecord[];
   recipes: RecipeRecord[];
   focus: string | null;
 }
 
-export default function ItemsPage({ items, recipes, enchantments, focus }: ItemsPageProps) {
+export default function ItemsPage({ onClose, items, recipes, enchantments, focus }: ItemsPageProps) {
   const guideRef = useRef<HTMLDetailsElement>(null);
   const guide = useMemo(() => new Map(enchantments.map((entry) => [entry.id, entry])), [enchantments]);
   const [typeFilter, setTypeFilter] = useState("all");
   const [subcategoryFilter, setSubcategoryFilter] = useState(ALL_SUBCATEGORIES);
-  const [selected, setSelected] = useState<ItemRecord | null>(null);
   const [pulse, setPulse] = useState<string | null>(null);
   const pulseRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const itemMap = useMemo(() => new Map(items.map((item) => [item.id, item])), [items]);
+  const selected = focus ? itemMap.get(focus) : undefined;
   const itemModelMap = useMemo(() => new Map(
     items.filter((item) => item.minecraft.itemModel).map((item) => [item.minecraft.itemModel as string, item]),
   ), [items]);
@@ -52,7 +54,6 @@ export default function ItemsPage({ items, recipes, enchantments, focus }: Items
   useEffect(() => {
     if (!focus) return;
     if (guide.has(focus) && guideRef.current) {
-      setSelected(null);
       guideRef.current.open = true;
       setPulse(focus);
       if (pulseRef.current) clearTimeout(pulseRef.current);
@@ -62,10 +63,11 @@ export default function ItemsPage({ items, recipes, enchantments, focus }: Items
     }
     const target = items.find((item) => item.id === focus);
     if (!target) return;
-    setTypeFilter("all");
-    setSubcategoryFilter(ALL_SUBCATEGORIES);
+    if (!document.querySelector('[data-item-id="' + CSS.escape(focus) + '"]')) {
+      setTypeFilter("all");
+      setSubcategoryFilter(ALL_SUBCATEGORIES);
+    }
     setPulse(focus);
-    setSelected(target);
     const timer = setTimeout(() => {
       document.querySelector(`[data-item-id="${CSS.escape(focus)}"]`)?.scrollIntoView({ behavior: "smooth", block: "center" });
     }, 60);
@@ -122,7 +124,7 @@ export default function ItemsPage({ items, recipes, enchantments, focus }: Items
         <div className="page-kicker">卷 · 壹 · ITEMS ARCHIVE</div>
         <h1 className="page-title">道具大全</h1>
         <p className="page-dek">
-          收录 {items.length} 件物品及不同使用状态。点开武器可查初始附魔、等级与效果。伤害栏列出基础数值，附魔会影响实际伤害。文字图标表示资源包暂无专用贴图。
+          收录 {items.length} 件物品及不同使用状态。点开武器可查初始附魔、等级与效果。攻速取自武器面板，冷却按秒显示。附魔与状态会改变实战表现。线条图标为 Wiki 示意图。
         </p>
         <div className="warden-quote">「随身物品不止是你的，也是将来指向你的证物。」— 典狱长</div>
       </div>
@@ -161,7 +163,7 @@ export default function ItemsPage({ items, recipes, enchantments, focus }: Items
 
       <div className="items-grid">
         {filtered.map((item) => (
-          <button key={item.id} data-item-id={item.id} className={`item-card card ${pulse === item.id ? "focus-pulse" : ""}`} onClick={() => setSelected(item)}>
+          <button key={item.id} data-item-id={item.id} className={`item-card card ${pulse === item.id ? "focus-pulse" : ""}`} onClick={() => { window.location.hash = "items/" + encodeURIComponent(item.id); }}>
             <div className="corner tl"/><div className="corner tr"/><div className="corner bl"/><div className="corner br"/>
             <div className="flex gap-16" style={{ alignItems: "flex-start" }}>
               <ItemIcon item={item}/>
@@ -173,7 +175,7 @@ export default function ItemsPage({ items, recipes, enchantments, focus }: Items
                   {item.singleUse && <span className="chip">一次性</span>}
                   {item.recipeIds.length > 0 && <span className="chip">可合成</span>}
                   {recipesByIngredientItemId.has(item.id) && item.category !== "material" && <span className="chip">材料</span>}
-                  {item.stats.cooldownSeconds != null && <span className="chip">CD {item.stats.cooldownSeconds}s</span>}
+                  <TimingChips item={item}/>
                   {item.stats.durability != null && <span className="chip">耐久 {item.stats.durability}</span>}
                   {item.stats.nutrition != null && <span className="chip">饥饿 {item.stats.nutrition}</span>}
                   {item.stats.saturation != null && <span className="chip">饱和 {item.stats.saturation}</span>}
@@ -187,7 +189,7 @@ export default function ItemsPage({ items, recipes, enchantments, focus }: Items
         ))}
       </div>
       {selected && (
-        <ItemModal
+        <ItemModal key={selected.id}
           item={selected}
           guide={guide}
           recipes={selected.recipeIds.flatMap((recipeId) => {
@@ -197,11 +199,21 @@ export default function ItemsPage({ items, recipes, enchantments, focus }: Items
           ingredientRecipes={recipesByIngredientItemId.get(selected.id) ?? []}
           itemMap={itemMap}
           itemModelMap={itemModelMap}
-          onClose={() => setSelected(null)}
+          onClose={onClose}
         />
       )}
     </div>
   );
+}
+
+function TimingChips({ item }: { item: ItemRecord }) {
+  const { attackSpeed, cooldownSeconds, activeCooldownSeconds } = item.stats;
+  const label = item.minecraft.cooldown?.group === "energy_props" && item.id.startsWith("electric_baton__")
+    ? "开关冷却" : activeCooldownSeconds != null ? "主动冷却" : "冷却";
+  return <>
+    {attackSpeed != null && <span className="chip">攻速 {attackSpeed}</span>}
+    {cooldownSeconds != null && <span className="chip">{label} {cooldownSeconds} 秒</span>}
+  </>;
 }
 
 function ItemIcon({ item, large = false }: { item: ItemRecord; large?: boolean }) {
@@ -274,6 +286,8 @@ function ItemModal({ item, guide, recipes, ingredientRecipes, itemMap, itemModel
     document.body.style.overflow = "hidden";
     closeRef.current?.focus();
     const onKeyDown = (event: KeyboardEvent) => {
+      // When the global palette is above the item, only the top dialog handles the key.
+      if (document.querySelector(".palette-backdrop")) return;
       if (event.key === "Escape") onClose();
       if (event.key === "Tab" && modalRef.current) {
         const focusable = [...modalRef.current.querySelectorAll<HTMLElement>("a[href], button:not([disabled]), [tabindex]:not([tabindex='-1'])")]
@@ -304,16 +318,17 @@ function ItemModal({ item, guide, recipes, ingredientRecipes, itemMap, itemModel
         <div className="flex gap-20 mb-16" style={{ alignItems: "flex-start" }}>
           <ItemIcon item={item} large/>
           <div style={{ flex: 1 }}>
-            <div className="page-kicker">{typeLabel(item.category).toUpperCase()}{item.subcategory ? ` · ${item.subcategory}` : ""} · {item.id}</div>
+            <div className="page-kicker">
+              {[...new Set([typeLabel(item.category), item.subcategory].filter(Boolean))].join(" · ")}
+            </div>
             <h2 className="serif" style={{ fontSize: 32, margin: "6px 0 10px" }}>{item.name}</h2>
             <div className="flex gap-4" style={{ flexWrap: "wrap" }}>
               {item.manualTags?.map((tag) => <span className="chip" key={tag}>{tag}</span>)}
               {item.singleUse && <span className="chip">一次性</span>}
-              {item.stats.cooldownSeconds != null && <span className="chip">冷却 {item.stats.cooldownSeconds}s</span>}
-              {item.image.displayPlaceholder && <span className="chip">资源包缺少专用贴图</span>}
+              <TimingChips item={item}/>
+              {item.image.displayPlaceholder && <span className="chip">Wiki 示意图</span>}
               {item.minecraft.maxStackSize != null && <span className="chip">堆叠上限 {item.minecraft.maxStackSize}</span>}
-              {item.stats.activeCooldownSeconds != null && <span className="chip">主动冷却 {item.stats.activeCooldownSeconds}s</span>}
-              {item.stats.consumeSeconds != null && <span className="chip">使用 {item.stats.consumeSeconds}s</span>}
+              {item.stats.consumeSeconds != null && <span className="chip">使用 {item.stats.consumeSeconds} 秒</span>}
               {item.stats.durability != null && <span className="chip">耐久 {item.stats.durability}</span>}
               {item.stats.nutrition != null && <span className="chip">饥饿 {item.stats.nutrition}</span>}
               {item.stats.saturation != null && <span className="chip">饱和 {item.stats.saturation}</span>}
@@ -334,6 +349,17 @@ function ItemModal({ item, guide, recipes, ingredientRecipes, itemMap, itemModel
               </div>
             ))}
           </>
+        )}
+        {item.useHint && <p className="item-use-hint">{item.useHint}</p>}
+        {item.deathProtection && (
+          <section className="item-protection">
+            <h3 className="serif">死亡保护</h3>
+            <p>抵挡致命伤害时触发以下效果。</p>
+            {protectionNotes(item).map((line) => <p key={line}>{line}</p>)}
+            {item.image.compatibilityFallback?.target === "manosaba:umbrella" && (
+              <p className="muted">图标采用合成配方指定的雨伞模型。资源包未提供命令发放版的专用模型。</p>
+            )}
+          </section>
         )}
         <div className="divider">道具描述</div>
         <ItemDescription item={item} className="serif" style={{ fontSize: 17, lineHeight: 1.9, whiteSpace: "pre-line" }}/>
@@ -377,6 +403,7 @@ function ItemModalRecipe({ recipe, itemMap, itemModelMap }: {
           ? <a className="recipe-result-name-link" href={`#items/${encodeURIComponent(resultItem.id)}`}>{resultName}</a>
           : resultName}
       </div>
+      <IngredientList recipe={recipe} itemMap={itemMap} itemModelMap={itemModelMap}/>
       <div className="recipe-workbench item-modal-workbench">
         <CraftingGrid recipe={recipe} itemMap={itemMap} itemModelMap={itemModelMap}/>
         <span className="recipe-arrow" aria-hidden="true">→</span>

@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
   "items": {
-    "byId": {},
+    "byId": {
+      "umbrella": { "name": "雨伞（修补后）", "useHint": "按住使用时获得缓降" },
+      "decorated_umbrella": { "name": "雨伞（系上蒲公英）", "useHint": "按住使用时获得缓降" },
+      "stone__stone": { "useHint": "按住使用，松开后尝试重击" },
+      "doll": { "useHint": "使用后在聊天栏选择目标，再次打开名单需等 5 秒" },
+      "deathbook": { "useHint": "使用后在聊天栏选择名字，再次打开名单需等 5 秒" },
+      "dagger__immolate_dagger": { "useHint": "持续使用进行献祭" },
+      "lead": { "useHint": "从目标背后持续使用" },
+      "vampire_tooth": { "manualTags": ["无法正常获取"] }
+    },
     "byModel": {},
     "byName": {
       "点亮的灯笼": { "hidden": true },

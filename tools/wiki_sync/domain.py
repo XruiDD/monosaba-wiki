@@ -484,6 +484,33 @@ def build_enchantments(records: list[dict]) -> list[dict]:
     return result
 
 
+def death_protection(components: dict) -> dict | None:
+    """Read the trigger separately from ordinary on-consume effects (JSON or SNBT)."""
+    protection = components.get("death_protection")
+    if not protection:
+        return None
+
+    def field(obj, key):
+        return obj.get(key) if isinstance(obj, dict) else object_field(obj, key)
+
+    def entries(value):
+        return value if isinstance(value, list) else split_top_level(value or "")
+
+    result = {"clearsEffects": False, "effects": []}
+    for action in entries(field(protection, "death_effects")):
+        kind = normalize_identifier(field(action, "type") or "")
+        if kind == "minecraft:clear_all_effects":
+            result["clearsEffects"] = True
+        if kind == "minecraft:apply_effects":
+            for effect in entries(field(action, "effects")):
+                result["effects"].append({
+                    "id": normalize_identifier(field(effect, "id")),
+                    "level": int(primitive(str(field(effect, "amplifier") or 0))) + 1,
+                    "durationTicks": int(primitive(str(field(effect, "duration") or 0))),
+                })
+    return result
+
+
 def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> dict:
     definition = canonical["definition"]
     presentation = canonical["presentation"]
@@ -496,7 +523,9 @@ def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> di
     category, subcategory = classify_item_group(records, category, subcategory)
     lore_cooldown_seconds, cooldown_lines = lore_cooldown(lore)
     lore_nutrition, lore_saturation, food_stat_lines = lore_food_stats(lore)
-    lore_damage, combat_cooldown_seconds, lore_attack_range, combat_stat_lines = lore_combat_stats(lore)
+    lore_damage, combat_value, lore_attack_range, combat_stat_lines = lore_combat_stats(lore)
+    # In a three-column melee line the middle value is attack speed, not seconds.
+    melee = lore_attack_range is not None
     single_use_lines = {index for index, line in enumerate(lore) if line.strip() == "一次性"}
     single_use = bool(single_use_lines)
     metadata_lines = {
@@ -542,17 +571,21 @@ def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> di
             attribute_stats[attr] = attribute_stats.get(attr, 0) + amount
     max_damage = component_number(components, "max_damage")
     damage = component_number(components, "damage")
-    player_cooldown_seconds = (
-        combat_cooldown_seconds
-        if combat_cooldown_seconds is not None
-        else lore_cooldown_seconds
-        if lore_cooldown_seconds is not None
-        else cooldown.get("seconds")
-        if cooldown
-        else None
-    )
+    use_cooldown = cooldown.get("seconds") if cooldown else None
+    if melee:
+        player_cooldown_seconds = use_cooldown if use_cooldown is not None else lore_cooldown_seconds
+    elif combat_value is not None:
+        player_cooldown_seconds = combat_value
+    else:
+        player_cooldown_seconds = lore_cooldown_seconds if lore_cooldown_seconds is not None else use_cooldown
     if single_use:
         player_cooldown_seconds = None
+    # These sentinel durations keep the item in use while functions handle the action.
+    # Preserve the exact component in minecraft.consumable for source comparisons.
+    consume_seconds = consumable.get("consumeSeconds") if consumable else None
+    if consume_seconds in (0, 9999, 32767, 1_000_000_000, 2_147_483_647):
+        consume_seconds = None
+    protection = death_protection(components)
     attack_damage_bonus = attribute_stats.get("attack_damage")
     player_damage = lore_damage
     if player_damage is None and isinstance(attack_damage_bonus, (int, float)):
@@ -604,10 +637,13 @@ def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> di
         },
         "stats": {
             "cooldownSeconds": player_cooldown_seconds,
-            "activeCooldownSeconds": lore_cooldown_seconds if combat_cooldown_seconds is not None else None,
+            "activeCooldownSeconds": player_cooldown_seconds if melee else (
+                lore_cooldown_seconds if combat_value is not None else None
+            ),
+            **({"attackSpeed": combat_value} if melee else {}),
             "damage": player_damage,
             "attackRange": lore_attack_range,
-            "consumeSeconds": consumable.get("consumeSeconds") if consumable else None,
+            "consumeSeconds": consume_seconds,
             "nutrition": lore_nutrition if lore_nutrition is not None else food.get("nutrition") if food else None,
             "saturation": lore_saturation if lore_saturation is not None else food.get("saturation") if food else None,
             "durability": max_damage,
@@ -617,7 +653,9 @@ def item_domain_record(item_id: str, canonical: dict, records: list[dict]) -> di
             "entityInteractionRangeBonus": attribute_stats.get("entity_interaction_range"),
             "blockInteractionRangeBonus": attribute_stats.get("block_interaction_range"),
         },
-        "recipeIds": sorted({record.get("recipeId") for record in records if record.get("recipeId")}),
+        **({"deathProtection": protection} if protection else {}),
+        # Only final, linked recipe outputs may populate this reverse index.
+        "recipeIds": [],
         "sources": sources,
         # One model may render differently for different components (for
         # example potion colors and player profiles), so every normalized Wiki
@@ -647,11 +685,21 @@ def apply_item_override(item: dict, overrides: dict) -> dict:
     return item
 
 
-def build_items(raw_records: list[dict], overrides: dict) -> tuple[list[dict], dict[str, str], set[str]]:
+def build_items(raw_records: list[dict], overrides: dict, recipe_overrides: dict) -> tuple[list[dict], dict[str, str], set[str]]:
     groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    # A recipe may reuse another item's name and model (e.g. the two umbrellas).
+    # Route its source to the pinned output before merging by presentation.
+    pinned = {key: patch["resultItemId"] for key, patch in recipe_overrides.items() if "resultItemId" in patch}
+    candidates = defaultdict(set)
+    for record in raw_records:
+        if not record.get("recipeId"):
+            candidates[item_id_base(record)].add(item_identity(record))
     concrete = {item_identity(record) for record in raw_records if "$(" not in item_identity(record)[0]}
     for record in raw_records:
         model, name = item_identity(record)
+        target = pinned.get(record.get("recipeId"))
+        if target and len(candidates[target]) == 1:
+            model, name = next(iter(candidates[target]))
         # A damaged stack can be restored by a macro, e.g. tarot_$(damage).
         if "$(damage)" in model and (model.replace("$(damage)", "0"), name) in concrete:
             model = model.replace("$(damage)", "0")
@@ -784,8 +832,8 @@ def build_recipes(
                 "result": {
                     "itemId": result_item_id,
                     "baseItem": result_record["definition"]["baseItem"] if result_record else None,
-                    "name": (result_record["presentation"].get("name") if result_record else None)
-                    or (result_item.get("name") if result_item else None),
+                    "name": (result_item.get("name") if result_item else None)
+                    or (result_record["presentation"].get("name") if result_record else None),
                     "count": document.get("result", {}).get("count", 1),
                     "raw": document.get("result"),
                 },
@@ -1079,7 +1127,7 @@ def build_tutorials(raw_records: list[dict]) -> list[dict]:
 
 def build_domain(raw: dict, overrides: dict) -> tuple[dict, set[str]]:
     items, record_to_item, hidden_item_record_ids = build_items(
-        raw["items"]["records"], overrides.get("items", {})
+        raw["items"]["records"], overrides.get("items", {}), overrides.get("recipes", {}).get("byId", {})
     )
     recipes = build_recipes(
         raw["recipes"]["records"],
@@ -1091,9 +1139,13 @@ def build_domain(raw: dict, overrides: dict) -> tuple[dict, set[str]]:
     item_by_id = {item["id"]: item for item in items}
     for recipe in recipes:
         result_id = recipe.get("result", {}).get("itemId")
-        if result_id in item_by_id and recipe["id"] not in item_by_id[result_id]["recipeIds"]:
-            item_by_id[result_id]["recipeIds"].append(recipe["id"])
-            item_by_id[result_id]["recipeIds"].sort()
+        if result_id not in item_by_id:
+            raise ValueError(f"Recipe has no matching output: {recipe['id']}")
+        output = item_by_id[result_id]
+        output["recipeIds"].append(recipe["id"])
+        crafted = death_protection(recipe["result"]["raw"].get("components", {}))
+        if crafted and crafted != output.get("deathProtection"):
+            output["craftedDeathProtection"] = crafted
     domain = {
         "items": items,
         "recipes": recipes,

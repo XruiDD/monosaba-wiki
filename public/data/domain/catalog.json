@@ -27,7 +27,7 @@
     },
     "overrides": {
       "path": "wiki/overrides.json",
-      "sha256": "309be867f447700dc31ed14ca14b0e3a2f2e5bfe2018adea20ded51628897227"
+      "sha256": "75b7b20d753eba100d7e9c156fc06e2495a2f6bb48b18d40205370177818b96c"
     }
   },
   "datasets": {
@@ -54,7 +54,6 @@
   },
   "diagnostics": {
     "unresolvedAssets": [
-      "item-icon:雨伞 (manosaba:decorated_umbrella)：Minecraft 1.21.10 资源栈中缺少可用物品定义或贴图，且没有可无歧义匹配的兼容资源，已使用资源包“材质没画”占位图",
       "item-icon:\"风信子\" (manosaba:hyacinth)：Minecraft 1.21.10 资源栈中缺少可用物品定义或贴图，且没有可无歧义匹配的兼容资源，已使用资源包“材质没画”占位图",
       "item-icon:强效止痛药 (manosaba:painkiller)：Minecraft 1.21.10 资源栈中缺少可用物品定义或贴图，且没有可无歧义匹配的兼容资源，已使用资源包“材质没画”占位图",
       "item-icon:「杰作」 (manosaba:master)：专用贴图与资源包占位图相同",

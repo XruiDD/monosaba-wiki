@@ -2330,7 +2330,7 @@
       "result": {
         "itemId": "umbrella",
         "baseItem": "minecraft:waxed_exposed_copper_door",
-        "name": "雨伞",
+        "name": "雨伞（修补后）",
         "count": 1,
         "raw": {
           "id": "minecraft:waxed_exposed_copper_door",
@@ -2804,7 +2804,7 @@
       "result": {
         "itemId": "decorated_umbrella",
         "baseItem": "minecraft:oxidized_copper_door",
-        "name": "雨伞",
+        "name": "雨伞（系上蒲公英）",
         "count": 1,
         "raw": {
           "id": "minecraft:oxidized_copper_door",

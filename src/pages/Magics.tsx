@@ -36,7 +36,7 @@ export default function MagicsPage({ magics, focus }: MagicsPageProps) {
         <h1 className="page-title">魔法总表</h1>
         <p className="page-dek">
           常规随机池有 {magics.filter((m) => m.profile.inRandomPool).length} 个分支，另列补充分配和活动专属魔法。
-          第六至八格依次放置通常术、联携术和解放术。前两种开局可用，解锁道具冷却 60 秒，进度不足时会显示领悟百分比。文字图标表示资源包暂无专用贴图。
+          第六至八格依次放置通常术、联携术和解放术。前两种开局可用，解锁道具冷却 60 秒，进度不足时会显示领悟百分比。资源包未提供专用贴图的术式使用 Wiki 线条示意图。
         </p>
         <div className="warden-quote">「魔力可以自动恢复，但你心里坏掉的那一块不会。」— 典狱长</div>
       </div>

@@ -47,6 +47,7 @@ export interface RichLoreLine {
 }
 
 export interface ItemStats {
+  attackSpeed?: number;
   activeCooldownSeconds: number | null;
   cooldownSeconds: number | null;
   damage: number | null;
@@ -69,7 +70,15 @@ export interface EnchantmentRecord {
   maxLevel: number;
 }
 
+export interface DeathProtection {
+  clearsEffects: boolean;
+  effects: { id: string; level: number; durationTicks: number }[];
+}
+
 export interface ItemRecord {
+  useHint?: string;
+  deathProtection?: DeathProtection;
+  craftedDeathProtection?: DeathProtection;
   enchantments: { id: string; level: number }[];
   id: string;
   name: string;

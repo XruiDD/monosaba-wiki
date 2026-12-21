@@ -557,9 +557,9 @@
     },
     {
       "kind": "item-icon",
-      "source": "resource:placeholder:manosaba:item/missingno",
+      "source": "resource:compatibility-item-model:manosaba:umbrella",
       "target": "assets/items/decorated_umbrella.png",
-      "sha256": "a89c9d9f8b0f51ed8ea6a1c1a62ebe706fe14baba1ad84abe0ed2851e4c5944e",
+      "sha256": "37475b8b27884db8a038c9085f6e5de231f522eabde53a227d13823264da2d6e",
       "renderer": "block-model-renderer@2.17.0",
       "minecraftVersion": "1.21.10"
     },

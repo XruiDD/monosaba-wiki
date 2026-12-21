@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from tools.wiki_sync.common import parse_snbt_map
-from tools.wiki_sync.domain import item_enchantments, lore_combat_stats
+from tools.wiki_sync.domain import death_protection, item_enchantments, lore_combat_stats
 from tools.wiki_sync.extract import magic_variant_key
 
 
@@ -51,6 +51,47 @@ class WikiTests(unittest.TestCase):
         self.assertIn("180–400", " ".join(items["ceremonial_deactived"]["description"]))
         self.assertTrue(all("$(" not in i["id"] for i in items.values()))
 
+    def test_melee_speed_and_use_time(self):
+        items = {i["id"]: i for i in load("domain/items.json")["records"]}
+        for key, speed, cooldown in [
+            ("starless_night", 0.5, None), ("rapier", 1.8, 10),
+            ("electric_baton__electric_baton_on", 4, 1), ("electric_baton__electric_baton_off", 4, 1),
+        ]:
+            self.assertEqual(items[key]["stats"]["attackSpeed"], speed)
+            self.assertEqual(items[key]["stats"]["cooldownSeconds"], cooldown)
+        self.assertEqual(items["nnk_rifle"]["stats"]["cooldownSeconds"], 1)
+        for item in items.values():
+            _, speed, reach, _ = lore_combat_stats(item["lore"])
+            if reach is not None:
+                self.assertEqual(item["stats"]["attackSpeed"], speed)
+                if not item["singleUse"] and item["minecraft"]["cooldown"]:
+                    self.assertEqual(item["stats"]["cooldownSeconds"], item["minecraft"]["cooldown"]["seconds"])
+            duration = item["stats"]["consumeSeconds"]
+            if duration is not None:
+                self.assertGreater(duration, 0)
+                self.assertLess(duration, 100, item["id"])
+        self.assertEqual(items["umbrella"]["minecraft"]["consumable"]["consumeSeconds"], 32767)
+        self.assertIsNone(items["umbrella"]["stats"]["consumeSeconds"])
+        self.assertIn("缓降", items["umbrella"]["useHint"])
+
+    def test_umbrella_sources_and_death_protection(self):
+        items = {i["id"]: i for i in load("domain/items.json")["records"]}
+        normal, special = items["umbrella"], items["decorated_umbrella"]
+        self.assertNotEqual(normal["name"], special["name"])
+        self.assertEqual(normal["recipeIds"], ["props_tiroaw:broken_umbrella_2"])
+        self.assertEqual(special["recipeIds"], ["props_tiroaw:decorated_umbrella"])
+        self.assertNotIn("deathProtection", normal)
+        self.assertFalse(special["image"]["displayPlaceholder"])
+        self.assertTrue(any(s["file"].endswith("/recipe/decorated_umbrella.json") for s in special["sources"]))
+        for field, level in [("deathProtection", 2), ("craftedDeathProtection", 1)]:
+            self.assertTrue(special[field]["clearsEffects"])
+            self.assertEqual([(e["id"], e["level"], e["durationTicks"]) for e in special[field]["effects"]], [
+                ("minecraft:invisibility", level, 200), ("minecraft:regeneration", 1, 200),
+                ("minecraft:absorption", 2, 100),
+            ])
+        crystal = death_protection(items["end_crystal"]["minecraft"]["components"])
+        self.assertEqual([e["level"] for e in crystal["effects"]], [2, 3, 1])
+
     def test_links(self):
         catalog = load("domain/catalog.json")
         for key, count in catalog["counts"].items():
@@ -63,7 +104,10 @@ class WikiTests(unittest.TestCase):
             for effect in item["enchantments"]:
                 if not effect["id"].startswith("minecraft:"):
                     self.assertIn(effect["id"], guides)
-        for recipe in load("domain/recipes.json")["records"]:
+        recipes = load("domain/recipes.json")["records"]
+        for item in items.values():
+            self.assertCountEqual(item["recipeIds"], [r["id"] for r in recipes if r["result"]["itemId"] == item["id"]])
+        for recipe in recipes:
             self.assertIn(recipe["id"], items[recipe["result"]["itemId"]]["recipeIds"])
             for part in recipe["ingredients"]:
                 if part.get("itemId"):
